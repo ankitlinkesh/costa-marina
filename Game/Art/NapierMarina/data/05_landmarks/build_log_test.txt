@@ -1,0 +1,11 @@
+[    0.9s] linked context
+[    2.0s] linked element-7 sources: ['bent_coconut_palm', 'bougainvillea_from_shrub_01_0', 'bougainvillea_from_shrub_01_1', 'bougainvillea_from_shrub_01_2', 'bougainvillea_from_shrub_01_3', 'bougainvillea_from_shrub_01_4', 'grass_bermuda_01_0', 'grass_bermuda_01_1', 'grass_bermuda_01_10', 'grass_bermuda_01_11', 'grass_bermuda_01_2', 'grass_bermuda_01_3', 'grass_bermuda_01_4', 'grass_bermuda_01_5', 'grass_bermuda_01_6', 'grass_bermuda_01_7', 'grass_bermuda_01_8', 'grass_bermuda_01_9', 'jacaranda_as_gulmohar', 'neem_tree', 'palm_medium_dense', 'rain_tree_forest_tree', 'shrub_02_0', 'shrub_02_1', 'shrub_02_2', 'shrub_02_3', 'shrub_03_0', 'shrub_03_1', 'shrub_03_2', 'shrub_03_3', 'shrub_04_0', 'shrub_04_1', 'shrub_04_2', 'shrub_04_3']
+[    4.7s] building senate
+[    5.2s] built senate
+[    5.2s] building chepauk
+[    6.2s] built chepauk
+Info: Saved as "05_landmarks_test.blend"
+[    7.3s] saved C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\05_landmarks_test.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

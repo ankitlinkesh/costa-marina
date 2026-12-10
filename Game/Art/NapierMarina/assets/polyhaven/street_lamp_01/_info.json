@@ -1,0 +1,63 @@
+{
+ "info": {
+  "donated": true,
+  "name": "Street Lamp 01",
+  "type": 2,
+  "authors": {
+   "Josh Dean": "All"
+  },
+  "info": null,
+  "date_published": 1697760000,
+  "staging": null,
+  "categories": [
+   "lighting",
+   "industrial",
+   "collection: hidden_alley"
+  ],
+  "tags": [
+   "street",
+   "road",
+   "light",
+   "lamppost",
+   "outdoor",
+   "pole",
+   "sidewalk",
+   "night",
+   " urban",
+   "city"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 30610,
+  "texel_density": 3976.4525897344943,
+  "dimensions": [
+   704.3362259864807,
+   386.49316132068634,
+   3870.5554008483887
+  ],
+  "sponsors": [
+   "7934315"
+  ],
+  "files_hash": "002d697fa195d73f627e82804612208853212519",
+  "description": "Free 8K model: ornate cast-iron street lamp with glass panes, exposed bulb, weathered black finish and detailed base, finial and mounting hardware.",
+  "category_id": "ca8e62db-af7b-55a5-b668-48f0f26a1c16",
+  "category": "Lighting/Street & Outdoor/Street Lamps",
+  "collections": [
+   "hidden_alley"
+  ],
+  "attributes": {
+   "condition": [
+    "weathered"
+   ],
+   "material": [
+    "metal",
+    "glass"
+   ]
+  },
+  "img_version": "c103ab4f",
+  "download_count": 33751,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/street_lamp_01.png?width=256&height=256&format=webp&v=c103ab4f"
+ }
+}

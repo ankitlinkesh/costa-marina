@@ -1,0 +1,35 @@
+TEX painted_plaster_wall {'Amal Kumar': 'All'} [2000, 2000]
+TEX peeling_painted_wall {'Dimitrios Savva': 'All'} [1800.0000715255737, 1800.0000715255737]
+TEX blue_plaster_weathered {'Amal Kumar': 'All'} [2000, 2000]
+TEX plaster_grey_04 {'Rob Tuytel': 'All'} [1500, 1500]
+TEX painted_metal_shutter {'Dario Barresi': 'Baking', 'Rico Cilliers': 'Processing ', 'Charlotte Baglioni': 'Photography'} [2000, 2000]
+TEX rusted_shutter {'Dimitrios Savva': 'All'} [1800.0000715255737, 1800.0000715255737]
+TEX large_red_bricks {'Rob Tuytel': 'All'} [2000, 2000]
+TEX rusty_corrugated_iron {'Charlotte Baglioni': 'All'} [2000, 2000]
+TEX beige_wall_001 {'Dimitrios Savva': 'Photography', 'Rico Cilliers': 'Processing'} [3000, 3000.000238418579]
+TEX red_plaster_weathered {'Amal Kumar': 'All'} [2000, 2000]
+TEX concrete_floor_worn_001 {'Dimitrios Savva': 'Photography', 'Rico Cilliers': 'Processing'} [3000, 3000.000238418579]
+TEX rough_plaster_broken {'Rob Tuytel': 'All'} [1500, 1500]
+MODEL exterior_aircon_unit {'Monsta3D': 'All'} polycount 18986
+MODEL large_iron_gate {'Josh Dean': 'All'} polycount 38140
+MODEL utility_box_01 {'James Ray Cock': 'All'} polycount 4404
+MODEL modular_metal_gutter {'Maxim Domnin': 'All'} polycount 16490
+MODEL street_lamp_01 {'Josh Dean': 'All'} polycount 30610
+MODEL metal_trash_can {'GurJas Studios': 'All'} polycount 13960
+MODEL plastic_crate_01 {'PierreB3D': 'All'} polycount 18320
+MODEL plastic_crate_02 {'Fabi_G': 'All'} polycount 5840
+MODEL plastic_crate_03 {'Pacific Penguin': 'All'} polycount 21740
+retry 0 https://api.polyhaven.com/info/barrel_01 HTTP Error 404: Not Found
+retry 1 https://api.polyhaven.com/info/barrel_01 HTTP Error 404: Not Found
+retry 2 https://api.polyhaven.com/info/barrel_01 HTTP Error 404: Not Found
+retry 3 https://api.polyhaven.com/info/barrel_01 HTTP Error 404: Not Found
+retry 4 https://api.polyhaven.com/info/barrel_01 HTTP Error 404: Not Found
+Traceback (most recent call last):
+  File "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\06_assets_fetch.py", line 89, in <module>
+    fetch_model(a)
+  File "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\06_assets_fetch.py", line 64, in fetch_model
+    info = json.loads(get(f"https://api.polyhaven.com/info/{a}"))
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\06_assets_fetch.py", line 42, in get
+    raise RuntimeError("failed " + url)
+RuntimeError: failed https://api.polyhaven.com/info/barrel_01

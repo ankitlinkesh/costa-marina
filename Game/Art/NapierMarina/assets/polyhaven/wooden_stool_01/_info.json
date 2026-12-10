@@ -1,0 +1,56 @@
+{
+ "info": {
+  "donated": true,
+  "date_published": 1634688000,
+  "name": "Wooden Stool 01",
+  "type": 2,
+  "staging": null,
+  "authors": {
+   "Kuutti Siitonen": "All"
+  },
+  "categories": [
+   "seating",
+   "furniture",
+   "collection: the_shed"
+  ],
+  "tags": [
+   "old",
+   "worn",
+   "dirty",
+   "workshop",
+   "outdoor",
+   "stool",
+   "woodwork",
+   "shop"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 10946,
+  "texel_density": 10354.855086104666,
+  "dimensions": [
+   425.3551661968231,
+   442.36281514167786,
+   437.35266576914
+  ],
+  "files_hash": "8649ad7ef50e62cfd22d57a62ac0c3d525fb93f3",
+  "description": "Free 8K model of an old, worn wooden stool with a cracked round seat, turned legs and weathered grain, dusty finish and workshop-aged patina.",
+  "category_id": "302a40f3-e544-5721-b63b-ca3574e9975a",
+  "category": "Furniture/Seating/Stools & Bar Seating",
+  "collections": [
+   "the_shed"
+  ],
+  "attributes": {
+   "condition": [
+    "worn"
+   ],
+   "material": [
+    "wood"
+   ]
+  },
+  "img_version": "1163a287",
+  "download_count": 13118,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/wooden_stool_01.png?width=256&height=256&format=webp&v=1163a287"
+ }
+}

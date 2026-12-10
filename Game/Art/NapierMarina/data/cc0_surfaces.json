@@ -1,0 +1,164 @@
+{
+ "_doc": "Step 3 surface upgrade. 'sets': CC0 PBR sets in textures/cc0/<set>/<set>_BC|_N|_R.jpg (scripts/cc0_fetch.py), tile_m = metres per repeat (real scanned size), anti_tile 0 for patterned pavers (the rotated second sample would draw a second grid). 'surfaces': manifest material instance name (fnmatch) -> set; tint = linear swatch mean / CC0 mean so the overall albedo stays as designed. detail: true keeps the unique bake (terrain) and adds the set as world-space detail (M_NM_Ground, gain = 1 / mean linear luminance). Applied by Game/Scripts/import_napier_slice.py cc0().",
+ "sets": {
+  "asphalt_02": {
+   "tile_m": 3.0,
+   "source": "https://polyhaven.com/a/asphalt_02"
+  },
+  "patterned_concrete_pavers": {
+   "tile_m": 2.7,
+   "anti_tile": 0.0,
+   "source": "https://polyhaven.com/a/patterned_concrete_pavers"
+  },
+  "concrete_pavers_02": {
+   "tile_m": 2.0,
+   "anti_tile": 0.0,
+   "source": "https://polyhaven.com/a/concrete_pavers_02"
+  },
+  "concrete": {
+   "tile_m": 4.0,
+   "source": "https://polyhaven.com/a/concrete"
+  },
+  "park_dirt": {
+   "tile_m": 3.0,
+   "source": "https://polyhaven.com/a/park_dirt"
+  },
+  "dense_sand": {
+   "tile_m": 1.8,
+   "source": "https://polyhaven.com/a/dense_sand"
+  },
+  "painted_plaster_wall": {
+   "tile_m": 2.0,
+   "source": "https://polyhaven.com/a/painted_plaster_wall"
+  }
+ },
+ "surfaces": {
+  "MI_NM_M_RD_asphalt": {
+   "set": "asphalt_02",
+   "tint": [
+    0.778,
+    0.771,
+    0.823
+   ]
+  },
+  "MI_NM_M_BR_Asphalt": {
+   "set": "asphalt_02",
+   "tint": [
+    2.54,
+    2.36,
+    2.236
+   ]
+  },
+  "MI_NM_M_RD_fp_pavers": {
+   "set": "patterned_concrete_pavers",
+   "tint": [
+    0.966,
+    1.079,
+    1.341
+   ]
+  },
+  "MI_NM_M_BR_Footpath": {
+   "set": "patterned_concrete_pavers",
+   "tint": [
+    0.81,
+    0.89,
+    0.988
+   ]
+  },
+  "MI_NM_M_RD_fp_promenade": {
+   "set": "concrete_pavers_02",
+   "tint": [
+    1.182,
+    1.587,
+    2.143
+   ]
+  },
+  "MI_NM_M6_GroundPaving": {
+   "set": "concrete_pavers_02",
+   "tint": [
+    0.644,
+    0.769,
+    0.742
+   ]
+  },
+  "MI_NM_M_RD_kerb_black": {
+   "set": "concrete",
+   "tint": [
+    0.229,
+    0.26,
+    0.341
+   ]
+  },
+  "MI_NM_M_RD_edging": {
+   "set": "concrete",
+   "tint": [
+    1.291,
+    1.412,
+    1.612
+   ]
+  },
+  "MI_NM_M_BR_Concrete": {
+   "set": "concrete",
+   "tint": [
+    1.139,
+    1.218,
+    1.311
+   ]
+  },
+  "MI_NM_M6_RawConcrete": {
+   "set": "concrete",
+   "tint": [
+    1.44,
+    1.568,
+    1.696
+   ]
+  },
+  "MI_NM_M6_Forecourt": {
+   "set": "concrete",
+   "tint": [
+    0.407,
+    0.474,
+    0.587
+   ]
+  },
+  "MI_NM_M_RD_median": {
+   "set": "park_dirt",
+   "tint": [
+    0.651,
+    0.686,
+    0.897
+   ]
+  },
+  "MI_NM_M_BR_MedianSoil": {
+   "set": "park_dirt",
+   "tint": [
+    0.734,
+    0.783,
+    1.066
+   ]
+  },
+  "MI_NM_M4_Sand_drift": {
+   "set": "dense_sand",
+   "tint": [
+    0.942,
+    0.896,
+    0.758
+   ]
+  },
+  "MI_NM_M6_Plaster": {
+   "set": "painted_plaster_wall",
+   "tint": [
+    1.559,
+    1.71,
+    1.731
+   ]
+  },
+  "MI_NM_Terrain_*": {
+   "set": "dense_sand",
+   "detail": true,
+   "detail_m": 2.0,
+   "amount": 0.55,
+   "gain": 4.325
+  }
+ }
+}

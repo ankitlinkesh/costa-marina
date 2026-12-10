@@ -1,0 +1,240 @@
+{
+ "266af5fb-dbd5-40e7-94c6-f780c6158231": {
+  "name": "Tata Nexon",
+  "author": "Nicky Reigns",
+  "licence": "royalty_free",
+  "asset_base_id": "266af5fb-dbd5-40e7-94c6-f780c6158231",
+  "asset_id": "9cb4ab76-c25c-44d1-be88-ad8f3cd56c20",
+  "url": "https://www.blendkit.com/asset-gallery-detail/9cb4ab76-c25c-44d1-be88-ad8f3cd56c20/",
+  "faces": 1525936,
+  "texture_max": 4000,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\tata-nexon_9cb4ab76-c25c-44d1-be88-ad8f3cd56c20\\tata-nexon_541b57c8-606c-4e06-9891-bd372ad2f4ca.blend"
+  ]
+ },
+ "81a4efb3-80cc-429b-8d7d-12433d235ccd": {
+  "name": "Suzuki Alto - Realistic 3D Car Model",
+  "author": "Adeel afzal",
+  "licence": "royalty_free",
+  "asset_base_id": "81a4efb3-80cc-429b-8d7d-12433d235ccd",
+  "asset_id": "9a08c3db-52c3-4ff5-93ff-2b0c6a08b567",
+  "url": "https://www.blendkit.com/asset-gallery-detail/9a08c3db-52c3-4ff5-93ff-2b0c6a08b567/",
+  "faces": 450877,
+  "texture_max": 1500,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\suzuki-alto-real_9a08c3db-52c3-4ff5-93ff-2b0c6a08b567\\suzuki-alto-realistic-3d-car-model_e6f0c4a2-fddb-4c4a-8ed2-aa2a5da49dd6.blend"
+  ]
+ },
+ "113a1553-9cbc-4d8a-a90c-3555a5da0e73": {
+  "name": "NYPD Toyota Camry",
+  "author": "Suzanne studio",
+  "licence": "royalty_free",
+  "asset_base_id": "113a1553-9cbc-4d8a-a90c-3555a5da0e73",
+  "asset_id": "ada83a4f-e0dd-4442-a35e-fc813c5a2feb",
+  "url": "https://www.blendkit.com/asset-gallery-detail/ada83a4f-e0dd-4442-a35e-fc813c5a2feb/",
+  "faces": 159042,
+  "texture_max": 4096,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\nypd-toyota-camr_ada83a4f-e0dd-4442-a35e-fc813c5a2feb\\nypd-toyota-camry_853fde56-41c2-41f5-82e4-f0fc27bcc72a.blend"
+  ]
+ },
+ "222f3511-34c3-4dee-bf5d-298cc0091434": {
+  "name": "Taxi",
+  "author": "Suzanne studio",
+  "licence": "royalty_free",
+  "asset_base_id": "222f3511-34c3-4dee-bf5d-298cc0091434",
+  "asset_id": "df0873dc-915c-4558-b222-11ee02f3ae3a",
+  "url": "https://www.blendkit.com/asset-gallery-detail/df0873dc-915c-4558-b222-11ee02f3ae3a/",
+  "faces": 67929,
+  "texture_max": 11478,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\taxi_df0873dc-915c-4558-b222-11ee02f3ae3a\\taxi_09d1627e-e4f2-474a-a159-504fbe1be56e.blend"
+  ]
+ },
+ "d3613434-6921-4062-b469-441363eba17d": {
+  "name": "Toyota Land Cruiser 200",
+  "author": "Kentik khudosovtsev",
+  "licence": "royalty_free",
+  "asset_base_id": "d3613434-6921-4062-b469-441363eba17d",
+  "asset_id": "d0acb569-d94c-480e-bf53-e254fa786d2b",
+  "url": "https://www.blendkit.com/asset-gallery-detail/d0acb569-d94c-480e-bf53-e254fa786d2b/",
+  "faces": 334820,
+  "texture_max": 2048,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\toyota-land-crui_d0acb569-d94c-480e-bf53-e254fa786d2b\\toyota-land-cruiser-200_9694f176-7816-447b-8954-17ad599dd786.blend"
+  ]
+ },
+ "b501e06a-f9fa-47b3-a164-de6300c64ac9": {
+  "name": "Volvo S90",
+  "author": "Adam Wiese",
+  "licence": "royalty_free",
+  "asset_base_id": "b501e06a-f9fa-47b3-a164-de6300c64ac9",
+  "asset_id": "088b3f09-9fd8-46a6-8cb3-de0828248e9e",
+  "url": "https://www.blendkit.com/asset-gallery-detail/088b3f09-9fd8-46a6-8cb3-de0828248e9e/",
+  "faces": 325114,
+  "texture_max": 4096,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\volvo-s90_088b3f09-9fd8-46a6-8cb3-de0828248e9e\\volvo-s90_d21f4514-fe98-4413-9263-4ec338776469.blend"
+  ]
+ },
+ "d3d94329-838b-46c3-9cc1-1e07c4c7b705": {
+  "name": "Generic Sport Sedan 2022 PL",
+  "author": "Pierre-Louis Baril",
+  "licence": "royalty_free",
+  "asset_base_id": "d3d94329-838b-46c3-9cc1-1e07c4c7b705",
+  "asset_id": "174f4548-4b18-43b3-adf3-367cd146d913",
+  "url": "https://www.blendkit.com/asset-gallery-detail/174f4548-4b18-43b3-adf3-367cd146d913/",
+  "faces": 737525,
+  "texture_max": 8192,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\generic-sport-se_174f4548-4b18-43b3-adf3-367cd146d913\\generic-sport-sedan-2022-pl_8ad41730-8f3d-4581-88ab-b2627d640663.blend"
+  ]
+ },
+ "b6b859bd-dc4b-4700-990e-0a95115cffca": {
+  "name": "2020 Audi Q3 Sportback",
+  "author": "cgi Moon",
+  "licence": "royalty_free",
+  "asset_base_id": "b6b859bd-dc4b-4700-990e-0a95115cffca",
+  "asset_id": "84e85e41-a719-4830-93fc-00e5e8d0262d",
+  "url": "https://www.blendkit.com/asset-gallery-detail/84e85e41-a719-4830-93fc-00e5e8d0262d/",
+  "faces": 84149,
+  "texture_max": 2048,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\2020-audi-q3-spo_84e85e41-a719-4830-93fc-00e5e8d0262d\\2020-audi-q3-sportback_80be00c4-dc0e-4d90-bab0-1dbaee3e143f.blend"
+  ]
+ },
+ "29d62e78-8db8-4d19-bb24-074fae2879c7": {
+  "name": "Jotun Midsize Pickup Truck PL",
+  "author": "Pierre-Louis Baril",
+  "licence": "royalty_free",
+  "asset_base_id": "29d62e78-8db8-4d19-bb24-074fae2879c7",
+  "asset_id": "0d40b8ff-5c74-4b1f-9723-2d680b8d0341",
+  "url": "https://www.blendkit.com/asset-gallery-detail/0d40b8ff-5c74-4b1f-9723-2d680b8d0341/",
+  "faces": 1880931,
+  "texture_max": 4320,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\jotun-midsize-pi_0d40b8ff-5c74-4b1f-9723-2d680b8d0341\\jotun-midsize-pickup-truck-pl_35f28a8a-f607-4c11-b53a-8f62df340126.blend"
+  ]
+ },
+ "64f4b558-8ee7-4084-88e8-daeef765774e": {
+  "name": "Military Jeep",
+  "author": "Adeel afzal",
+  "licence": "royalty_free",
+  "asset_base_id": "64f4b558-8ee7-4084-88e8-daeef765774e",
+  "asset_id": "ed105ef9-1225-4f24-bd71-9947197e2a8d",
+  "url": "https://www.blendkit.com/asset-gallery-detail/ed105ef9-1225-4f24-bd71-9947197e2a8d/",
+  "faces": 195139,
+  "texture_max": 4096,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\military-jeep_ed105ef9-1225-4f24-bd71-9947197e2a8d\\military-jeep_793ebd32-111d-442d-ae4c-6dd44c2a193f.blend"
+  ]
+ },
+ "138473a4-c09a-437f-969f-2a0d471e5334": {
+  "name": "Suzuki GD 110",
+  "author": "REAL SCANS",
+  "licence": "royalty_free",
+  "asset_base_id": "138473a4-c09a-437f-969f-2a0d471e5334",
+  "asset_id": "6b631bd7-459d-466e-afc2-537607af2917",
+  "url": "https://www.blendkit.com/asset-gallery-detail/6b631bd7-459d-466e-afc2-537607af2917/",
+  "faces": 26973,
+  "texture_max": null,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\suzuki-gd-110_6b631bd7-459d-466e-afc2-537607af2917\\suzuki-gd-110_3cbd9fbd-281c-4628-b4f6-e9aad94176a9.blend"
+  ]
+ },
+ "b2ae0375-fa27-4a27-a87a-a41b068404e0": {
+  "name": "Motor Bike",
+  "author": "Adeel afzal",
+  "licence": "royalty_free",
+  "asset_base_id": "b2ae0375-fa27-4a27-a87a-a41b068404e0",
+  "asset_id": "e1bddb9f-78d4-4c3e-b427-3c04ba47dcf2",
+  "url": "https://www.blendkit.com/asset-gallery-detail/e1bddb9f-78d4-4c3e-b427-3c04ba47dcf2/",
+  "faces": 402839,
+  "texture_max": 4096,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\motor-bike_e1bddb9f-78d4-4c3e-b427-3c04ba47dcf2\\motor-bike_aa64ed73-6720-429b-b979-096b062edbc1.blend"
+  ]
+ },
+ "da5df680-9847-4ab4-b13a-d6a14f467cac": {
+  "name": "Bike",
+  "author": "Adeel afzal",
+  "licence": "royalty_free",
+  "asset_base_id": "da5df680-9847-4ab4-b13a-d6a14f467cac",
+  "asset_id": "f75ace18-fa31-430b-b0d7-55903b3e8f91",
+  "url": "https://www.blendkit.com/asset-gallery-detail/f75ace18-fa31-430b-b0d7-55903b3e8f91/",
+  "faces": 357685,
+  "texture_max": 4096,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\bike_f75ace18-fa31-430b-b0d7-55903b3e8f91\\bike_ab97ae54-f79e-4891-ac30-a3d108a7d0b8.blend"
+  ]
+ },
+ "0281b953-76d9-4b75-a239-957492987f29": {
+  "name": "Piaggio VESPA 125 GTR (1974) scooter",
+  "author": "Mesk911 ",
+  "licence": "royalty_free",
+  "asset_base_id": "0281b953-76d9-4b75-a239-957492987f29",
+  "asset_id": "73ac8bf6-c4bf-4314-acd5-dc448b769c79",
+  "url": "https://www.blendkit.com/asset-gallery-detail/73ac8bf6-c4bf-4314-acd5-dc448b769c79/",
+  "faces": 55604,
+  "texture_max": 2666,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\piaggio-vespa-12_73ac8bf6-c4bf-4314-acd5-dc448b769c79\\piaggio-vespa-125-gtr-1974-scooter_cdc833c9-8125-48c0-8239-6e23b3099b1f.blend"
+  ]
+ },
+ "a30c8001-3e0b-4410-8056-245943ac4df6": {
+  "name": "Neoplan Skyliner bus",
+  "author": "Hamid Bairouk",
+  "licence": "royalty_free",
+  "asset_base_id": "a30c8001-3e0b-4410-8056-245943ac4df6",
+  "asset_id": "a45fd4c9-909e-4aa8-a7f2-6e51f94eaa32",
+  "url": "https://www.blendkit.com/asset-gallery-detail/a45fd4c9-909e-4aa8-a7f2-6e51f94eaa32/",
+  "faces": 12503,
+  "texture_max": 4096,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\neoplan-skyliner_a45fd4c9-909e-4aa8-a7f2-6e51f94eaa32\\neoplan-skyliner-bus_33b08713-3866-4cb8-98c4-ab185d39646f.blend"
+  ]
+ },
+ "1dcca4af-6e33-4225-8103-aee2ddf21cb1": {
+  "name": "Hyundai veloster sport car",
+  "author": "AmJViZ ",
+  "licence": "royalty_free",
+  "asset_base_id": "1dcca4af-6e33-4225-8103-aee2ddf21cb1",
+  "asset_id": "1191ea28-f659-4766-aa80-0b454d8dc382",
+  "url": "https://www.blendkit.com/asset-gallery-detail/1191ea28-f659-4766-aa80-0b454d8dc382/",
+  "faces": 18168,
+  "texture_max": null,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\hyundai-veloster_1191ea28-f659-4766-aa80-0b454d8dc382\\hyundai-veloster-sport-car_8a855e08-f851-46d4-af05-3155e5cd4905.blend"
+  ]
+ },
+ "c92c4d1a-02b6-49c2-85f2-00c43497e6fa": {
+  "name": "Renault 5",
+  "author": "diaverx miky",
+  "licence": "royalty_free",
+  "asset_base_id": "c92c4d1a-02b6-49c2-85f2-00c43497e6fa",
+  "asset_id": "47828c79-8a32-4a65-871a-d982e1c427fd",
+  "url": "https://www.blendkit.com/asset-gallery-detail/47828c79-8a32-4a65-871a-d982e1c427fd/",
+  "faces": 473491,
+  "texture_max": null,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\renault-5_47828c79-8a32-4a65-871a-d982e1c427fd\\renault-5_81938925-c2c9-4ca5-8abc-04e0751057cf.blend"
+  ]
+ }
+}

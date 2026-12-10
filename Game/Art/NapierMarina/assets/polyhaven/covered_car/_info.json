@@ -1,0 +1,65 @@
+{
+ "info": {
+  "donated": true,
+  "name": "Covered Car",
+  "type": 2,
+  "authors": {
+   "MP": "All"
+  },
+  "info": null,
+  "staging": null,
+  "date_published": 1700611200,
+  "categories": [
+   "props",
+   "industrial",
+   "collection: hidden_alley"
+  ],
+  "tags": [
+   "garage",
+   "stored",
+   "vehicle",
+   "car",
+   "workshop",
+   "mechanic",
+   "automotive",
+   "repair shop",
+   "junkyard",
+   "scrapyard"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 12592,
+  "texel_density": 1301.910383709177,
+  "dimensions": [
+   1788.962960243225,
+   4380.25426864624,
+   1411.1130833625793
+  ],
+  "files_hash": "22592d3c2b16533339ed1bf4e4320e25e5a76cf2",
+  "description": "Free 8K model of a car under a worn, dusty fabric cover with natural folds and visible wheels- aged garage/industrial character.",
+  "sponsors": [
+   "121968951",
+   "128081732"
+  ],
+  "category_id": "ce832bb2-6034-5e17-aa05-541bbf248198",
+  "category": "Vehicles & Transport/Road Vehicles/Cars",
+  "collections": [
+   "hidden_alley"
+  ],
+  "attributes": {
+   "condition": [
+    "worn"
+   ],
+   "material": [
+    "fabric",
+    "rubber",
+    "metal"
+   ]
+  },
+  "img_version": "2b0decc8",
+  "download_count": 37161,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/covered_car.png?width=256&height=256&format=webp&v=2b0decc8"
+ }
+}

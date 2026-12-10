@@ -1,0 +1,42 @@
+{
+  "schema_version": 1,
+  "note": "An Unreal 'world' is one World Partition map with its own origin on the EPSG:7755 plane. Worlds share the master plane, so adjacent worlds line up by translation only.",
+  "worlds": {
+    "chn_mah_proto": {
+      "name": "Chennai to Mahabalipuram prototype",
+      "regions": ["CHN", "MAH"],
+      "clip_bbox_lonlat": [80.10, 12.58, 80.33, 13.16],
+      "osm_source": "geofabrik_southern_zone",
+      "building_fill_source": "overture_buildings_chn_mah",
+      "dem_tiles": ["Copernicus_DSM_COG_10_N12_00_E080_00_DEM", "Copernicus_DSM_COG_10_N13_00_E080_00_DEM"],
+      "origin": "l2_corner_nearest_clip_center",
+      "landmarks": {
+        "spawn": {"label": "Marina Beach", "osm_name_patterns": ["^Marina Beach$"], "search_lonlat": [80.283, 13.05], "search_radius_m": 3000},
+        "destination": {"label": "Shore Temple, Mahabalipuram", "osm_name_patterns": ["^Shore Temple"], "search_lonlat": [80.199, 12.617], "search_radius_m": 3000}
+      },
+      "heightmap": {"pixels_per_tile": 1009, "z_scale_percent": 100.0, "sea_floor_m": -5.0}
+    },
+    "chn_mah_compact": {
+      "name": "Chennai to Mahabalipuram, compact (Horizon-style compression)",
+      "regions": ["CHN", "MAH"],
+      "note": "Built by compose.py from chn_mah_proto's processed data: three real 1:1 pieces stacked north to south with the ECR stretches between them cut out. clip_bbox_lonlat and landmarks are replaced by the compose sidecar (Data/Processed/compose/chn_mah_compact.json).",
+      "clip_bbox_lonlat": [80.245, 12.94, 80.305, 13.095],
+      "osm_source": "geofabrik_southern_zone",
+      "building_fill_source": "overture_buildings_chn_mah",
+      "dem_tiles": ["Copernicus_DSM_COG_10_N12_00_E080_00_DEM", "Copernicus_DSM_COG_10_N13_00_E080_00_DEM"],
+      "origin": "l2_corner_nearest_clip_center",
+      "compose": {
+        "from_world": "chn_mah_proto",
+        "align_road_names": ["East Coast Road"],
+        "align_refs": ["SH49"],
+        "blend_m": 300,
+        "pieces": [
+          {"name": "chennai_core", "note": "Fort St George, Chepauk, Marina, Mylapore, San Thome, Adyar, Besant Nagar, ECR to Neelankarai", "bbox_lonlat": [80.245, 12.94, 80.305, 13.095]},
+          {"name": "muttukadu_kovalam", "note": "ECR at the Muttukadu backwaters and Kovalam beach", "bbox_lonlat": [80.215, 12.78, 80.27, 12.835]},
+          {"name": "mahabalipuram", "note": "Shore Temple, Five Rathas, Arjuna's Penance, the town", "bbox_lonlat": [80.165, 12.598, 80.21, 12.635]}
+        ]
+      },
+      "heightmap": {"pixels_per_tile": 1009, "z_scale_percent": 100.0, "sea_floor_m": -5.0}
+    }
+  }
+}

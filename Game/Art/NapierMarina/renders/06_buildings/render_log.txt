@@ -1,0 +1,11 @@
+2026-11-27 11:58 r1 CAM_a_kamarajar_eye 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 120s
+2026-11-27 11:59 r1 CAM_b_wallajah_junction 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 89s
+2026-11-27 12:01 r1 CAM_c_side_street 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 79s
+2026-11-27 12:03 r1 CAM_d_high_oblique 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 132s
+2026-11-27 12:04 r1 CAM_e_shopfront_closeup 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 88s
+2026-11-27 12:06 r1 CAM_f_facade_detail 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 92s
+2026-11-27 12:08 r1 CAM_g_rooftops 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 128s
+2026-11-27 12:10 r1 CAM_h_colonial 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 107s
+2026-11-27 13:08 r2 CAM_a_kamarajar_eye 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 126s
+2026-11-27 13:10 r2 CAM_e_shopfront_closeup 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 87s
+2026-11-27 13:11 r2 CAM_h_colonial 1920x1080 samples=160 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 107s

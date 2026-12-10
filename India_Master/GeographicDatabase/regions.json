@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "note": "Development focus regions. bbox_lonlat values are rough PLANNING extents [min_lon, min_lat, max_lon, max_lat] used only to group tiles and number aliases. They are not game geography; all playable geometry comes from the source datasets. Alias numbers are stable only while a region's extent is unchanged; the canonical tile id (IN-L2-E....-N....) is the permanent key.",
+  "regions": [
+    {"code": "CHN", "state": "TN", "name": "Chennai", "group": "Chennai", "phase": 0, "bbox_lonlat": [80.10, 12.88, 80.35, 13.25]},
+    {"code": "MAH", "state": "TN", "name": "Mahabalipuram and ECR corridor", "group": "Chennai", "phase": 0, "bbox_lonlat": [80.05, 12.55, 80.35, 12.88]},
+    {"code": "NCR", "state": "DL", "name": "Delhi NCR", "group": "Delhi", "phase": 1, "bbox_lonlat": [76.84, 28.30, 77.55, 28.90]},
+    {"code": "MUM", "state": "MH", "name": "Mumbai", "group": "Mumbai", "phase": 1, "bbox_lonlat": [72.77, 18.88, 73.10, 19.30]},
+    {"code": "HYD", "state": "TG", "name": "Hyderabad", "group": "Hyderabad", "phase": 1, "bbox_lonlat": [78.25, 17.25, 78.70, 17.60]},
+    {"code": "GOA", "state": "GA", "name": "Goa", "group": "Goa", "phase": 1, "bbox_lonlat": [73.68, 14.89, 74.34, 15.80]},
+    {"code": "BLR", "state": "KA", "name": "Bengaluru", "group": "Bengaluru", "phase": 1, "bbox_lonlat": [77.40, 12.80, 77.80, 13.15]},
+    {"code": "KOL", "state": "WB", "name": "Kolkata", "group": "Kolkata", "phase": 1, "bbox_lonlat": [88.20, 22.45, 88.50, 22.70]},
+    {"code": "JAI", "state": "RJ", "name": "Jaipur", "group": "Jaipur", "phase": 1, "bbox_lonlat": [75.65, 26.75, 75.95, 27.05]},
+    {"code": "AMD", "state": "GJ", "name": "Ahmedabad", "group": "Ahmedabad", "phase": 1, "bbox_lonlat": [72.45, 22.90, 72.70, 23.15]},
+    {"code": "KOC", "state": "KL", "name": "Kochi", "group": "Kochi", "phase": 1, "bbox_lonlat": [76.18, 9.85, 76.40, 10.10]},
+    {"code": "PUN", "state": "MH", "name": "Pune", "group": "Pune", "phase": 1, "bbox_lonlat": [73.70, 18.42, 74.00, 18.65]},
+    {"code": "VNS", "state": "UP", "name": "Varanasi", "group": "Varanasi", "phase": 1, "bbox_lonlat": [82.90, 25.25, 83.08, 25.40]},
+    {"code": "SXR", "state": "JK", "name": "Srinagar", "group": "Srinagar", "phase": 1, "bbox_lonlat": [74.70, 34.00, 74.95, 34.20]},
+    {"code": "LEH", "state": "LA", "name": "Leh", "group": "Leh and Ladakh", "phase": 1, "bbox_lonlat": [77.40, 33.95, 77.80, 34.30]},
+    {"code": "GUW", "state": "AS", "name": "Guwahati", "group": "Guwahati and Shillong", "phase": 1, "bbox_lonlat": [91.55, 26.05, 91.90, 26.25]},
+    {"code": "SHL", "state": "ML", "name": "Shillong", "group": "Guwahati and Shillong", "phase": 1, "bbox_lonlat": [91.80, 25.53, 91.95, 25.63]},
+    {"code": "JDH", "state": "RJ", "name": "Jodhpur", "group": "Jodhpur and Jaisalmer", "phase": 1, "bbox_lonlat": [72.95, 26.20, 73.10, 26.35]},
+    {"code": "JSM", "state": "RJ", "name": "Jaisalmer", "group": "Jodhpur and Jaisalmer", "phase": 1, "bbox_lonlat": [70.85, 26.87, 70.97, 26.95]},
+    {"code": "OTY", "state": "TN", "name": "Ooty and Coonoor", "group": "Ooty and Coonoor", "phase": 1, "bbox_lonlat": [76.65, 11.32, 76.85, 11.45]}
+  ]
+}

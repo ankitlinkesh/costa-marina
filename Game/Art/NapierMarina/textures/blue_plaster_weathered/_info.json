@@ -1,0 +1,58 @@
+{
+ "info": {
+  "type": 1,
+  "name": "Blue Plaster Weathered",
+  "categories": [
+   "wall",
+   "man made",
+   "plaster",
+   "outdoor"
+  ],
+  "tags": [
+   "old",
+   "weathered",
+   "worn",
+   "discolored",
+   "chipped",
+   "damaged",
+   "wall",
+   "plaster",
+   "plastered",
+   "deteriorated",
+   "exterior",
+   "blue",
+   "peeling",
+   "timeworn"
+  ],
+  "authors": {
+   "Amal Kumar": "All"
+  },
+  "max_resolution": [
+   16384,
+   16384
+  ],
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "date_published": 1748476800,
+  "staging": null,
+  "files_hash": "056e36148fa19d3ab040aa65914c11ecff3bebcf",
+  "description": "Free 16K texture of weathered blue exterior plaster, with peeling paint, chipped layers, rough flaking surface and muted underlying stains.",
+  "category_id": "ebaa964c-b45c-52e2-bd50-892d64616d87",
+  "category": "Concrete/Plaster & Stucco/Bare Plaster",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "painted",
+    "weathered",
+    "damaged"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "04ded35a",
+  "download_count": 8671,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/blue_plaster_weathered.png?width=256&height=256&format=webp&v=04ded35a"
+ }
+}

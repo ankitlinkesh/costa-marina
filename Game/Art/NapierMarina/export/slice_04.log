@@ -1,0 +1,582 @@
+00:00.391  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend"
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+[    1.1s] collections {'E4R_Terrain': 20} objects with GN instances: 0
+[    2.0s] E4R_Terrain 20 parts 2333125 polys
+[    6.9s] probe 615.68 778.21 {'E4R_Terrain': [{'z': 3.281, 'material': 'M4_Ground_bump'}]}
+00:09.312  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[    9.0s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   26.0s] baked MI_NM_Terrain_0_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_0.fbx'
+export finished in 0.0140 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   42.5s] baked MI_NM_Terrain_0_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_1.fbx'
+export finished in 0.0169 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   59.0s] baked MI_NM_Terrain_0_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_2.fbx'
+export finished in 0.0139 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   75.5s] baked MI_NM_Terrain_0_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_3.fbx'
+export finished in 0.0144 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   91.8s] baked MI_NM_Terrain_0_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_4.fbx'
+export finished in 0.0143 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  108.3s] baked MI_NM_Terrain_0_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_5.fbx'
+export finished in 0.0152 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  124.7s] baked MI_NM_Terrain_0_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_6.fbx'
+export finished in 0.0148 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  141.0s] baked MI_NM_Terrain_0_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_7.fbx'
+export finished in 0.0151 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  157.5s] baked MI_NM_Terrain_0_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_0_8.fbx'
+export finished in 0.0141 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  174.3s] baked MI_NM_Terrain_1_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_0.fbx'
+export finished in 0.0141 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  191.1s] baked MI_NM_Terrain_1_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_1.fbx'
+export finished in 0.0347 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  207.7s] baked MI_NM_Terrain_1_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_2.fbx'
+export finished in 0.0308 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  224.3s] baked MI_NM_Terrain_1_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_3.fbx'
+export finished in 0.0289 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  240.9s] baked MI_NM_Terrain_1_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_4.fbx'
+export finished in 0.0325 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  257.5s] baked MI_NM_Terrain_1_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_5.fbx'
+export finished in 0.0277 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  274.0s] baked MI_NM_Terrain_1_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_6.fbx'
+export finished in 0.0303 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  290.5s] baked MI_NM_Terrain_1_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_7.fbx'
+export finished in 0.0290 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  306.9s] baked MI_NM_Terrain_1_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_1_8.fbx'
+export finished in 0.0175 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  323.3s] baked MI_NM_Terrain_2_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_0.fbx'
+export finished in 0.0158 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  340.2s] baked MI_NM_Terrain_2_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_1.fbx'
+export finished in 0.0355 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  357.4s] baked MI_NM_Terrain_2_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_2.fbx'
+export finished in 0.0382 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  374.2s] baked MI_NM_Terrain_2_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_3.fbx'
+export finished in 0.0311 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  390.9s] baked MI_NM_Terrain_2_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_4.fbx'
+export finished in 0.0360 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  407.5s] baked MI_NM_Terrain_2_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_5.fbx'
+export finished in 0.0319 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  424.3s] baked MI_NM_Terrain_2_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_6.fbx'
+export finished in 0.0295 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  440.9s] baked MI_NM_Terrain_2_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_7.fbx'
+export finished in 0.0367 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  457.4s] baked MI_NM_Terrain_2_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_2_8.fbx'
+export finished in 0.0183 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  470.4s] baked MI_NM_Terrain_3_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_0.fbx'
+export finished in 0.0152 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  484.6s] baked MI_NM_Terrain_3_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_1.fbx'
+export finished in 0.0314 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  501.7s] baked MI_NM_Terrain_3_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_2.fbx'
+export finished in 0.0304 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  518.3s] baked MI_NM_Terrain_3_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_3.fbx'
+export finished in 0.0316 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  534.9s] baked MI_NM_Terrain_3_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_4.fbx'
+export finished in 0.0318 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  551.5s] baked MI_NM_Terrain_3_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_5.fbx'
+export finished in 0.0312 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  568.1s] baked MI_NM_Terrain_3_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_6.fbx'
+export finished in 0.0310 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  584.8s] baked MI_NM_Terrain_3_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_7.fbx'
+export finished in 0.0310 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  601.4s] baked MI_NM_Terrain_3_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_3_8.fbx'
+export finished in 0.0175 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  613.1s] baked MI_NM_Terrain_4_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_0.fbx'
+export finished in 0.0131 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  625.2s] baked MI_NM_Terrain_4_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_1.fbx'
+export finished in 0.0314 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  642.0s] baked MI_NM_Terrain_4_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_2.fbx'
+export finished in 0.0326 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  659.0s] baked MI_NM_Terrain_4_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_3.fbx'
+export finished in 0.0319 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  675.7s] baked MI_NM_Terrain_4_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_4.fbx'
+export finished in 0.0363 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  692.1s] baked MI_NM_Terrain_4_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_5.fbx'
+export finished in 0.0334 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  708.6s] baked MI_NM_Terrain_4_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_6.fbx'
+export finished in 0.0222 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  725.0s] baked MI_NM_Terrain_4_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_7.fbx'
+export finished in 0.0192 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  741.4s] baked MI_NM_Terrain_4_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_4_8.fbx'
+export finished in 0.0196 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  753.1s] baked MI_NM_Terrain_5_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_0.fbx'
+export finished in 0.0150 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  765.1s] baked MI_NM_Terrain_5_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_1.fbx'
+export finished in 0.0323 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  781.4s] baked MI_NM_Terrain_5_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_2.fbx'
+export finished in 0.0302 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  798.0s] baked MI_NM_Terrain_5_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_3.fbx'
+export finished in 0.0308 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  814.8s] baked MI_NM_Terrain_5_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_4.fbx'
+export finished in 0.0313 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  831.3s] baked MI_NM_Terrain_5_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_5.fbx'
+export finished in 0.0291 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  847.8s] baked MI_NM_Terrain_5_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_6.fbx'
+export finished in 0.0208 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  864.0s] baked MI_NM_Terrain_5_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_7.fbx'
+export finished in 0.0114 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  880.5s] baked MI_NM_Terrain_5_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_5_8.fbx'
+export finished in 0.0169 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  892.0s] baked MI_NM_Terrain_6_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_0.fbx'
+export finished in 0.0153 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  904.0s] baked MI_NM_Terrain_6_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_1.fbx'
+export finished in 0.0341 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  917.4s] baked MI_NM_Terrain_6_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_2.fbx'
+export finished in 0.0314 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  934.3s] baked MI_NM_Terrain_6_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_3.fbx'
+export finished in 0.0322 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  949.6s] baked MI_NM_Terrain_6_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_4.fbx'
+export finished in 0.0345 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  965.8s] baked MI_NM_Terrain_6_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_5.fbx'
+export finished in 0.0318 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  982.5s] baked MI_NM_Terrain_6_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_6.fbx'
+export finished in 0.0273 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  999.0s] baked MI_NM_Terrain_6_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_7.fbx'
+export finished in 0.0254 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1015.4s] baked MI_NM_Terrain_6_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_6_8.fbx'
+export finished in 0.0137 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1027.0s] baked MI_NM_Terrain_7_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_0.fbx'
+export finished in 0.0171 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1039.0s] baked MI_NM_Terrain_7_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_1.fbx'
+export finished in 0.0288 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1051.3s] baked MI_NM_Terrain_7_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_2.fbx'
+export finished in 0.0284 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1066.4s] baked MI_NM_Terrain_7_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_3.fbx'
+export finished in 0.0311 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1079.6s] baked MI_NM_Terrain_7_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_4.fbx'
+export finished in 0.0386 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1091.9s] baked MI_NM_Terrain_7_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_5.fbx'
+export finished in 0.0306 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1105.6s] baked MI_NM_Terrain_7_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_6.fbx'
+export finished in 0.0316 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1121.0s] baked MI_NM_Terrain_7_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_7.fbx'
+export finished in 0.0360 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1137.3s] baked MI_NM_Terrain_7_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_7_8.fbx'
+export finished in 0.0145 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1149.1s] baked MI_NM_Terrain_8_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_0.fbx'
+export finished in 0.0160 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1160.7s] baked MI_NM_Terrain_8_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_1.fbx'
+export finished in 0.0177 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1172.2s] baked MI_NM_Terrain_8_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_2.fbx'
+export finished in 0.0143 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1183.7s] baked MI_NM_Terrain_8_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_3.fbx'
+export finished in 0.0151 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1195.3s] baked MI_NM_Terrain_8_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_4.fbx'
+export finished in 0.0145 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1206.9s] baked MI_NM_Terrain_8_5
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_5.fbx'
+export finished in 0.0146 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1218.6s] baked MI_NM_Terrain_8_6
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_6.fbx'
+export finished in 0.0150 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1230.2s] baked MI_NM_Terrain_8_7
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_7.fbx'
+export finished in 0.0156 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[ 1242.1s] baked MI_NM_Terrain_8_8
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_terrain\\meshes/SM_Terrain_8_8.fbx'
+export finished in 0.0146 sec.
+[ 1242.2s] E4R_Terrain -> 81 tiles
+[ 1242.2s] SELFCHECK meshes=81 per_collection={'E4R_Terrain': 81} materials=81 bakes=243 tris=4666250 fallbacks=0 missing=[]
+EXPORT_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

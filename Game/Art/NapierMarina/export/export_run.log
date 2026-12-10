@@ -1,0 +1,376 @@
+﻿00:00.281  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\05_landmarks.blend"
+00:00.359  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.375  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:00.453  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend', '//04_beach_sea.blend', parent '<direct>'
+00:00.484  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\07_dressing.blend', '//07_dressing.blend', parent '<direct>'
+00:00.703  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+00:03.375  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[    1.0s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+[    1.2s] 39 local meshes, 79 instance empties, 6 source collections: ['SRC5_potted_plant_01', 'SRC5_potted_plant_02', 'SRC_rain_tree_forest_tree', 'SRC_neem_tree', 'SRC_jacaranda_as_gulmohar', 'SRC_palm_medium_dense']
+blender.exe : C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\05_landmarks_export.py:343: 
+DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+At line:27 char:1
++ & "$A\Tools\blender\blender-5.3.0-windows-x64\blender.exe" -b --facto ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (C:\Users\Ankit ... in Blender 6.0:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+  if m is None or not m.use_nodes:
+[    1.2s] 52 material variants to bake (15 text-plane)
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   12.1s] baked MI_NM_WM_Lawn tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   22.3s] baked MI_NM_WM_BlackGranite tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   32.5s] baked MI_NM_WM_DarkColumn tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   44.7s] baked MI_NM_WM_Globe tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   55.0s] baked MI_NM_WM_Granite tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   65.3s] baked MI_NM_WM_GraniteSmooth tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   81.7s] baked MI_NM_WM_txt_wm_dedication unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   98.6s] baked MI_NM_WM_txt_wm_tam_plinth unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  114.9s] baked MI_NM_WM_txt_wm_eng_lower unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  130.9s] baked MI_NM_WM_txt_wm_eng_upper unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  147.1s] baked MI_NM_WM_txt_wm_war_memorial unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  164.3s] baked MI_NM_WM_txt_wm_tel_lower unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  181.3s] baked MI_NM_WM_txt_wm_tel_upper unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  198.3s] baked MI_NM_WM_txt_wm_kan_lower unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  215.0s] baked MI_NM_WM_txt_wm_kan_upper unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  232.2s] baked MI_NM_WM_txt_wm_tam_lower unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  249.1s] baked MI_NM_WM_txt_wm_tam_upper unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  265.5s] baked MI_NM_WM_txt_wm_units_w unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  282.3s] baked MI_NM_WM_txt_wm_pier_1971 unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  298.5s] baked MI_NM_WM_txt_wm_units_e unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  315.0s] baked MI_NM_WM_txt_wm_pier_1947 unique
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  324.8s] baked MI_NM_WM_Brass tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  335.6s] baked MI_NM_WM_Balustrade_p1 tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  345.9s] baked MI_NM_WM_Pavers tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  356.3s] baked MI_NM_WM_PergolaStone tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  366.1s] baked MI_NM_WM_FlagStaff tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  376.4s] baked MI_NM_WM_Hedge tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  386.1s] baked MI_NM_SH_Finial tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  396.4s] baked MI_NM_SH_Brick tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  406.2s] baked MI_NM_SH_Interior tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  416.3s] baked MI_NM_SH_DomeTiles tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  426.6s] baked MI_NM_SH_Granite tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  436.6s] baked MI_NM_SH_RoofTiles tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  446.5s] baked MI_NM_SH_Stripes tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  457.3s] baked MI_NM_SH_Stucco_p1 tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  467.1s] baked MI_NM_SH_VoussoirRed tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  477.0s] baked MI_NM_SH_VoussoirWhite tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  486.8s] baked MI_NM_SH_Window tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  496.9s] baked MI_NM_SH_Lawn tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  507.2s] baked MI_NM_SH_Walk tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  517.1s] baked MI_NM_SH_FenceKerb tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  526.9s] baked MI_NM_SH_Fence tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  537.2s] baked MI_NM_SH_Hedge tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  547.0s] baked MI_NM_CP_Finial tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  556.7s] baked MI_NM_CP_Verandah tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  566.5s] baked MI_NM_CP_Dome tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  576.8s] baked MI_NM_CP_Plinth tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  586.5s] baked MI_NM_CP_OchreFrieze tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  597.3s] baked MI_NM_CP_RedLime_p1 tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  607.6s] baked MI_NM_CP_WhiteTrim tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  617.5s] baked MI_NM_CP_Window tiled
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  627.7s] baked MI_NM_CP_Lawn tiled
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_Lawn.fbx'
+export finished in 0.0108 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_Monument.fbx'
+export finished in 0.0163 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_dedication.fbx'
+export finished in 0.0042 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tamil_back.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_eng_lower_0.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_eng_upper_0.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_war_memorial.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tel_lower_1.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tel_upper_1.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_kan_lower_2.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_kan_upper_2.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tam_lower_3.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tam_upper_3.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_units_n1.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_pier_n1.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_units_1.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_pier_1.fbx'
+export finished in 0.0038 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_IslandWorks.fbx'
+export finished in 0.0119 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_n82.fbx'
+export finished in 0.0046 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_8.fbx'
+export finished in 0.0036 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_118.fbx'
+export finished in 0.0037 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_188.fbx'
+export finished in 0.0044 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_n1_n1.fbx'
+export finished in 0.0046 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_n1_1.fbx'
+export finished in 0.0048 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_1_n1.fbx'
+export finished in 0.0055 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_1_1.fbx'
+export finished in 0.0073 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Building.fbx'
+export finished in 0.0578 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Lawn.fbx'
+export finished in 0.0086 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Walk.fbx'
+export finished in 0.0037 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Fence.fbx'
+export finished in 0.0135 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_hedge_n1.fbx'
+export finished in 0.0090 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_hedge_1.fbx'
+export finished in 0.0065 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_kalas.fbx'
+export finished in 0.0540 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_annex_w.fbx'
+export finished in 0.0219 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_annex_e.fbx'
+export finished in 0.0179 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_humayun.fbx'
+export finished in 0.0418 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_annex_ne.fbx'
+export finished in 0.0214 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_Gateway.fbx'
+export finished in 0.0100 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_Lawn.fbx'
+export finished in 0.0175 sec.
+[  630.6s] exported 39 meshes
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_potted_plant_01.fbx'
+export finished in 0.1453 sec.
+[  633.0s] prop SM_potted_plant_01 2 slots 4 instances ['opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_potted_plant_02.fbx'
+export finished in 0.0486 sec.
+[  635.1s] prop SM_potted_plant_02 2 slots 4 instances ['opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_rain_tree_forest_tree.fbx'
+export finished in 0.1678 sec.
+[  635.8s] prop SM_rain_tree_forest_tree 5 slots 25 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+Warning: No mesh data to join
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_neem_tree.fbx'
+export finished in 0.7415 sec.
+[  638.2s] prop SM_neem_tree 4 slots 21 instances ['opaque', 'opaque', 'opaque', 'opaque']
+Warning: No mesh data to join
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_jacaranda_as_gulmohar.fbx'
+export finished in 4.2201 sec.
+[  645.4s] prop SM_jacaranda_as_gulmohar 3 slots 22 instances ['opaque', 'opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_palm_medium_dense.fbx'
+export finished in 0.0497 sec.
+[  645.7s] prop SM_palm_medium_dense 4 slots 3 instances ['opaque', 'opaque', 'opaque', 'opaque']
+[  645.7s] SELFCHECK meshes=39 props=6 prop_instances=79 materials=52 bakes=156 fallbacks=0 missing=[] ground_z={'min': 4.095, 'max': 5.413}
+EXPORT_OK
+
+Blender quit

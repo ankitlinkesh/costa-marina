@@ -1,0 +1,128 @@
+{
+ "f9c65ca8-8ad7-4b2b-80c1-b3634862da1d": {
+  "name": "Palm Tree Medium Dense",
+  "author": "Amanpreet Bajwa",
+  "licence": "cc_zero",
+  "asset_base_id": "f9c65ca8-8ad7-4b2b-80c1-b3634862da1d",
+  "asset_id": "a0afd1bf-1b58-4123-b197-b5f90d239097",
+  "url": "https://www.blendkit.com/asset-gallery-detail/a0afd1bf-1b58-4123-b197-b5f90d239097/",
+  "faces": 15851,
+  "texture_max": 2048,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\palm-tree-medium_a0afd1bf-1b58-4123-b197-b5f90d239097\\palm-tree-medium-dense_987e7d62-f0d3-4920-b188-e7c451f6b171.blend"
+  ]
+ },
+ "4a6c48f7-bad1-4093-ac8a-1d3e6c4abf7e": {
+  "name": "Bent Coconut Palm Tree",
+  "author": "Haseeb Ahmed",
+  "licence": "royalty_free",
+  "asset_base_id": "4a6c48f7-bad1-4093-ac8a-1d3e6c4abf7e",
+  "asset_id": "29ae795b-7dd3-41f2-9bc8-49f67234e805",
+  "url": "https://www.blendkit.com/asset-gallery-detail/29ae795b-7dd3-41f2-9bc8-49f67234e805/",
+  "faces": 4390,
+  "texture_max": 2048,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\bent-coconut-pal_29ae795b-7dd3-41f2-9bc8-49f67234e805\\bent-coconut-palm-tree_eed91514-e67a-4cac-b0c8-99f6c83900e3.blend"
+  ]
+ },
+ "79f39744-16e0-4957-9f7f-247f15089c67": {
+  "name": "Scooter",
+  "author": "Russo 3D",
+  "licence": "royalty_free",
+  "asset_base_id": "79f39744-16e0-4957-9f7f-247f15089c67",
+  "asset_id": "75b5cfa5-b8af-49da-a973-12697bfe74ba",
+  "url": "https://www.blendkit.com/asset-gallery-detail/75b5cfa5-b8af-49da-a973-12697bfe74ba/",
+  "faces": 12080,
+  "texture_max": 2048,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\scooter_75b5cfa5-b8af-49da-a973-12697bfe74ba\\scooter_40b500d3-b07c-438c-8d9c-8a021ce8ec01.blend"
+  ]
+ },
+ "32783d96-735c-4365-9bf4-818b9fc39727": {
+  "name": "Vintage Bicycle",
+  "author": "Theo M\u00fcller",
+  "licence": "royalty_free",
+  "asset_base_id": "32783d96-735c-4365-9bf4-818b9fc39727",
+  "asset_id": "ad1542d4-2e1d-4876-8443-e2e98965f60a",
+  "url": "https://www.blendkit.com/asset-gallery-detail/ad1542d4-2e1d-4876-8443-e2e98965f60a/",
+  "faces": 137203,
+  "texture_max": 2881,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\vintage-bicycle_ad1542d4-2e1d-4876-8443-e2e98965f60a\\vintage-bicycle_28e092d4-4461-463b-ac32-556f6420b286.blend"
+  ]
+ },
+ "7f8a772f-7aed-4004-85e4-5400956eedef": {
+  "name": "Bus Shelter",
+  "author": "vova12zx ",
+  "licence": "royalty_free",
+  "asset_base_id": "7f8a772f-7aed-4004-85e4-5400956eedef",
+  "asset_id": "2d861f27-13fa-4450-b8b0-cf7545551c58",
+  "url": "https://www.blendkit.com/asset-gallery-detail/2d861f27-13fa-4450-b8b0-cf7545551c58/",
+  "faces": null,
+  "texture_max": null,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\bus-shelter_2d861f27-13fa-4450-b8b0-cf7545551c58\\bus-shelter_310e3afc-846c-4b6e-8fcf-14d4515e35b7.blend"
+  ]
+ },
+ "5cae4453-b316-4675-a498-cea9bc33fc2d": {
+  "name": "Concrete Bollard (Photoscanned)",
+  "author": "Nik Kottmann",
+  "licence": "cc_zero",
+  "asset_base_id": "5cae4453-b316-4675-a498-cea9bc33fc2d",
+  "asset_id": "b440263b-1969-4cec-8da4-e15e1bd76e98",
+  "url": "https://www.blendkit.com/asset-gallery-detail/b440263b-1969-4cec-8da4-e15e1bd76e98/",
+  "faces": 8312,
+  "texture_max": null,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\concrete-bollard_b440263b-1969-4cec-8da4-e15e1bd76e98\\concrete-bollard-photoscanned_906df2a8-a79c-4900-a474-8d2e90495f7c.blend"
+  ]
+ },
+ "ea8e7a27-6b9f-47eb-9be1-8ed2b5bdb4d2": {
+  "name": "Concrete Bench",
+  "author": "Flareworks Studio",
+  "licence": "royalty_free",
+  "asset_base_id": "ea8e7a27-6b9f-47eb-9be1-8ed2b5bdb4d2",
+  "asset_id": "e7820ce4-6d35-4cbd-9723-48b5204429eb",
+  "url": "https://www.blendkit.com/asset-gallery-detail/e7820ce4-6d35-4cbd-9723-48b5204429eb/",
+  "faces": 602,
+  "texture_max": 2048,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\concrete-bench_e7820ce4-6d35-4cbd-9723-48b5204429eb\\concrete-bench_3e310fe5-7e3a-4ce0-b806-67a22321e34e.blend"
+  ]
+ },
+ "1734b815-4aa9-4341-9496-aa60a60f6bfb": {
+  "name": "Forest Tree",
+  "author": "Bipro Fx",
+  "licence": "royalty_free",
+  "asset_base_id": "1734b815-4aa9-4341-9496-aa60a60f6bfb",
+  "asset_id": "61c8dbea-66e4-4d3c-bddc-e0593f4b3266",
+  "url": "https://www.blendkit.com/asset-gallery-detail/61c8dbea-66e4-4d3c-bddc-e0593f4b3266/",
+  "faces": 98116,
+  "texture_max": 1024,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\forest-tree_61c8dbea-66e4-4d3c-bddc-e0593f4b3266\\forest-tree_e6cbedd5-aa92-446f-b8e4-50bcf5845fb2.blend"
+  ]
+ },
+ "30c622b5-b9a8-473f-8fd1-6f616ce517de": {
+  "name": "Tree",
+  "author": "Toby Noby",
+  "licence": "royalty_free",
+  "asset_base_id": "30c622b5-b9a8-473f-8fd1-6f616ce517de",
+  "asset_id": "001e3ecc-e418-4db1-984b-6ed92c88a741",
+  "url": "https://www.blendkit.com/asset-gallery-detail/001e3ecc-e418-4db1-984b-6ed92c88a741/",
+  "faces": 581293,
+  "texture_max": 2048,
+  "ok": true,
+  "libs": [
+   "C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\blendkit\\models\\tree_001e3ecc-e418-4db1-984b-6ed92c88a741\\tree_0d11129a-3389-4960-8825-96db557ba030.blend"
+  ]
+ }
+}

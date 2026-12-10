@@ -1,0 +1,56 @@
+{
+ "info": {
+  "type": 2,
+  "name": "Plastic Crate 01",
+  "categories": [
+   "collection: project_lighthouse",
+   "props",
+   "containers"
+  ],
+  "tags": [
+   "beverage crate",
+   "milk crate",
+   "storage",
+   "crate",
+   "box",
+   "garage",
+   "workshop",
+   "retail"
+  ],
+  "description": "Free 4K model of a deep red plastic crate with lattice sides, cutout handles, and a worn GALLER STORAGE print. Realistic scuffs, grime, and sturdy ribs.",
+  "authors": {
+   "PierreB3D": "All"
+  },
+  "donated": true,
+  "max_resolution": [
+   4096,
+   4096
+  ],
+  "polycount": 18320,
+  "files_hash": "74d27ffa75c1d477708f4dd344d500b65d376a84",
+  "texel_density": 2983.682990693386,
+  "dimensions": [
+   298.00063371658325,
+   408.00413489341736,
+   264.1694247722626
+  ],
+  "date_published": 1780963200,
+  "staging": null,
+  "category_id": "6499c84b-386d-52a5-9bab-6e181db53769",
+  "category": "Containers & Storage/Boxes & Crates/Plastic Crates",
+  "collections": [
+   "project_lighthouse"
+  ],
+  "attributes": {
+   "condition": [
+    "worn"
+   ],
+   "material": [
+    "plastic"
+   ]
+  },
+  "img_version": "4a201d8b",
+  "download_count": 2164,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/plastic_crate_01.png?width=256&height=256&format=webp&v=4a201d8b"
+ }
+}

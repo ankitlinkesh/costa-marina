@@ -1,0 +1,693 @@
+{
+ "assets": {
+  "palm_medium_dense": {
+   "tris": 15851,
+   "dims_m": [
+    7.95,
+    8.11,
+    15.29
+   ],
+   "tex_max": 2048,
+   "file": "blendkit\\models\\palm-tree-medium_a0afd1bf-1b58-4123-b197-b5f90d239097\\palm-tree-medium-dense_987e7d62-f0d3-4920-b188-e7c451f6b171.blend"
+  },
+  "bent_coconut_palm": {
+   "tris": 4390,
+   "dims_m": [
+    5.49,
+    5.74,
+    11.05
+   ],
+   "tex_max": 2048,
+   "file": "blendkit\\models\\bent-coconut-pal_29ae795b-7dd3-41f2-9bc8-49f67234e805\\bent-coconut-palm-tree_eed91514-e67a-4cac-b0c8-99f6c83900e3.blend"
+  },
+  "rain_tree_forest_tree": {
+   "tris": 195639,
+   "dims_m": [
+    15.45,
+    14.49,
+    14.83
+   ],
+   "tex_max": 1024,
+   "file": "blendkit\\models\\forest-tree_61c8dbea-66e4-4d3c-bddc-e0593f4b3266\\forest-tree_e6cbedd5-aa92-446f-b8e4-50bcf5845fb2.blend"
+  },
+  "neem_tree": {
+   "tris": 734222,
+   "dims_m": [
+    10.94,
+    10.47,
+    18.53
+   ],
+   "tex_max": 2048,
+   "file": "blendkit\\models\\tree_001e3ecc-e418-4db1-984b-6ed92c88a741\\tree_0d11129a-3389-4960-8825-96db557ba030.blend"
+  },
+  "jacaranda_as_gulmohar": {
+   "tris": 3863832,
+   "dims_m": [
+    24.42,
+    19.15,
+    19.47
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\jacaranda_tree\\jacaranda_tree_2k.blend"
+  },
+  "shrub_02_0": {
+   "tris": 7590,
+   "dims_m": [
+    1.33,
+    1.49,
+    1.75
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_02\\shrub_02_2k.blend"
+  },
+  "shrub_02_1": {
+   "tris": 5242,
+   "dims_m": [
+    1.68,
+    1.48,
+    1.59
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_02\\shrub_02_2k.blend"
+  },
+  "shrub_02_2": {
+   "tris": 9234,
+   "dims_m": [
+    2.02,
+    2.06,
+    1.94
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_02\\shrub_02_2k.blend"
+  },
+  "shrub_02_3": {
+   "tris": 5188,
+   "dims_m": [
+    1.31,
+    1.48,
+    1.58
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_02\\shrub_02_2k.blend"
+  },
+  "shrub_03_0": {
+   "tris": 2385,
+   "dims_m": [
+    0.2,
+    0.15,
+    0.4
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_03\\shrub_03_2k.blend"
+  },
+  "shrub_03_1": {
+   "tris": 2134,
+   "dims_m": [
+    0.18,
+    0.12,
+    0.35
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_03\\shrub_03_2k.blend"
+  },
+  "shrub_03_2": {
+   "tris": 1790,
+   "dims_m": [
+    0.1,
+    0.11,
+    0.3
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_03\\shrub_03_2k.blend"
+  },
+  "shrub_03_3": {
+   "tris": 1978,
+   "dims_m": [
+    0.11,
+    0.09,
+    0.26
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_03\\shrub_03_2k.blend"
+  },
+  "shrub_04_0": {
+   "tris": 3726,
+   "dims_m": [
+    0.14,
+    0.11,
+    0.2
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_04\\shrub_04_2k.blend"
+  },
+  "shrub_04_1": {
+   "tris": 6589,
+   "dims_m": [
+    0.14,
+    0.17,
+    0.21
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_04\\shrub_04_2k.blend"
+  },
+  "shrub_04_2": {
+   "tris": 6177,
+   "dims_m": [
+    0.16,
+    0.17,
+    0.28
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_04\\shrub_04_2k.blend"
+  },
+  "shrub_04_3": {
+   "tris": 10835,
+   "dims_m": [
+    0.22,
+    0.19,
+    0.27
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_04\\shrub_04_2k.blend"
+  },
+  "bougainvillea_from_shrub_01_0": {
+   "tris": 8780,
+   "dims_m": [
+    0.23,
+    0.21,
+    0.37
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_01\\shrub_01_2k.blend"
+  },
+  "bougainvillea_from_shrub_01_1": {
+   "tris": 6064,
+   "dims_m": [
+    0.18,
+    0.18,
+    0.33
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_01\\shrub_01_2k.blend"
+  },
+  "bougainvillea_from_shrub_01_2": {
+   "tris": 5348,
+   "dims_m": [
+    0.16,
+    0.18,
+    0.29
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_01\\shrub_01_2k.blend"
+  },
+  "bougainvillea_from_shrub_01_3": {
+   "tris": 4040,
+   "dims_m": [
+    0.14,
+    0.15,
+    0.2
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_01\\shrub_01_2k.blend"
+  },
+  "bougainvillea_from_shrub_01_4": {
+   "tris": 3836,
+   "dims_m": [
+    0.09,
+    0.11,
+    0.18
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\shrub_01\\shrub_01_2k.blend"
+  },
+  "weed_plant_02_0": {
+   "tris": 2967,
+   "dims_m": [
+    0.22,
+    0.29,
+    0.07
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\weed_plant_02\\weed_plant_02_2k.blend"
+  },
+  "weed_plant_02_1": {
+   "tris": 2273,
+   "dims_m": [
+    0.19,
+    0.2,
+    0.07
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\weed_plant_02\\weed_plant_02_2k.blend"
+  },
+  "weed_plant_02_2": {
+   "tris": 1766,
+   "dims_m": [
+    0.14,
+    0.14,
+    0.05
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\weed_plant_02\\weed_plant_02_2k.blend"
+  },
+  "weed_plant_02_3": {
+   "tris": 1928,
+   "dims_m": [
+    0.15,
+    0.11,
+    0.04
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\weed_plant_02\\weed_plant_02_2k.blend"
+  },
+  "weed_plant_02_4": {
+   "tris": 2182,
+   "dims_m": [
+    0.12,
+    0.06,
+    0.04
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\weed_plant_02\\weed_plant_02_2k.blend"
+  },
+  "nettle_plant_0": {
+   "tris": 5896,
+   "dims_m": [
+    0.08,
+    0.09,
+    0.13
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\nettle_plant\\nettle_plant_2k.blend"
+  },
+  "nettle_plant_1": {
+   "tris": 5664,
+   "dims_m": [
+    0.07,
+    0.07,
+    0.1
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\nettle_plant\\nettle_plant_2k.blend"
+  },
+  "nettle_plant_2": {
+   "tris": 3592,
+   "dims_m": [
+    0.06,
+    0.04,
+    0.06
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\nettle_plant\\nettle_plant_2k.blend"
+  },
+  "nettle_plant_3": {
+   "tris": 1088,
+   "dims_m": [
+    0.06,
+    0.04,
+    0.02
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\nettle_plant\\nettle_plant_2k.blend"
+  },
+  "nettle_plant_4": {
+   "tris": 6984,
+   "dims_m": [
+    0.1,
+    0.09,
+    0.22
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\nettle_plant\\nettle_plant_2k.blend"
+  },
+  "nettle_plant_5": {
+   "tris": 8080,
+   "dims_m": [
+    0.08,
+    0.09,
+    0.19
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\nettle_plant\\nettle_plant_2k.blend"
+  },
+  "grass_bermuda_01_0": {
+   "tris": 12,
+   "dims_m": [
+    0.07,
+    0.08,
+    0.02
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_1": {
+   "tris": 12,
+   "dims_m": [
+    0.07,
+    0.06,
+    0.04
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_2": {
+   "tris": 19,
+   "dims_m": [
+    0.04,
+    0.07,
+    0.04
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_3": {
+   "tris": 12,
+   "dims_m": [
+    0.07,
+    0.08,
+    0.02
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_4": {
+   "tris": 12,
+   "dims_m": [
+    0.07,
+    0.06,
+    0.04
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_5": {
+   "tris": 19,
+   "dims_m": [
+    0.04,
+    0.07,
+    0.04
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_6": {
+   "tris": 17,
+   "dims_m": [
+    0.04,
+    0.03,
+    0.1
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_7": {
+   "tris": 8,
+   "dims_m": [
+    0.05,
+    0.02,
+    0.07
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_8": {
+   "tris": 20,
+   "dims_m": [
+    0.06,
+    0.09,
+    0.07
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_9": {
+   "tris": 14,
+   "dims_m": [
+    0.05,
+    0.02,
+    0.1
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_10": {
+   "tris": 24,
+   "dims_m": [
+    0.07,
+    0.04,
+    0.08
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "grass_bermuda_01_11": {
+   "tris": 30,
+   "dims_m": [
+    0.04,
+    0.03,
+    0.11
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\grass_bermuda_01\\grass_bermuda_01_2k.blend"
+  },
+  "concrete_bench": {
+   "tris": 1124,
+   "dims_m": [
+    1.45,
+    0.42,
+    0.42
+   ],
+   "tex_max": 2048,
+   "file": "blendkit\\models\\concrete-bench_e7820ce4-6d35-4cbd-9723-48b5204429eb\\concrete-bench_3e310fe5-7e3a-4ce0-b806-67a22321e34e.blend"
+  },
+  "concrete_bollard": {
+   "tris": 8312,
+   "dims_m": [
+    0.56,
+    0.56,
+    0.55
+   ],
+   "tex_max": 8192,
+   "file": "blendkit\\models\\concrete-bollard_b440263b-1969-4cec-8da4-e15e1bd76e98\\concrete-bollard-photoscanned_906df2a8-a79c-4900-a474-8d2e90495f7c.blend"
+  },
+  "bus_shelter": {
+   "tris": 6820,
+   "dims_m": [
+    15.0,
+    2.02,
+    2.68
+   ],
+   "tex_max": 5794,
+   "file": "blendkit\\models\\bus-shelter_2d861f27-13fa-4450-b8b0-cf7545551c58\\bus-shelter_310e3afc-846c-4b6e-8fcf-14d4515e35b7.blend"
+  },
+  "scooter": {
+   "tris": 16128,
+   "dims_m": [
+    0.85,
+    2.2,
+    1.35
+   ],
+   "tex_max": 2048,
+   "file": "blendkit\\models\\scooter_75b5cfa5-b8af-49da-a973-12697bfe74ba\\scooter_40b500d3-b07c-438c-8d9c-8a021ce8ec01.blend"
+  },
+  "vintage_bicycle": {
+   "tris": 277775,
+   "dims_m": [
+    0.57,
+    2.22,
+    1.23
+   ],
+   "tex_max": 2881,
+   "file": "blendkit\\models\\vintage-bicycle_ad1542d4-2e1d-4876-8443-e2e98965f60a\\vintage-bicycle_28e092d4-4461-463b-ac32-556f6420b286.blend"
+  },
+  "plastic_crate_01": {
+   "tris": 18320,
+   "dims_m": [
+    0.3,
+    0.41,
+    0.26
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\plastic_crate_01\\plastic_crate_01_2k.blend"
+  },
+  "plastic_crate_02": {
+   "tris": 5840,
+   "dims_m": [
+    0.51,
+    0.41,
+    0.25
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\plastic_crate_02\\plastic_crate_02_2k.blend"
+  },
+  "plastic_crate_03": {
+   "tris": 21740,
+   "dims_m": [
+    0.48,
+    0.26,
+    0.27
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\plastic_crate_03\\plastic_crate_03_2k.blend"
+  },
+  "wooden_crate_02": {
+   "tris": 5176,
+   "dims_m": [
+    1.17,
+    0.53,
+    0.46
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\wooden_crate_02\\wooden_crate_02_2k.blend"
+  },
+  "barrel_01": {
+   "tris": 2682,
+   "dims_m": [
+    0.56,
+    0.56,
+    0.88
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\Barrel_01\\Barrel_01_2k.blend"
+  },
+  "barrel_03": {
+   "tris": 1473,
+   "dims_m": [
+    0.63,
+    0.64,
+    0.93
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\barrel_03\\barrel_03_2k.blend"
+  },
+  "cardboard_box_01": {
+   "tris": 16952,
+   "dims_m": [
+    0.39,
+    0.52,
+    0.34
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\cardboard_box_01\\cardboard_box_01_2k.blend"
+  },
+  "plastic_monobloc_chair_01": {
+   "tris": 3356,
+   "dims_m": [
+    0.64,
+    0.63,
+    0.88
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\plastic_monobloc_chair_01\\plastic_monobloc_chair_01_2k.blend"
+  },
+  "trashbag": {
+   "tris": 4482,
+   "dims_m": [
+    0.53,
+    0.46,
+    0.57
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\trashbag\\trashbag_2k.blend"
+  },
+  "cement_bag": {
+   "tris": 844,
+   "dims_m": [
+    0.46,
+    0.7,
+    0.18
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\cement_bag\\cement_bag_2k.blend"
+  },
+  "bananas": {
+   "tris": 46868,
+   "dims_m": [
+    0.6,
+    0.24,
+    0.18
+   ],
+   "tex_max": 2048,
+   "file": "assets\\polyhaven\\bananas\\bananas_2k.blend"
+  },
+  "lamp_main_chennai": {
+   "tris": 106,
+   "designed": true
+  },
+  "lamp_median_chennai": {
+   "tris": 148,
+   "designed": true
+  },
+  "psc_pole": {
+   "tris": 346,
+   "designed": true
+  },
+  "tree_guard_brick": {
+   "tris": 72,
+   "designed": true
+  },
+  "wheelie_bin": {
+   "tris": 132,
+   "designed": true
+  },
+  "push_cart": {
+   "tris": 410,
+   "designed": true
+  },
+  "roadsign_road_adams": {
+   "tris": 44,
+   "designed": true
+  },
+  "roadsign_road_kamarajar": {
+   "tris": 44,
+   "designed": true
+  },
+  "roadsign_road_rajaji": {
+   "tris": 44,
+   "designed": true
+  },
+  "roadsign_road_sivananda": {
+   "tris": 44,
+   "designed": true
+  },
+  "roadsign_road_vhr": {
+   "tris": 44,
+   "designed": true
+  },
+  "roadsign_road_wallajah": {
+   "tris": 44,
+   "designed": true
+  }
+ },
+ "counts": {
+  "nettle": 14811,
+  "grass": 32589,
+  "tree_gulmohar": 1114,
+  "bicycle": 38,
+  "lamp_main": 168,
+  "weed": 18922,
+  "scooter": 121,
+  "bananas_crate": 51,
+  "chair": 41,
+  "cardboard": 44,
+  "barrel": 46,
+  "plastic_crate": 37,
+  "cement_bag": 47,
+  "crate": 47,
+  "trashbag": 35,
+  "epole": 92,
+  "tree_neem": 2639,
+  "tree_rain": 1284,
+  "roadsign": 9,
+  "lamp_median": 54,
+  "shrub": 4177,
+  "palm_b": 1080,
+  "bougainvillea": 214,
+  "bench": 10,
+  "bin": 5,
+  "bollard": 18,
+  "bus_shelter": 2,
+  "palm_a": 1503
+ },
+ "lamp_heads": 368
+}

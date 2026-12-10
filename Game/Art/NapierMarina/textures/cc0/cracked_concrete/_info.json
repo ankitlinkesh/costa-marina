@@ -1,0 +1,65 @@
+{
+ "source": "https://polyhaven.com/a/cracked_concrete",
+ "licence": "CC0",
+ "info": {
+  "name": "Cracked Concrete",
+  "type": 1,
+  "tags": [
+   "weathered",
+   "cracked",
+   "cracks",
+   "concrete",
+   "damaged",
+   "flat",
+   "floor",
+   "cracked cement",
+   "cemented floor",
+   "timeworn",
+   "deteriorated",
+   "battered",
+   "weatherbeaten",
+   "deteriorating",
+   "broken",
+   "chipped"
+  ],
+  "authors": {
+   "Dimitrios Savva": "All"
+  },
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "date_published": 1721865600,
+  "staging": null,
+  "sponsors": [
+   "26820710"
+  ],
+  "files_hash": "208c5ab7dd2547d92418ebf73cca1efed0e4a338",
+  "description": "Free 8K texture - weathered cracked concrete with large fractured plates, deep jagged fissures, chipped edges and subtle warm-gray color variation.",
+  "categories": [
+   "floor",
+   "man made",
+   "concrete",
+   "plaster-concrete"
+  ],
+  "category_id": "0a7b70c3-bc79-531b-8cf3-cadeb4cbf686",
+  "category": "Concrete/Cast Walls & Floors/Bare Cast",
+  "attributes": {
+   "surface_use": "floor",
+   "condition": [
+    "weathered",
+    "cracked",
+    "damaged"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "bd50940c",
+  "download_count": 42362,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/cracked_concrete.png?width=256&height=256&format=webp&v=bd50940c"
+ }
+}

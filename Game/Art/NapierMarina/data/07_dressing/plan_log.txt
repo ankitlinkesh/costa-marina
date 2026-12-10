@@ -1,0 +1,2 @@
+no stop at R
+79198 {np.str_('nettle'): 14811, np.str_('grass'): 32589, 'tree_gulmohar': 1114, 'bicycle': 38, 'lamp_main': 168, np.str_('weed'): 18922, 'scooter': 121, 'bananas_crate': 51, 'chair': 41, 'cardboard': 44, 'barrel': 46, 'plastic_crate': 37, 'cement_bag': 47, 'crate': 47, 'trashbag': 35, 'epole': 92, 'tree_neem': 2639, 'tree_rain': 1284, 'roadsign': 9, 'lamp_median': 54, 'shrub': 4177, 'palm_b': 1080, 'bougainvillea': 214, 'bench': 10, 'bin': 5, 'bollard': 18, 'bus_shelter': 2, 'palm_a': 1503}

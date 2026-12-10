@@ -1,0 +1,65 @@
+{
+ "info": {
+  "donated": true,
+  "date_published": 1668643200,
+  "name": "Red Plaster Weathered",
+  "categories": [
+   "outdoor",
+   "man made",
+   "wall",
+   "dirty",
+   "plaster-concrete",
+   "plaster"
+  ],
+  "type": 1,
+  "staging": null,
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "tags": [
+   "weathered",
+   "red",
+   "wall",
+   "old",
+   "worn",
+   "damaged",
+   "discolored",
+   "stained",
+   "cracked",
+   "brown",
+   "dirty",
+   "plaster",
+   "house"
+  ],
+  "info": null,
+  "authors": {
+   "Amal Kumar": "All"
+  },
+  "sponsors": [
+   "3237733"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "4850592f5d66ffa9b6513a1cf9686b8285c3d129",
+  "description": "Free 8K texture of weathered red plaster with worn, cracked, and stained surface, brown dirt streaks, subtle roughness, chipped edges and pitted details.",
+  "category_id": "ebaa964c-b45c-52e2-bd50-892d64616d87",
+  "category": "Concrete/Plaster & Stucco/Bare Plaster",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "weathered",
+    "damaged",
+    "cracked",
+    "worn"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "6ef18376",
+  "download_count": 61972,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/red_plaster_weathered.png?width=256&height=256&format=webp&v=6ef18376"
+ }
+}

@@ -1,0 +1,17 @@
+2026-11-26 22:26 r1 CAM_a_beach_eye_waves 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 615s
+2026-11-26 22:33 r1 CAM_b_swash_low 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 437s
+2026-11-26 22:39 r1 CAM_c_promenade_to_sea 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 336s
+2026-11-26 22:43 r1 CAM_d_bridge_to_mouth 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 248s
+2026-11-26 22:45 r1 CAM_e_bank_waterline 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 103s
+2026-11-26 23:14 r1 CAM_f_high_oblique 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 1772s
+2026-11-26 23:26 r1 CAM_g_swash_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 711s
+2026-11-26 23:29 r1 CAM_h_hyacinth_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 138s
+2026-11-26 23:38 r1 CAM_i_wrack_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 593s
+2026-11-26 23:41 r1 CAM_j_promenade_steps 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 147s
+2026-11-26 23:48 r2 CAM_h_hyacinth_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 117s
+2026-11-26 23:58 r2 CAM_i_wrack_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 618s
+2026-11-27 00:00 r2 CAM_j_promenade_steps 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 148s
+2026-11-27 00:02 r2 CAM_e_bank_waterline 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 99s
+2026-11-27 00:14 r3 CAM_g_swash_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 653s
+2026-11-27 00:15 r3 CAM_e_bank_waterline 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 97s
+2026-11-27 00:22 r3 CAM_b_swash_low 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 429s

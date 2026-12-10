@@ -1,0 +1,66 @@
+[    2.4s] terrain BVH tiles 16
+[    2.5s] seam lattices done
+[    2.7s] envelopes done
+[    3.6s] ribbons 44 gullies 446
+[    4.0s] junction patches 17
+[    4.4s] asphalt BVH built
+[    4.7s] kerbs placed: 13263 units, 21 modules
+[    7.2s] footpaths 95
+[    7.3s] medians 9
+[    7.8s] bridges [{'al': 'SIVA', 's0': 401.0, 's1': 418.0}, {'al': 'WALL', 's0': 191.5, 's1': 220.5}]
+[   12.6s] minor roads 138 pieces in 13 tiles
+[   12.8s] markings 23
+[   12.9s] gullies 446
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\03_roads_build.py:1620: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+[   13.4s] materials 17
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\03_roads_build.py:2070: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+{
+ "envelope_K_max_lift_m": 0.125,
+ "envelope_SIVA_max_lift_m": 4.892,
+ "envelope_WALL_max_lift_m": 6.366,
+ "envelope_VHR_max_lift_m": 0.052,
+ "envelope_ADAMS_max_lift_m": 0.079,
+ "envelope_RES1_max_lift_m": 0.116,
+ "envelope_RES2_max_lift_m": 0.036,
+ "envelope_R_max_lift_m": 0.152,
+ "envelope_VARUNA_max_lift_m": 0.13,
+ "envelope_RNB_max_lift_m": 0.044,
+ "envelope_RNE_max_lift_m": 0.041,
+ "envelope_L9_max_lift_m": 0.047,
+ "envelope_RSB_max_lift_m": 0.038,
+ "envelope_SL_max_lift_m": 0.015,
+ "envelope_MU_max_lift_m": 0.084,
+ "envelope_MW_max_lift_m": 0.097,
+ "envelope_ME_max_lift_m": 0.059,
+ "envelope_RNORTH_max_lift_m": 0.06,
+ "envelope_RN1_max_lift_m": 0.085,
+ "envelope_RSN_max_lift_m": 0.037,
+ "envelope_SVC_E_max_lift_m": 0.066,
+ "canal_bridges": [
+  {
+   "al": "SIVA",
+   "s0": 401.0,
+   "s1": 418.0
+  },
+  {
+   "al": "WALL",
+   "s0": 191.5,
+   "s1": 220.5
+  }
+ ],
+ "minor_lane_pieces": 138,
+ "sun_11h_IST": {
+  "azimuth": 157.5,
+  "elevation": 53.7
+ },
+ "road_triangles_excl_instances": 1367337,
+ "kerb_units": 13263,
+ "objects": 401
+}
+Info: Saved as "03_roads.blend"
+[   14.0s] saved C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

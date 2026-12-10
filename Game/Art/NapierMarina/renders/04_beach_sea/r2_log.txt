@@ -1,0 +1,22 @@
+00:00.281  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend"
+00:00.391  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.750  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+00:00.766  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:02.203  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+CYCLES DEVICE: OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU
+00:02.750  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+01:58.953  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\r2_CAM_h_hyacinth_closeup.png'
+2026-11-26 23:48 r2 CAM_h_hyacinth_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 117s
+01:59.437  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+12:16.734  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\r2_CAM_i_wrack_closeup.png'
+2026-11-26 23:58 r2 CAM_i_wrack_closeup 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 618s
+12:17.219  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+14:45.203  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\r2_CAM_j_promenade_steps.png'
+2026-11-27 00:00 r2 CAM_j_promenade_steps 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 148s
+14:45.750  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+16:24.484  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\r2_CAM_e_bank_waterline.png'
+2026-11-27 00:02 r2 CAM_e_bank_waterline 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 99s
+done
+
+Blender quit

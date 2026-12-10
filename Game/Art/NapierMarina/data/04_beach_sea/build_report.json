@@ -1,0 +1,16 @@
+{
+ "sea_near_quads": 610396,
+ "swash_quads": 177094,
+ "hyacinth_instances": 30962,
+ "promenade_edge_pts": 422,
+ "ramp_length_m": 3.4,
+ "sun": {
+  "azimuth": 157.5,
+  "elevation": 53.7
+ },
+ "cam_d_block_fraction": 0.0,
+ "cam_h_mat_centre": [
+  716.0,
+  600.8
+ ]
+}

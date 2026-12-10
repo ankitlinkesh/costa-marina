@@ -1,0 +1,63 @@
+{
+ "info": {
+  "type": 2,
+  "name": "Modular Electric Cables",
+  "categories": [
+   "industrial"
+  ],
+  "authors": {
+   "Kuutti Siitonen": "All"
+  },
+  "donated": true,
+  "max_resolution": [
+   4096,
+   4096
+  ],
+  "polycount": 42078,
+  "texel_density": 4895.367987907014,
+  "dimensions": [
+   2076.6327381134033,
+   214.5041599869728,
+   757.2520458308203
+  ],
+  "staging": null,
+  "tags": [
+   "wiring",
+   "connectors",
+   "power supply",
+   "components",
+   "power",
+   "infrastructure",
+   "maintenance",
+   "junction box",
+   "breakers",
+   "transformer",
+   "circuit",
+   "electrical",
+   "underground",
+   "modular"
+  ],
+  "date_published": 1750204800,
+  "sponsors": [
+   "11109006",
+   "146648879"
+  ],
+  "files_hash": "824f792bf907b567d72a52da324c7a79e67b40cd",
+  "description": "Free 4K modular electric cables: industrial kit of wiring segments, junction boxes, connectors and bends; PBR-ready.",
+  "category_id": "d55fc33a-5556-5544-b0d0-716adccef479",
+  "category": "Industrial & Infrastructure/Electrical/Cables & Wiring",
+  "attributes": {
+   "condition": [
+    "worn"
+   ],
+   "material": [
+    "rubber",
+    "plastic",
+    "metal"
+   ]
+  },
+  "img_version": "14f7f9fc",
+  "download_count": 6692,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/modular_electric_cables.png?width=256&height=256&format=webp&v=14f7f9fc"
+ }
+}

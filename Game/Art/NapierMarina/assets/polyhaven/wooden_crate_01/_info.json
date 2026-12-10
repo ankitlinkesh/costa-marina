@@ -1,0 +1,65 @@
+{
+ "info": {
+  "date_published": 1645747200,
+  "name": "Wooden Crate 01",
+  "type": 2,
+  "staging": null,
+  "authors": {
+   "James Ray Cock": "All"
+  },
+  "categories": [
+   "containers",
+   "collection: smugglers_cove"
+  ],
+  "tags": [
+   "vintage",
+   "wood",
+   "old",
+   "wooden",
+   "fancy",
+   "colonial",
+   "chest",
+   "box",
+   "prop",
+   "antique",
+   "farmhouse",
+   "crate",
+   "maritime",
+   "commercial",
+   "container"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 6576,
+  "texel_density": 4578.689151712849,
+  "dimensions": [
+   825.2729177474976,
+   408.9537411928177,
+   349.6182831004262
+  ],
+  "files_hash": "1ac5d053ce4c72e3fbb4c3065e7979522bf1908e",
+  "description": "Free 8K model of a vintage wooden crate - weathered colonial chest with rope handles, metal rivets and latch; ideal as maritime, farmhouse or prop container.",
+  "category_id": "7db08e6b-4676-50ac-8387-ecec2d7ffeb2",
+  "category": "Containers & Storage/Boxes & Crates/Wooden Crates",
+  "sponsors": [
+   "7934315"
+  ],
+  "collections": [
+   "smugglers_cove"
+  ],
+  "attributes": {
+   "condition": [
+    "worn"
+   ],
+   "material": [
+    "wood",
+    "metal"
+   ]
+  },
+  "img_version": "3b8df674",
+  "download_count": 27246,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/wooden_crate_01.png?width=256&height=256&format=webp&v=3b8df674"
+ }
+}

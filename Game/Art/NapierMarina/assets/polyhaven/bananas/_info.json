@@ -1,0 +1,53 @@
+{
+ "info": {
+  "type": 2,
+  "name": "Bananas",
+  "tags": [
+   "banana bunch",
+   "yellow",
+   "single banana",
+   "ripe",
+   "fruit"
+  ],
+  "description": "Free 8K model of ripe bananas: four singles and a small bunch, clean geometry with natural curves, scuffed tips and speckled yellow skins.",
+  "authors": {
+   "Alexander Shulha": "All"
+  },
+  "donated": true,
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 46868,
+  "dimensions": [
+   600.0183820724487,
+   244.05436217784882,
+   178.7654608488083
+  ],
+  "date_published": 1781827200,
+  "staging": null,
+  "files_hash": "e0a8d2e4bad29eafcbff7fc2f6c6654fad7b2830",
+  "texel_density": 20064.536227194298,
+  "categories": [
+   "food",
+   "collection: project_lighthouse",
+   "nature"
+  ],
+  "category_id": "482e0c49-27e5-54ed-8039-54f7c4560e2d",
+  "category": "Food & Kitchen/Produce/Fruit",
+  "collections": [
+   "project_lighthouse"
+  ],
+  "attributes": {
+   "condition": [
+    "clean"
+   ],
+   "material": [
+    "food"
+   ]
+  },
+  "img_version": "366a19b4",
+  "download_count": 3666,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/bananas.png?width=256&height=256&format=webp&v=366a19b4"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "info": {
+  "date_published": 1660608000,
+  "name": "Painted Metal Shutter",
+  "categories": [
+   "man made",
+   "metal"
+  ],
+  "type": 1,
+  "staging": null,
+  "authors": {
+   "Dario Barresi": "Baking",
+   "Rico Cilliers": "Processing ",
+   "Charlotte Baglioni": "Photography"
+  },
+  "tags": [
+   "weathered",
+   "worn",
+   "dirty",
+   "stained",
+   "scratched",
+   "discolored",
+   "painted",
+   "metal",
+   "corrugated"
+  ],
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "10d2f71789c8dc02a4a0e6cbb20d021a6c032d42",
+  "description": "Free 8K texture of a painted corrugated metal shutter, weathered and worn with scratches, dirt, stains and subtle discoloration across ridged painted metal.",
+  "category_id": "da0d83ea-5e82-5d71-a933-ae328356e9d8",
+  "category": "Metal/Cladding & Shutters/Shutters & Doors",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "painted",
+    "weathered",
+    "worn",
+    "damaged"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "6d7d385a",
+  "download_count": 56565,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/painted_metal_shutter.png?width=256&height=256&format=webp&v=6d7d385a"
+ }
+}

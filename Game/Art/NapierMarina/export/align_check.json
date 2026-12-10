@@ -1,0 +1,31 @@
+{
+ "lawns": 3,
+ "worst_mean_abs": 0.239,
+ "over_0.3_mean": [],
+ "rows": [
+  {
+   "object": "LM_WM_Lawn",
+   "verts": 4422,
+   "mean": 0.239,
+   "min": 0.038,
+   "max": 0.439,
+   "p95_abs": 0.347
+  },
+  {
+   "object": "LM_SH_Lawn",
+   "verts": 3369,
+   "mean": 0.04,
+   "min": 0.038,
+   "max": 0.041,
+   "p95_abs": 0.04
+  },
+  {
+   "object": "LM_CP_Lawn",
+   "verts": 8362,
+   "mean": 0.04,
+   "min": 0.039,
+   "max": 0.042,
+   "p95_abs": 0.041
+  }
+ ]
+}

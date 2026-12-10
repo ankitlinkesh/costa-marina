@@ -1,0 +1,65 @@
+{
+ "info": {
+  "date_published": 1649980800,
+  "name": "Grass Bermuda 01",
+  "type": 2,
+  "staging": null,
+  "authors": {
+   "Rico Cilliers": "All"
+  },
+  "sponsors": [
+   "78546118"
+  ],
+  "categories": [
+   "grass",
+   "nature",
+   "ground cover",
+   "collection: smugglers_cove"
+  ],
+  "tags": [
+   "plant",
+   "grass",
+   "nature",
+   "shrub",
+   "field",
+   "foliage",
+   "natural",
+   "outdoor",
+   "botany",
+   "small",
+   "green",
+   "bermuda"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 223596,
+  "texel_density": 6391.7935310361845,
+  "dimensions": [
+   3135.906159877777,
+   1073.481559753418,
+   1059.9278211593628
+  ],
+  "files_hash": "2db18033b751b1c846f98e2797539d39f155a8dc",
+  "geonodes": true,
+  "description": "Free 8K model of dense Bermuda grass tuft with fine blades, varied green-yellow tones and a natural, slightly wild groundcover look. Geometry nodes scatter system.",
+  "category_id": "60ce9140-83ac-527c-af91-fea9996be033",
+  "category": "Nature/Ground Cover & Moss/Grass Tufts",
+  "collections": [
+   "smugglers_cove"
+  ],
+  "attributes": {
+   "condition": [
+    "clean"
+   ],
+   "geonodes": true,
+   "material": [
+    "plant"
+   ]
+  },
+  "img_version": "fd28a3b9",
+  "download_count": 107509,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/grass_bermuda_01.png?width=256&height=256&format=webp&v=fd28a3b9"
+ }
+}

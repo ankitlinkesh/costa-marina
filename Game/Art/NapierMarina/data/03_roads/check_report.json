@@ -1,0 +1,16 @@
+{
+ "seam_south_step_mm": [
+  -0.2,
+  2.3
+ ],
+ "seam_north_step_mm": [
+  0.0,
+  0.3
+ ],
+ "asphalt_above_ground_m": {
+  "min": 0.008,
+  "p01": 0.01,
+  "median": 0.0452
+ },
+ "asphalt_vertices_below_ground_pct": 0.0
+}

@@ -1,0 +1,53 @@
+ℹ️  blendkit: Verbose is enabled [11:17:04.142, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [11:17:04.143, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [11:17:04.144, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 6a359687-cb01-4c56-9d6b-3958bd3b1953
+ℹ️  blendkit: Created new search history step [11:17:04.152, search.py:2799]
+ℹ️  blendkit: No temporarily enabled addons to clean up [11:17:04.152, download.py:465]
+00:00.500  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\07_dressing.blend"
+00:01.422  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:01.437  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:01.531  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend', '//04_beach_sea.blend', parent '<direct>'
+00:01.562  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\06_buildings.blend', '//06_buildings.blend', parent '<direct>'
+00:01.953  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+ℹ️  blendkit: No temporarily enabled addons to clean up [11:19:59.498, download.py:465]
+03:03.422  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+CYCLES DEVICE: OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU
+03:29.031  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+04:27.094  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_a_kamarajar_eye.png'
+2026-11-27 11:21 t1 CAM_a_kamarajar_eye 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 85s
+04:56.078  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+05:42.640  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_c_side_street.png'
+2026-11-27 11:22 t1 CAM_c_side_street 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 76s
+06:15.390  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+07:08.781  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_d_high_oblique.png'
+2026-11-27 11:24 t1 CAM_d_high_oblique 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 85s
+07:42.219  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+08:29.687  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_l_shop_clutter.png'
+2026-11-27 11:25 t1 CAM_l_shop_clutter 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 80s
+09:04.906  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+09:47.531  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_m_pole_cables.png'
+2026-11-27 11:26 t1 CAM_m_pole_cables 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 77s
+10:20.640  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+11:11.906  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_n_street_tree.png'
+2026-11-27 11:28 t1 CAM_n_street_tree 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 82s
+11:45.609  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+12:41.140  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_k_promenade_furniture.png'
+2026-11-27 11:29 t1 CAM_k_promenade_furniture 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 89s
+13:10.750  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+13:54.344  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_p_night_wallajah.png'
+2026-11-27 11:31 t1 CAM_p_night_wallajah 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 73s
+14:22.859  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+15:14.281  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_o_bus_shelter.png'
+2026-11-27 11:32 t1 CAM_o_bus_shelter 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 80s
+15:44.656  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+16:38.703  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\07_dressing\_tests\t1_CAM_q_median_planting.png'
+2026-11-27 11:33 t1 CAM_q_median_planting 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 82s
+done
+ℹ️  blendkit: Unregistering Blendkit add-on [11:33:44.527, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [11:33:44.533, download.py:465]
+BlenderMCP addon unregistered
+
+Blender quit

@@ -1,0 +1,54 @@
+{
+ "source": "https://polyhaven.com/a/concrete",
+ "licence": "CC0",
+ "info": {
+  "type": 1,
+  "tags": [
+   "bare",
+   "old",
+   "weathered",
+   "panels"
+  ],
+  "date_published": 1529741694,
+  "name": "Concrete",
+  "old_id": 137,
+  "categories": [
+   "plaster-concrete",
+   "man made",
+   "dirty",
+   "outdoor",
+   "wall",
+   "concrete"
+  ],
+  "authors": {
+   "Rob Tuytel": "All"
+  },
+  "sponsors": [
+   "3237733"
+  ],
+  "dimensions": [
+   4000,
+   4000
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "3bb59b6818bb5d9bd9134368b6647a6f60173723",
+  "description": "Free 8K texture of weathered concrete panels with vertical grooves, surface pitting, dirt streaks and a rough, matte gray-brown finish.",
+  "category_id": "b4f089ac-1410-5388-bd51-34e956f0a0a5",
+  "category": "Concrete/Cast Walls & Floors/Board-Form & Panels",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "weathered",
+    "worn"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "1f522f1d",
+  "download_count": 92367,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/concrete.png?width=256&height=256&format=webp&v=1f522f1d"
+ }
+}

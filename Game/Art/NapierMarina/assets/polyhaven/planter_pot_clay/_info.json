@@ -1,0 +1,64 @@
+{
+ "info": {
+  "donated": true,
+  "name": "Planter Pot Clay",
+  "type": 2,
+  "info": null,
+  "authors": {
+   "Amal Kumar": "All"
+  },
+  "date_published": 1675641600,
+  "staging": null,
+  "categories": [
+   "containers",
+   "vases",
+   "collection: the_shed"
+  ],
+  "tags": [
+   "outdoor",
+   "mossy",
+   "dirty",
+   "used",
+   "worn",
+   "shed",
+   "garden",
+   "gardening",
+   "farmhouse",
+   "greenhouse",
+   "landscaping"
+  ],
+  "max_resolution": [
+   4096,
+   4096
+  ],
+  "polycount": 3080,
+  "texel_density": 6950.3651147291475,
+  "dimensions": [
+   265.9967243671417,
+   263.4630501270294,
+   221.87034250237048
+  ],
+  "sponsors": [
+   "20953239",
+   "95481047"
+  ],
+  "files_hash": "9add1027ddc7f4f0bcc83024d2bdf7715dea8b5d",
+  "description": "Free 4K model of a weathered terracotta planter: worn rim, chipped paint, mossy stains and gritty dirt with rough, aged clay surface.",
+  "category_id": "f7e11f2d-8cca-599d-b6b6-62c0ea0980ce",
+  "category": "Decor & Art/Vases & Vessels/Terracotta Pots",
+  "collections": [
+   "the_shed"
+  ],
+  "attributes": {
+   "condition": [
+    "weathered"
+   ],
+   "material": [
+    "ceramic"
+   ]
+  },
+  "img_version": "f6d6a277",
+  "download_count": 8477,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/planter_pot_clay.png?width=256&height=256&format=webp&v=f6d6a277"
+ }
+}

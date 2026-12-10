@@ -1,0 +1,165 @@
+00:00.266  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\05_landmarks.blend"
+00:00.344  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.359  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:00.438  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend', '//04_beach_sea.blend', parent '<direct>'
+00:00.469  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\07_dressing.blend', '//07_dressing.blend', parent '<direct>'
+00:00.734  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+00:03.797  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[    1.5s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+[    1.6s] 39 local meshes, 79 instance empties, 6 source collections: ['SRC5_potted_plant_01', 'SRC5_potted_plant_02', 'SRC_rain_tree_forest_tree', 'SRC_neem_tree', 'SRC_jacaranda_as_gulmohar', 'SRC_palm_medium_dense']
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\05_landmarks_export.py:349: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m is None or not m.use_nodes:
+[    1.7s] 52 material variants to bake (15 text-plane)
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_Lawn.fbx'
+export finished in 0.0117 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_Monument.fbx'
+export finished in 0.0124 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_dedication.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tamil_back.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_eng_lower_0.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_eng_upper_0.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_war_memorial.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tel_lower_1.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tel_upper_1.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_kan_lower_2.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_kan_upper_2.fbx'
+export finished in 0.0022 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tam_lower_3.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_tam_upper_3.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_units_n1.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_pier_n1.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_units_1.fbx'
+export finished in 0.0021 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_txt_pier_1.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_IslandWorks.fbx'
+export finished in 0.0119 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_n82.fbx'
+export finished in 0.0040 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_8.fbx'
+export finished in 0.0035 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_118.fbx'
+export finished in 0.0033 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_188.fbx'
+export finished in 0.0034 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_n1_n1.fbx'
+export finished in 0.0046 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_n1_1.fbx'
+export finished in 0.0045 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_1_n1.fbx'
+export finished in 0.0058 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_WM_hedge_walk_1_1.fbx'
+export finished in 0.0050 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Building.fbx'
+export finished in 0.0637 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Lawn.fbx'
+export finished in 0.0107 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Walk.fbx'
+export finished in 0.0034 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_Fence.fbx'
+export finished in 0.0132 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_hedge_n1.fbx'
+export finished in 0.0064 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_SH_hedge_1.fbx'
+export finished in 0.0065 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_kalas.fbx'
+export finished in 0.0584 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_annex_w.fbx'
+export finished in 0.0225 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_annex_e.fbx'
+export finished in 0.0170 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_humayun.fbx'
+export finished in 0.0434 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_annex_ne.fbx'
+export finished in 0.0211 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_Gateway.fbx'
+export finished in 0.0084 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\meshes/SM_LM_CP_Lawn.fbx'
+export finished in 0.0186 sec.
+[    4.6s] exported 39 meshes
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_potted_plant_01.fbx'
+export finished in 0.1624 sec.
+[    7.2s] prop SM_potted_plant_01 2 slots 4 instances ['opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_potted_plant_02.fbx'
+export finished in 0.0499 sec.
+[    9.5s] prop SM_potted_plant_02 2 slots 4 instances ['opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_rain_tree_forest_tree.fbx'
+export finished in 0.1722 sec.
+[   10.6s] prop SM_rain_tree_forest_tree 5 slots 25 instances ['masked', 'masked', 'masked', 'masked', 'opaque']
+Warning: No mesh data to join
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_neem_tree.fbx'
+export finished in 0.7542 sec.
+[   13.5s] prop SM_neem_tree 4 slots 21 instances ['opaque', 'opaque', 'opaque', 'masked']
+Warning: No mesh data to join
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_jacaranda_as_gulmohar.fbx'
+export finished in 4.3792 sec.
+[   21.5s] prop SM_jacaranda_as_gulmohar 3 slots 22 instances ['opaque', 'opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export\\05_landmarks\\props/SM_palm_medium_dense.fbx'
+export finished in 0.0259 sec.
+[   24.8s] prop SM_palm_medium_dense 4 slots 3 instances ['opaque', 'opaque', 'masked', 'masked']
+[   24.9s] SELFCHECK meshes=39 props=6 prop_instances=79 materials=52 bakes=0 fallbacks=0 missing=[] ground_z={'min': 4.095, 'max': 5.413}
+EXPORT_OK
+
+Blender quit
+
+real	0m27.983s
+user	0m0.000s
+sys	0m0.015s

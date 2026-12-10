@@ -1,0 +1,59 @@
+{
+ "info": {
+  "donated": true,
+  "date_published": 1668384000,
+  "name": "Plastic Monobloc Chair 01",
+  "type": 2,
+  "staging": null,
+  "authors": {
+   "Kuutti Siitonen": "All"
+  },
+  "info": null,
+  "sponsors": [
+   "26820710"
+  ],
+  "categories": [
+   "furniture",
+   "seating",
+   "collection: the_shed"
+  ],
+  "tags": [
+   "plastic",
+   "dirty",
+   "old",
+   "monobloc",
+   "outdoor",
+   "cheap",
+   "shed"
+  ],
+  "max_resolution": [
+   4096,
+   4096
+  ],
+  "polycount": 3356,
+  "texel_density": 2690.4013569013064,
+  "dimensions": [
+   641.8611407279968,
+   627.5919079780579,
+   879.8411972820759
+  ],
+  "files_hash": "fc7be38d51f2483fd3194fdbc6321cf5873742ae",
+  "description": "Free 4K model: weathered white plastic monobloc chair with scuffs, dirt and faded finish, classic cheap outdoor stacking design showing age and wear.",
+  "category_id": "11261ec6-df2b-5150-9904-684d2558070d",
+  "category": "Furniture/Seating/Chairs",
+  "collections": [
+   "the_shed"
+  ],
+  "attributes": {
+   "condition": [
+    "worn"
+   ],
+   "material": [
+    "plastic"
+   ]
+  },
+  "img_version": "cb7077d8",
+  "download_count": 34103,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/plastic_monobloc_chair_01.png?width=256&height=256&format=webp&v=cb7077d8"
+ }
+}

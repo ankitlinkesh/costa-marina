@@ -1,0 +1,66 @@
+{
+ "info": {
+  "name": "Utility Box 02",
+  "type": 2,
+  "authors": {
+   "James Ray Cock": "All"
+  },
+  "info": null,
+  "date_published": 1700784000,
+  "staging": null,
+  "categories": [
+   "structures",
+   "industrial",
+   "collection: hidden_alley"
+  ],
+  "tags": [
+   "utility",
+   "box",
+   "electrical",
+   "power",
+   "urban",
+   "city",
+   "road",
+   "circuit",
+   "breakers",
+   "transformer",
+   "distributionpanel",
+   "junction box",
+   "control panel",
+   "utility box",
+   "infrastructure"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 6268,
+  "texel_density": 3300.9637371544427,
+  "dimensions": [
+   920.0001955032349,
+   431.999996304512,
+   1120.3334331512451
+  ],
+  "sponsors": [
+   "146648879"
+  ],
+  "files_hash": "8420d634a09db8508124f2086be28b992d0a26c0",
+  "description": "Free 8K model of a weathered green electrical utility box - weathered metal with rivets, high\u2011voltage stickers, latch and grime; great for city and road scenes.",
+  "category_id": "a30ab5d7-1df0-58ab-8650-c1aec8dcdd72",
+  "category": "Industrial & Infrastructure/Electrical/Utility & Power Boxes",
+  "collections": [
+   "hidden_alley"
+  ],
+  "attributes": {
+   "condition": [
+    "weathered"
+   ],
+   "material": [
+    "metal"
+   ]
+  },
+  "img_version": "afaaf3e6",
+  "download_count": 29654,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/utility_box_02.png?width=256&height=256&format=webp&v=afaaf3e6"
+ }
+}

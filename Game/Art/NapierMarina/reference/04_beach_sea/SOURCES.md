@@ -1,0 +1,39 @@
+# Element 4 (beach and sea, all water) references
+
+Wikimedia Commons photos, downloaded as 1280 px previews. Reference only (looked at, never traced, projected or used as textures). Fetched by `scripts/04_beach_sea_refs.py`;
+off-topic search hits (other places named 'Marina', birds, Oregon harbours) were deleted after review.
+
+What each group was used for: waves_* surf lines, foam lace, shore break, sea colour; sand_* sand tone, footprints;
+boats_* kattumaram (lashed logs, yellow nylon lashings, square-cut stern ends) and fibre boats (raked stem, tyre on the
+stem head, white hull, red bottom, blue/green sheer stripe); cooum_* murky reflective river water, trash on banks, a boat
+in the Cooum delta (cooum_43). Element-1 references also used: `reference/01_ground/cooum_20.jpg` and `cooum_24.jpg`
+(aerials of the mouth: surf lines, turbid teal near-shore sea, dark river water), `marina_10.jpg` / `marina_11.jpg` (waves).
+
+| File | Commons page | Author | Licence | Description |
+|---|---|---|---|---|
+| waves_01.jpg | [File:Water waves at marina beach.jpg](https://commons.wikimedia.org/wiki/File:Water_waves_at_marina_beach.jpg) | Baswameenakshi | CC0 | Water waves at marina beach |
+| waves_02.jpg | [File:Waves of marina beach Chennai.jpg](https://commons.wikimedia.org/wiki/File:Waves_of_marina_beach_Chennai.jpg) | Thamizhpparithi Maari | CC BY-SA 4.0 | சென்னைக்கடலின் அலைகள், தமிழ்நாடு. |
+| waves_03.jpg | [File:Marina beach , Chennai.jpg](https://commons.wikimedia.org/wiki/File:Marina_beach_,_Chennai.jpg) | Nikitha Jotheswari | CC BY-SA 4.0 | Waves |
+| waves_05.jpg | [File:Marina Beach and Blue.jpg](https://commons.wikimedia.org/wiki/File:Marina_Beach_and_Blue.jpg) | Nagammai Nachu | CC BY-SA 4.0 | The bluish waves, capturing the eyes. |
+| waves_07.jpg | [File:Kids in Marina Beach Chennai Sun rise.JPG](https://commons.wikimedia.org/wiki/File:Kids_in_Marina_Beach_Chennai_Sun_rise.JPG) | Arunprabu.v | CC BY-SA 3.0 | Two Kids at the sea shore. Kids in beach. Chennai Marina Beach. Sun Rise in Marina Beach. |
+| waves_08.jpg | [File:Marina Beach Catamaran 2009.jpg](https://commons.wikimedia.org/wiki/File:Marina_Beach_Catamaran_2009.jpg) | Nagesh Jayaraman | CC BY 2.0 | If someone ever asked me what a beach is, I would have answered it as something that is “Beautiful each” &amp; every time! I would have visited the beach for ph |
+| waves_09.jpg | [File:Chennai beach Tamil Nadu.jpg](https://commons.wikimedia.org/wiki/File:Chennai_beach_Tamil_Nadu.jpg) | Vinoth Chandar | CC BY 2.0 | A beach near Chennai, India, with a mother and son in conversation. A mother is the truest friend we have, when trials, heavy and sudden, fall upon us; when adv |
+| waves_10.jpg | [File:Bay Of Bengal From Marina.jpg](https://commons.wikimedia.org/wiki/File:Bay_Of_Bengal_From_Marina.jpg) | Poornima Haridas | CC BY-SA 4.0 | Sunrise at the Marina beach in Chennai |
+| waves_12.jpg | [File:Kovalam Beach, Chennai – Peaceful Bay of Bengal View.jpg](https://commons.wikimedia.org/wiki/File:Kovalam_Beach,_Chennai_%E2%80%93_Peaceful_Bay_of_Bengal_View.jpg) | Himesh23 | CC BY-SA 4.0 | Kovalam Beach in Chennai, Tamil Nadu, offers a peaceful escape with golden sands, gentle waves of the Bay of Bengal, and stunning coastal views. A perfect desti |
+| waves_13.jpg | [File:Beautiful Chennai Beach at Sunrise.jpg](https://commons.wikimedia.org/wiki/File:Beautiful_Chennai_Beach_at_Sunrise.jpg) | Himesh23 | CC BY-SA 4.0 | A peaceful view of Chennai Beach along the Bay of Bengal, where gentle waves meet the golden shoreline under a beautiful blue sky. A perfect destination to enjo |
+| sand_15.jpeg | [File:Sand - marina beach, chennai.jpeg](https://commons.wikimedia.org/wiki/File:Sand_-_marina_beach,_chennai.jpeg) | tshrinivasan | CC BY-SA 3.0 | This media file was uploaded as a part of the TamilWiki Media Contest. |
+| sand_16.jpeg | [File:Sand at marina beach, chennai.jpeg](https://commons.wikimedia.org/wiki/File:Sand_at_marina_beach,_chennai.jpeg) | tshrinivasan | CC BY-SA 3.0 | This media file was uploaded as a part of the TamilWiki Media Contest. |
+| sand_17.jpg | [File:Marina Beach on a cloudy day.jpg](https://commons.wikimedia.org/wiki/File:Marina_Beach_on_a_cloudy_day.jpg) | Arivumathi | CC BY-SA 4.0 | marina |
+| sand_20.jpg | [File:Marina Beach in Chennai.jpg](https://commons.wikimedia.org/wiki/File:Marina_Beach_in_Chennai.jpg) | Dey.sandip | CC BY-SA 4.0 | Pigeons fly over the Marina beach in Chennai in the morning. |
+| sand_21.jpeg | [File:Gandhi Statue Marina Beach (136425879).jpeg](https://commons.wikimedia.org/wiki/File:Gandhi_Statue_Marina_Beach_(136425879).jpeg) | Ramkumar Radhakrishnan | CC BY 3.0 | 500px provided description: Shortly after the Independence, the Triumph of Labour statue (reminiscent of the famous World War II photograph of the American Mari |
+| boats_26.jpg | [File:Fishing Boat at Marina Beach, Chennai.jpg](https://commons.wikimedia.org/wiki/File:Fishing_Boat_at_Marina_Beach,_Chennai.jpg) | Arupparia | CC BY-SA 4.0 | Fishing Boat at Marina Beach, Chennai |
+| boats_27.jpg | [File:Boats on Marina Beach, Chennai.jpg](https://commons.wikimedia.org/wiki/File:Boats_on_Marina_Beach,_Chennai.jpg) | D. Vasanth Kumar | CC BY-SA 4.0 | Fishermen boats in Marina beach, Bay of Bengal, silhouetted against the orange sunrise |
+| boats_31.jpg | [File:Log Fishing Boat Uthandi Beach Chennai Aug21 D72 20739.jpg](https://commons.wikimedia.org/wiki/File:Log_Fishing_Boat_Uthandi_Beach_Chennai_Aug21_D72_20739.jpg) | This Photo was taken by Timothy A. Gonsalves.  Feel free to (see Commons page) | CC BY-SA 4.0 | Traditional fishing boat made of hewn logs, Uthandi Beach, Chennai, Tamilnadu, India.  Beach morning glory (Ipomoea pes-caprae) |
+| boats_32.jpg | [File:Fishing Boat Sky Sunrise Uthandi Chennai Oct21 R16 05071.jpg](https://commons.wikimedia.org/wiki/File:Fishing_Boat_Sky_Sunrise_Uthandi_Chennai_Oct21_R16_05071.jpg) | This Photo was taken by Timothy A. Gonsalves.  Feel free to (see Commons page) | CC BY-SA 4.0 | Fishing boat motoring south at sunrise (silhouette) and sky, Uthandi beach, Chennai, India |
+| boats_33.jpg | [File:Fishing Boat Sea Sunrise Uthandi Chennai Oct21 R16 05072.jpg](https://commons.wikimedia.org/wiki/File:Fishing_Boat_Sea_Sunrise_Uthandi_Chennai_Oct21_R16_05072.jpg) | This Photo was taken by Timothy A. Gonsalves.  Feel free to (see Commons page) | CC BY-SA 4.0 | Fishing boat motoring south at sunrise (silhouette) and sea, Uthandi beach, Chennai, India |
+| boats_34.jpg | [File:Tamil catamaran.jpg](https://commons.wikimedia.org/wiki/File:Tamil_catamaran.jpg) | vivek | CC BY-SA 2.0 | A traditional Tamil catamaran on the beach of Chennai (Madras) in Tamil Nadu, India. |
+| boats_35.jpg | [File:Catamarans crossing the surf on the coromandel coast.jpg](https://commons.wikimedia.org/wiki/File:Catamarans_crossing_the_surf_on_the_coromandel_coast.jpg) | Charles Gold | Public domain | Catamarans crossing the surf on the coromandel coast |
+| cooum_41.jpg | [File:Cooum river mouth panorama.jpg](https://commons.wikimedia.org/wiki/File:Cooum_river_mouth_panorama.jpg) | This Image was created by User:PlaneMad. If you are using (see Commons page) | CC BY-SA 2.5 | The mouth of the en:Cooum river, en:Chennai, where it meets the en:Bay of Bengal |
+| cooum_42.jpg | [File:Cooum River.jpg](https://commons.wikimedia.org/wiki/File:Cooum_River.jpg) | Peter Fristedt | CC BY 2.0 | Cooum River in Chennai |
+| cooum_43.jpg | [File:Causeway at the Cooum Delta, Chennai.jpg](https://commons.wikimedia.org/wiki/File:Causeway_at_the_Cooum_Delta,_Chennai.jpg) | Rasnaboy | CC BY-SA 3.0 | Causeway at the Cooum Delta, Chennai, taken on 2-Feb-2013 at 5:20 pm |
+| cooum_44.jpg | [File:Cooum River aerial view.jpg](https://commons.wikimedia.org/wiki/File:Cooum_River_aerial_view.jpg) | Saiphani02 | CC BY-SA 4.0 | Cooum River with a suburban rail |

@@ -1,0 +1,21 @@
+ℹ️  blendkit: Verbose is enabled [22:35:57.901, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [22:35:57.902, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [22:35:57.903, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 3e465b60-d5f2-4734-bea2-10ca2774aaa9
+ℹ️  blendkit: Created new search history step [22:35:57.909, search.py:2799]
+ℹ️  blendkit: No temporarily enabled addons to clean up [22:35:57.909, download.py:465]
+ℹ️  blendkit: Blendkit-Client v1.13.13 starting on http://127.0.0.1:62485 [22:35:57.933, client_lib.py:939]
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: HTTPConnectionPool(host='127.0.0.1', port=62485): Max retries exceeded with url: /v1.13/report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000203F0599FD0>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.05)')) <class 'requests.exceptions.ConnectTimeout'> [22:35:58.016, timer.py:130]
+ℹ️  blendkit: Blendkit-Client is running on port 62485! [22:35:59.031, timer.py:285]
+CLIENT_RUNNING True
+ℹ️  blendkit: Bookmarks loaded [22:35:59.801, ratings_utils.py:95]
+DOWNLOADED Hyundai veloster sport car royalty_free
+DOWNLOADED Renault 5 royalty_free
+done
+ℹ️  blendkit: Unregistering Blendkit add-on [22:36:06.274, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [22:36:06.274, download.py:465]
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

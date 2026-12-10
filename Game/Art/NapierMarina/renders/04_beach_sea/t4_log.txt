@@ -1,0 +1,28 @@
+00:00.296  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend"
+00:00.390  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.781  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+00:00.796  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:02.281  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+CYCLES DEVICE: OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU
+00:02.828  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+01:05.812  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t4_CAM_a_beach_eye_waves.png'
+2026-11-25 12:39 t4 CAM_a_beach_eye_waves 960x540 samples=40 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 63s
+01:06.234  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+02:08.515  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t4_CAM_b_swash_low.png'
+2026-11-25 12:40 t4 CAM_b_swash_low 960x540 samples=40 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 63s
+02:09.078  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+02:57.562  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t4_CAM_c_promenade_to_sea.png'
+2026-11-25 12:41 t4 CAM_c_promenade_to_sea 960x540 samples=40 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 49s
+02:58.015  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+03:45.171  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t4_CAM_d_bridge_to_mouth.png'
+2026-11-25 12:42 t4 CAM_d_bridge_to_mouth 960x540 samples=40 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 48s
+03:45.593  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+04:45.531  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t4_CAM_e_bank_waterline.png'
+2026-11-25 12:43 t4 CAM_e_bank_waterline 960x540 samples=40 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 60s
+04:45.953  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+06:50.718  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t4_CAM_f_high_oblique.png'
+2026-11-25 12:45 t4 CAM_f_high_oblique 960x540 samples=40 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 125s
+done
+
+Blender quit

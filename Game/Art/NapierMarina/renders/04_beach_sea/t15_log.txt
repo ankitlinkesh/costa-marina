@@ -1,0 +1,16 @@
+00:00.266  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend"
+00:00.375  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.766  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+00:00.781  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:02.188  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+CYCLES DEVICE: OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU
+00:02.922  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+05:14.375  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t15_CAM_i_wrack_closeup.png'
+2026-11-26 22:12 t15 CAM_i_wrack_closeup 1280x720 samples=64 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 312s
+05:14.844  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+07:00.438  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\04_beach_sea\_tests\t15_CAM_j_promenade_steps.png'
+2026-11-26 22:14 t15 CAM_j_promenade_steps 1280x720 samples=64 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 106s
+done
+
+Blender quit

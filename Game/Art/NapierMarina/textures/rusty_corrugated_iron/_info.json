@@ -1,0 +1,54 @@
+{
+ "info": {
+  "type": 1,
+  "name": "Rusty Corrugated Iron",
+  "categories": [
+   "metal",
+   "industrial"
+  ],
+  "tags": [
+   "rough",
+   "old",
+   "corrugated",
+   "corrugation",
+   "rusted",
+   "rusty",
+   "rust",
+   "corroded metal sheet",
+   "metal sheet",
+   "oxidized",
+   "corroded surface",
+   "weathered",
+   "corrugated iron"
+  ],
+  "description": "Free 8k rusty corrugated iron material with rough, weathered corrugations, deep orange-brown oxidation, streaked flaking rust and subtle pitted metal surface.",
+  "authors": {
+   "Charlotte Baglioni": "All"
+  },
+  "max_resolution": [
+   16384,
+   16384
+  ],
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "files_hash": "97bc0d11ea7e5d919b47f2c287639afd5332ce69",
+  "date_published": 1761177600,
+  "staging": null,
+  "category_id": "c10ee76b-cb81-546f-bba9-095bf5a18a6d",
+  "category": "Metal/Sheet & Corrugated/Corrugated Iron",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "weathered",
+    "rusted"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "cb073028",
+  "download_count": 4789,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/rusty_corrugated_iron.png?width=256&height=256&format=webp&v=cb073028"
+ }
+}

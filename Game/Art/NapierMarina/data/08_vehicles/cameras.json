@@ -1,0 +1,8 @@
+[
+ {"name": "CAM_v1_kamarajar_traffic", "dyn": "road", "al": "K", "s": 230.0, "off": 0.0, "ahead": 90.0, "eye_h": 1.55, "lens": 32, "target_h": 0.9},
+ {"name": "CAM_v2_wallajah_junction", "eye": [205.67, 203.57], "target": [86.70, 221.28, null], "lens": 24},
+ {"name": "CAM_v3_side_street_parked", "eye": [69.89, 269.18], "target": [47.62, 302.41, null], "lens": 24},
+ {"name": "CAM_v4_car_closeup", "dyn": "closeup", "keys": ["nexon", "camry", "veloster", "q3", "sedan_generic"], "lens": 40},
+ {"name": "CAM_v5_kamarajar_eye_footpath", "eye": [545.92, 544.93], "target": [524.64, 486.00, null], "lens": 26},
+ {"name": "CAM_v6_night_kamarajar", "dyn": "road", "al": "K", "s": 300.0, "off": 0.0, "ahead": 90.0, "eye_h": 1.55, "lens": 32, "target_h": 0.9}
+]

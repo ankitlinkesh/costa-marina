@@ -1,0 +1,62 @@
+{
+ "info": {
+  "name": "Weathered Planks",
+  "categories": [
+   "outdoor",
+   "wood",
+   "man made",
+   "wall",
+   "floor"
+  ],
+  "type": 1,
+  "authors": {
+   "Dario Barresi": "Processing",
+   "Dimitrios Savva": "Photography"
+  },
+  "info": null,
+  "tags": [
+   "wood",
+   "wooden",
+   "bridge",
+   "planks",
+   "old",
+   "weathered",
+   "worn",
+   "damaged",
+   "discolored",
+   "chipped",
+   "stained",
+   "wall",
+   "brown",
+   "cracked",
+   "cabin"
+  ],
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "date_published": 1668470400,
+  "staging": null,
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "d1e9bc9a7a2bfc0d2bd642a7bc18519b539e6339",
+  "description": "Free 8K texture of weathered wooden planks. Dark brown, cracked and chipped boards with nail holes, stains, worn grain and a rough, matte surface.",
+  "category_id": "30ac2613-5076-5364-b4da-130117ad592d",
+  "category": "Wood/Boards & Planks/Weathered Planks",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "weathered",
+    "damaged",
+    "cracked"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "4cc09f3a",
+  "download_count": 142477,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/weathered_planks.png?width=256&height=256&format=webp&v=4cc09f3a"
+ }
+}

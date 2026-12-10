@@ -1,0 +1,58 @@
+{
+ "info": {
+  "type": 2,
+  "name": "Cement Bag",
+  "tags": [
+   "industrial",
+   "warehouse",
+   "factory",
+   "building",
+   "construction",
+   "cement",
+   "cement bag",
+   "building material",
+   "building supply",
+   "construction supply"
+  ],
+  "description": "Free 4K model of a worn 50kg cement bag with red branding, crisp print, realistic paper wrinkles, scuffs and sealed corners, detailed safety icons and text.",
+  "authors": {
+   "PierreB3D": "All"
+  },
+  "donated": true,
+  "categories": [
+   "props",
+   "collection: project_lighthouse"
+  ],
+  "max_resolution": [
+   4096,
+   4096
+  ],
+  "social_post_pending": false,
+  "polycount": 844,
+  "files_hash": "5904dc1835a413b66e756f67f8561b82fa5fcdcf",
+  "texel_density": 3868.541947573179,
+  "dimensions": [
+   462.4738246202469,
+   699.5841264724731,
+   179.9098700284958
+  ],
+  "date_published": 1780911023,
+  "staging": null,
+  "category_id": "723a53df-2790-514a-94ea-5d018c473c7c",
+  "category": "Containers & Storage/Bags/Sacks",
+  "collections": [
+   "project_lighthouse"
+  ],
+  "attributes": {
+   "condition": [
+    "worn"
+   ],
+   "material": [
+    "paper"
+   ]
+  },
+  "img_version": "3e1a81fc",
+  "download_count": 1229,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/cement_bag.png?width=256&height=256&format=webp&v=3e1a81fc"
+ }
+}

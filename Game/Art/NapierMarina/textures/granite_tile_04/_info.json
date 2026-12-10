@@ -1,0 +1,53 @@
+{
+ "info": {
+  "type": 1,
+  "name": "Granite Tile 04",
+  "categories": [
+   "floor",
+   "outdoor"
+  ],
+  "tags": [
+   "rough",
+   "weathered",
+   "granite",
+   "stone tile",
+   "stone tiles",
+   "square tiles",
+   "grout lines",
+   "natural stone",
+   "course",
+   "sidewalk",
+   "gray",
+   "grey"
+  ],
+  "description": "Free 8k texture: weathered brown\u2011grey granite tiles with coarse grain, thin recessed joints, rough matte surface, worn edges and subtle speckling.",
+  "authors": {
+   "Amal Kumar": "All"
+  },
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "files_hash": "bfab4c2c5a9dfa333c9aa39058706283f25d9128",
+  "staging": null,
+  "date_published": 1765497600,
+  "category_id": "c1b6840e-81a6-56d1-9cf0-1ef10c0aa6a2",
+  "category": "Stone/Slabs & Tiles/Granite",
+  "attributes": {
+   "surface_use": "paving",
+   "condition": [
+    "weathered",
+    "worn"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "ecd91768",
+  "download_count": 23851,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/granite_tile_04.png?width=256&height=256&format=webp&v=ecd91768"
+ }
+}

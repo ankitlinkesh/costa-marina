@@ -1,0 +1,501 @@
+00:00.359  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\06_buildings.blend"
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend', '//04_beach_sea.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+[   32.2s] collections {'B6_Buildings': 1, 'B6_shop': 337, 'B6_res': 1732, 'B6_inst': 227, 'B6_colonial': 6, 'B6_heritage': 4} objects with GN instances: 0
+[   32.3s] B6_Buildings 1 parts 267553 polys
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:180: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  return m is not None and m.use_nodes and any(n.type == "ATTRIBUTE" and n.attribute_type == "OBJECT" and n.attribute_name == "paint"
+[   41.2s] B6_shop 337 parts 324961 polys
+[   87.2s] B6_res 1732 parts 1846451 polys
+[   93.8s] B6_inst 227 parts 247683 polys
+[   94.0s] B6_colonial 6 parts 49194 polys
+[   94.1s] B6_heritage 4 parts 7648 polys
+01:36.688  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[   96.7s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:701: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  smap = {m.name: mi_for(m, any(h in m.name.lower() for h in HORIZ_HINT) or hshare > 0.5) for m in mats if m and m.use_nodes}
+[   96.8s] swatch cached M6_GroundPaving
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_1_1.fbx'
+export finished in 0.0175 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_1_2.fbx'
+export finished in 0.0235 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_1_3.fbx'
+export finished in 0.0082 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_1_4.fbx'
+export finished in 0.0168 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_2_1.fbx'
+export finished in 0.0168 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_2_2.fbx'
+export finished in 0.0153 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_2_3.fbx'
+export finished in 0.0291 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_2_4.fbx'
+export finished in 0.0084 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_3_1.fbx'
+export finished in 0.0059 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_3_2.fbx'
+export finished in 0.0061 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_3_3.fbx'
+export finished in 0.0068 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_3_4.fbx'
+export finished in 0.0046 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_3_5.fbx'
+export finished in 0.0142 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_3_6.fbx'
+export finished in 0.0131 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_3_7.fbx'
+export finished in 0.0126 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_4_4.fbx'
+export finished in 0.0079 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_4_5.fbx'
+export finished in 0.0273 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_4_6.fbx'
+export finished in 0.0265 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_4_7.fbx'
+export finished in 0.0144 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_5_4.fbx'
+export finished in 0.0138 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_5_5.fbx'
+export finished in 0.0099 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_5_6.fbx'
+export finished in 0.0049 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_5_7.fbx'
+export finished in 0.0087 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_6_4.fbx'
+export finished in 0.0198 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_6_5.fbx'
+export finished in 0.0076 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_6_6.fbx'
+export finished in 0.0112 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_6_7.fbx'
+export finished in 0.0124 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_7_4.fbx'
+export finished in 0.0030 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_7_6.fbx'
+export finished in 0.0107 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Ground_7_7.fbx'
+export finished in 0.0262 sec.
+[  101.4s] B6_Buildings -> 30 tiles
+[  101.9s] swatch cached M6_Forecourt
+[  101.9s] swatch cached M6_Granite
+[  102.1s] swatch cached M6_RawConcrete
+[  102.1s] swatch cached M6_RoofDeck
+[  102.1s] swatch cached M6_Shutter
+[  102.1s] swatch cached M6_Trim
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[  106.5s] baked swatch M6_Plaster vertical
+[  106.5s] swatch cached M6_Sign_sign_13
+[  106.5s] swatch cached M6_Sign_sign_16
+[  106.5s] swatch cached M6_Sign_sign_23
+[  106.5s] swatch cached M6_Sign_sign_33
+[  106.5s] swatch cached M6_SheetRoof
+[  106.5s] swatch cached M6_Sign_sign_32
+[  106.5s] swatch cached M6_Sign_sign_10
+[  106.5s] swatch cached M6_Sign_sign_27
+[  106.5s] swatch cached M6_Sign_sign_02
+[  106.5s] swatch cached M6_Sign_sign_11
+[  106.5s] swatch cached M6_Sign_sign_09
+[  106.5s] swatch cached M6_Sign_sign_07
+[  106.5s] swatch cached M6_Sign_sign_34
+[  106.5s] swatch cached M6_Sign_sign_26
+[  106.5s] swatch cached M6_Sign_sign_24
+[  106.5s] swatch cached M6_Sign_sign_08
+[  106.5s] swatch cached M6_Sign_sign_04
+[  106.5s] swatch cached M6_Sign_sign_00
+[  106.5s] swatch cached M6_Sign_sign_35
+[  106.5s] swatch cached M6_Sign_sign_20
+[  106.5s] swatch cached M6_Sign_sign_12
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_1_1.fbx'
+export finished in 0.0554 sec.
+[  107.0s] swatch cached M6_Sign_sign_31
+[  107.0s] swatch cached M6_Sign_sign_21
+[  107.0s] swatch cached M6_Sign_sign_01
+[  107.0s] swatch cached M6_Sign_sign_18
+[  107.0s] swatch cached M6_Sign_sign_28
+[  107.0s] swatch cached M6_Sign_sign_29
+[  107.0s] swatch cached M6_Sign_sign_17
+[  107.0s] swatch cached M6_Sign_sign_06
+[  107.0s] swatch cached M6_Sign_sign_03
+[  107.0s] swatch cached M6_Sign_sign_19
+[  107.0s] swatch cached M6_Sign_sign_25
+[  107.0s] swatch cached M6_Sign_sign_05
+[  107.0s] swatch cached M6_Sign_sign_15
+[  107.0s] swatch cached M6_Sign_sign_30
+[  107.0s] swatch cached M6_Sign_sign_14
+[  107.0s] swatch cached M6_Sign_sign_22
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_1_2.fbx'
+export finished in 0.1401 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_1_3.fbx'
+export finished in 0.0273 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_1_4.fbx'
+export finished in 0.0876 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_2_2.fbx'
+export finished in 0.0689 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_2_3.fbx'
+export finished in 0.1464 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_2_4.fbx'
+export finished in 0.0401 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_3_1.fbx'
+export finished in 0.0112 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_3_2.fbx'
+export finished in 0.0219 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_3_4.fbx'
+export finished in 0.0125 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_3_5.fbx'
+export finished in 0.0147 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_4_5.fbx'
+export finished in 0.0096 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_4_6.fbx'
+export finished in 0.0072 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_4_7.fbx'
+export finished in 0.0522 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_5_4.fbx'
+export finished in 0.0178 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_5_7.fbx'
+export finished in 0.0168 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Shop_6_4.fbx'
+export finished in 0.0153 sec.
+[  110.7s] B6_shop -> 17 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_0.fbx'
+export finished in 0.1410 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_1.fbx'
+export finished in 0.1200 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_2.fbx'
+export finished in 0.1568 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_3.fbx'
+export finished in 0.3260 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_4.fbx'
+export finished in 0.2267 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_5.fbx'
+export finished in 0.0243 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_6.fbx'
+export finished in 0.0338 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_0_8.fbx'
+export finished in 0.0136 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_1_0.fbx'
+export finished in 0.1014 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_1_1.fbx'
+export finished in 0.0820 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_1_2.fbx'
+export finished in 0.0973 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_1_3.fbx'
+export finished in 0.0299 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_1_4.fbx'
+export finished in 0.0635 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_2_0.fbx'
+export finished in 0.2828 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_2_1.fbx'
+export finished in 0.1122 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_2_2.fbx'
+export finished in 0.0468 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_2_3.fbx'
+export finished in 0.0890 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_2_4.fbx'
+export finished in 0.0259 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_2_8.fbx'
+export finished in 0.0310 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_3_0.fbx'
+export finished in 0.0155 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_3_1.fbx'
+export finished in 0.0221 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_3_2.fbx'
+export finished in 0.0109 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_3_5.fbx'
+export finished in 0.0746 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_3_6.fbx'
+export finished in 0.1070 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_3_7.fbx'
+export finished in 0.0831 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_3_8.fbx'
+export finished in 0.0967 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_4_6.fbx'
+export finished in 0.0911 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_4_7.fbx'
+export finished in 0.0960 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_5_4.fbx'
+export finished in 0.0070 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_5_6.fbx'
+export finished in 0.0119 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_5_7.fbx'
+export finished in 0.0538 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_6_4.fbx'
+export finished in 0.0913 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_6_5.fbx'
+export finished in 0.0361 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_6_6.fbx'
+export finished in 0.0669 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_6_7.fbx'
+export finished in 0.0592 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_7_4.fbx'
+export finished in 0.0058 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_7_6.fbx'
+export finished in 0.0675 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_7_7.fbx'
+export finished in 0.2201 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_8_7.fbx'
+export finished in 0.0423 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Res_8_8.fbx'
+export finished in 0.0353 sec.
+[  123.8s] B6_res -> 40 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_3_5.fbx'
+export finished in 0.0239 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_4_4.fbx'
+export finished in 0.0366 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_4_5.fbx'
+export finished in 0.1428 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_4_6.fbx'
+export finished in 0.0933 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_5_4.fbx'
+export finished in 0.0769 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_5_5.fbx'
+export finished in 0.0426 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_5_6.fbx'
+export finished in 0.0052 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_6_4.fbx'
+export finished in 0.0292 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Inst_6_5.fbx'
+export finished in 0.0118 sec.
+[  126.1s] B6_inst -> 9 tiles
+[  126.1s] swatch cached M6_RedBrick
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Colonial_2_2.fbx'
+export finished in 0.0268 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Colonial_2_3.fbx'
+export finished in 0.0086 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Colonial_3_2.fbx'
+export finished in 0.0247 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Colonial_3_3.fbx'
+export finished in 0.0498 sec.
+[  126.9s] B6_colonial -> 4 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Heritage_3_1.fbx'
+export finished in 0.0175 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\meshes/SM_Bld_Heritage_3_2.fbx'
+export finished in 0.0114 sec.
+[  127.2s] B6_heritage -> 2 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_S_shop_interior_0.fbx'
+export finished in 0.0070 sec.
+[  130.7s] prop SM_S_shop_interior_0 2124 tris 6 slots 142 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_S_shop_interior_3.fbx'
+export finished in 0.0071 sec.
+[  130.8s] prop SM_S_shop_interior_3 2100 tris 6 slots 124 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_alu_90x120.fbx'
+export finished in 0.0040 sec.
+[  131.0s] prop SM_W_alu_90x120 62 tris 2 slots 4615 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_AC_exterior_aircon_unit_rusted.fbx'
+export finished in 0.0146 sec.
+[  133.1s] prop SM_AC_exterior_aircon_unit_rusted 9493 tris 2 slots 3910 instances ['opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_alu_120x135.fbx'
+export finished in 0.0039 sec.
+[  133.2s] prop SM_W_alu_120x135 62 tris 2 slots 3278 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_D_wood.fbx'
+export finished in 0.0091 sec.
+[  133.3s] prop SM_D_wood 84 tris 2 slots 4938 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_alu_150x135.fbx'
+export finished in 0.0060 sec.
+[  133.5s] prop SM_W_alu_150x135 62 tris 2 slots 542 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_D_glass.fbx'
+export finished in 0.0056 sec.
+[  133.6s] prop SM_D_glass 146 tris 3 slots 2466 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_T_faded.fbx'
+export finished in 0.0057 sec.
+[  134.8s] prop SM_T_faded 844 tris 3 slots 1146 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_S_shop_interior_2.fbx'
+export finished in 0.0078 sec.
+[  135.0s] prop SM_S_shop_interior_2 2064 tris 5 slots 144 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_vert_90x120.fbx'
+export finished in 0.0041 sec.
+[  135.2s] prop SM_W_vert_90x120 206 tris 3 slots 6521 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_vert_180x135.fbx'
+export finished in 0.0047 sec.
+[  135.3s] prop SM_W_vert_180x135 314 tris 3 slots 2820 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_AC_exterior_aircon_unit.fbx'
+export finished in 0.0123 sec.
+[  137.4s] prop SM_AC_exterior_aircon_unit 9493 tris 2 slots 3945 instances ['opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_T_black.fbx'
+export finished in 0.0057 sec.
+[  137.5s] prop SM_T_black 844 tris 3 slots 2257 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_S_shop_interior_1.fbx'
+export finished in 0.0069 sec.
+[  137.7s] prop SM_S_shop_interior_1 2160 tris 6 slots 175 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_boxout_120x135.fbx'
+export finished in 0.0057 sec.
+[  138.9s] prop SM_W_boxout_120x135 412 tris 4 slots 1333 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_boxout_180x135.fbx'
+export finished in 0.0047 sec.
+[  139.0s] prop SM_W_boxout_180x135 484 tris 4 slots 1223 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_boxout_90x120.fbx'
+export finished in 0.0051 sec.
+[  139.2s] prop SM_W_boxout_90x120 376 tris 4 slots 1880 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_box_90x120.fbx'
+export finished in 0.0064 sec.
+[  139.3s] prop SM_W_box_90x120 290 tris 3 slots 9292 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_T_rcc.fbx'
+export finished in 0.0049 sec.
+[  139.5s] prop SM_T_rcc 72 tris 2 slots 307 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_alu_180x135.fbx'
+export finished in 0.0041 sec.
+[  139.6s] prop SM_W_alu_180x135 62 tris 2 slots 2448 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_box_120x135.fbx'
+export finished in 0.0047 sec.
+[  139.8s] prop SM_W_box_120x135 314 tris 3 slots 6292 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_box_150x135.fbx'
+export finished in 0.0052 sec.
+[  140.0s] prop SM_W_box_150x135 362 tris 3 slots 1020 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_box_180x135.fbx'
+export finished in 0.0040 sec.
+[  140.1s] prop SM_W_box_180x135 398 tris 3 slots 3415 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_vert_150x135.fbx'
+export finished in 0.0037 sec.
+[  140.2s] prop SM_W_vert_150x135 278 tris 3 slots 833 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_vert_120x135.fbx'
+export finished in 0.0047 sec.
+[  140.4s] prop SM_W_vert_120x135 230 tris 3 slots 4121 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_boxout_150x135.fbx'
+export finished in 0.0058 sec.
+[  140.5s] prop SM_W_boxout_150x135 448 tris 4 slots 337 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_D_gate.fbx'
+export finished in 0.0045 sec.
+[  140.7s] prop SM_D_gate 240 tris 3 slots 383 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/06_buildings\\props/SM_W_louvre_120x240.fbx'
+export finished in 0.0085 sec.
+[  141.7s] prop SM_W_louvre_120x240 686 tris 3 slots 85 instances ['opaque', 'opaque', 'opaque']
+[  142.7s] SELFCHECK props=29 instances=69992 lights=0
+[  142.7s] SELFCHECK meshes=102 per_collection={'B6_Buildings': 30, 'B6_shop': 17, 'B6_res': 40, 'B6_inst': 9, 'B6_colonial': 4, 'B6_heritage': 2} materials=54 bakes=3 tris=5543479 fallbacks=0 missing=[]
+EXPORT_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

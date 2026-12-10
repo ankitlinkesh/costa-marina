@@ -1,0 +1,66 @@
+{
+ "note": "Distances d are metres offshore from the still waterline (sea_sdf.png). Alongshore coordinate s = 0.94*y - 0.34*x (m). Sea level 0.0 m. Seabed: data/01_ground/water.json seabed_profile (bar crest -1.1 m at d 75 m, trough -1.5 m at d 60 m).",
+ "lines": [
+  {
+   "name": "outer_bar",
+   "d": 82.0,
+   "d_wobble": 7.0,
+   "height": 1.05,
+   "front_w": 2.4,
+   "back_w": 11.0,
+   "break_fraction": 0.25,
+   "foam_trail_m": 12.0
+  },
+  {
+   "name": "inner_bore",
+   "d": 44.0,
+   "d_wobble": 5.0,
+   "height": 0.35,
+   "front_w": 1.6,
+   "back_w": 7.0,
+   "break_fraction": 0.45,
+   "foam_trail_m": 10.0
+  },
+  {
+   "name": "shore_break",
+   "d": 13.0,
+   "d_wobble": 2.2,
+   "height": 0.75,
+   "front_w": 1.1,
+   "back_w": 5.5,
+   "break_fraction": 0.8,
+   "foam_trail_m": 9.0
+  }
+ ],
+ "swell": {
+  "wavelengths_m": [
+   62.0,
+   38.0
+  ],
+  "amplitudes_m": [
+   0.22,
+   0.1
+  ],
+  "fade_in_d_m": [
+   20.0,
+   70.0
+  ]
+ },
+ "wind_waves": {
+  "scale_m": 6.0,
+  "amplitude_m": 0.07
+ },
+ "swash": {
+  "runup_m": [
+   5.5,
+   9.5
+  ],
+  "front_foam_band_m": 0.9,
+  "sheet_thickness_m": 0.018,
+  "backwash_sheen_m": 6.0
+ },
+ "residual_foam_coverage": 0.18,
+ "colour": {
+  "comment": "see water_shader_notes.md"
+ }
+}

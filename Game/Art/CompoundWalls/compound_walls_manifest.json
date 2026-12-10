@@ -1,0 +1,1414 @@
+{
+ "kit": "Project A compound walls and gates (Chennai), designed",
+ "generator": "Tools/blender_scripts/build_compound_walls.py",
+ "units": "metres in Blender/FBX (1 unit = 1 m, global_scale 1); Unreal imports as cm",
+ "convention": {
+  "origin": "ground level (z=0) at the start of the piece",
+  "run_axis": "+X, from x=0 to x=snap_length_m",
+  "boundary_line": "y=0 (wall centre line)",
+  "outer_face": "-Y in Blender (street side). After FBX import into Unreal the street side is +Y (FBX Y mirror).",
+  "chain_rule": "next_origin = origin + snap_length_m * run_direction",
+  "buried_depth_m": 0.15,
+  "gate_swing": "leaves hinge 15 mm off the pillar faces and swing inward (+Y in Blender)",
+  "extras": "kolam origin at its centre on the ground; meter box and number plaque have their back at y=0 (offset by half the wall thickness, 0.115 m)",
+  "winding": "reversed in the FBX, as for the landmark pipeline"
+ },
+ "textures": {
+  "plaster": {
+   "size_m": [
+    3.84,
+    2.56
+   ],
+   "px": [
+    2048,
+    1024
+   ],
+   "bc": {
+    "cream": "T_CW_Plaster_Cream_BC.png",
+    "paleyellow": "T_CW_Plaster_Paleyellow_BC.png",
+    "lightgreen": "T_CW_Plaster_Lightgreen_BC.png",
+    "skyblue": "T_CW_Plaster_Skyblue_BC.png",
+    "terracotta": "T_CW_Plaster_Terracotta_BC.png",
+    "limewash": "T_CW_Plaster_Limewash_BC.png"
+   },
+   "n": "T_CW_Plaster_N.png",
+   "orm": "T_CW_Plaster_ORM.png"
+  },
+  "brick": {
+   "size_m": [
+    3.84,
+    2.56
+   ],
+   "px": [
+    2048,
+    1024
+   ],
+   "bc": {
+    "brick": "T_CW_Brick_BC.png"
+   },
+   "n": "T_CW_Brick_N.png",
+   "orm": "T_CW_Brick_ORM.png"
+  },
+  "block": {
+   "size_m": [
+    4.0,
+    2.56
+   ],
+   "px": [
+    2048,
+    1024
+   ],
+   "bc": {
+    "block": "T_CW_Block_BC.png"
+   },
+   "n": "T_CW_Block_N.png",
+   "orm": "T_CW_Block_ORM.png"
+  },
+  "metal": {
+   "size_m": [
+    1.0,
+    2.0
+   ],
+   "px": [
+    512,
+    1024
+   ],
+   "bc": {
+    "green": "T_CW_Metal_Green_BC.png",
+    "black": "T_CW_Metal_Black_BC.png",
+    "maroon": "T_CW_Metal_Maroon_BC.png",
+    "silver": "T_CW_Metal_Silver_BC.png"
+   },
+   "n": "T_CW_Metal_N.png",
+   "orm": "T_CW_Metal_ORM.png"
+  },
+  "kolam": {
+   "size_m": [
+    1.8,
+    1.8
+   ],
+   "px": [
+    1024,
+    1024
+   ],
+   "bc": {
+    "kolam": "T_CW_Kolam_BC.png"
+   }
+  },
+  "palette": {
+   "size_m": [
+    1,
+    1
+   ],
+   "px": [
+    64,
+    64
+   ],
+   "bc": {
+    "palette": "T_CW_Palette_BC.png"
+   },
+   "orm": "T_CW_Palette_ORM.png"
+  }
+ },
+ "texture_notes": {
+  "uv": "masonry UVs are metric box projections: U = metres along the face / tile width, V = metres above ground / tile height; textures repeat seamlessly in U, so a per-instance random U offset in the material breaks repetition",
+  "normal": "OpenGL (+Y) tangent normals; set flip_green_channel in Unreal as for the Poly Haven textures",
+  "orm": "R = ambient occlusion, G = roughness, B = metallic (linear)",
+  "plaster_variants": [
+   "cream",
+   "paleyellow",
+   "lightgreen",
+   "skyblue",
+   "terracotta",
+   "limewash"
+  ],
+  "metal_variants": [
+   "green",
+   "black",
+   "maroon",
+   "silver"
+  ]
+ },
+ "pieces": [
+  {
+   "name": "SM_CW_Plaster_2m",
+   "fbx": "SM_CW_Plaster_2m.fbx",
+   "category": "wall",
+   "style": "plastered_painted",
+   "snap_length_m": 2.0,
+   "triangles": 414,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.168,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.166,
+     1.7
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.334,
+    1.85
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": "1.70 m, coping band; Paint any of 5 colours"
+  },
+  {
+   "name": "SM_CW_Plaster_1m",
+   "fbx": "SM_CW_Plaster_1m.fbx",
+   "category": "wall",
+   "style": "plastered_painted",
+   "snap_length_m": 1.0,
+   "triangles": 218,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.165,
+     -0.15
+    ],
+    "max": [
+     1.0,
+     0.166,
+     1.7
+    ]
+   },
+   "size_m": [
+    1.0,
+    0.331,
+    1.85
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_Plaster_0p5m",
+   "fbx": "SM_CW_Plaster_0p5m.fbx",
+   "category": "wall",
+   "style": "plastered_painted",
+   "snap_length_m": 0.5,
+   "triangles": 120,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.165,
+     -0.15
+    ],
+    "max": [
+     0.5,
+     0.165,
+     1.7
+    ]
+   },
+   "size_m": [
+    0.5,
+    0.33,
+    1.85
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_LowGrille_Bars_2m",
+   "fbx": "SM_CW_LowGrille_Bars_2m.fbx",
+   "category": "wall",
+   "style": "low_wall_grille",
+   "snap_length_m": 2.0,
+   "triangles": 1470,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.167,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.165,
+     1.7
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.332,
+    1.85
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "lightgreen"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    }
+   ],
+   "note": "0.90 m wall + MS bar grille to 1.70 m"
+  },
+  {
+   "name": "SM_CW_LowGrille_Diamond_2m",
+   "fbx": "SM_CW_LowGrille_Diamond_2m.fbx",
+   "category": "wall",
+   "style": "low_wall_grille",
+   "snap_length_m": 2.0,
+   "triangles": 642,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.167,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.165,
+     1.7
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.332,
+    1.85
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "paleyellow"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "maroon"
+    }
+   ],
+   "note": "0.90 m wall + flat-bar diamond grille"
+  },
+  {
+   "name": "SM_CW_LowGrille_Bars_1m",
+   "fbx": "SM_CW_LowGrille_Bars_1m.fbx",
+   "category": "wall",
+   "style": "low_wall_grille",
+   "snap_length_m": 1.0,
+   "triangles": 722,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.167,
+     -0.15
+    ],
+    "max": [
+     1.0,
+     0.165,
+     1.7
+    ]
+   },
+   "size_m": [
+    1.0,
+    0.332,
+    1.85
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "lightgreen"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_LowGrille_Bars_0p5m",
+   "fbx": "SM_CW_LowGrille_Bars_0p5m.fbx",
+   "category": "wall",
+   "style": "low_wall_grille",
+   "snap_length_m": 0.5,
+   "triangles": 396,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.165,
+     -0.15
+    ],
+    "max": [
+     0.5,
+     0.165,
+     1.7
+    ]
+   },
+   "size_m": [
+    0.5,
+    0.33,
+    1.85
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "lightgreen"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_Brick_2m",
+   "fbx": "SM_CW_Brick_2m.fbx",
+   "category": "wall",
+   "style": "exposed_brick",
+   "snap_length_m": 2.0,
+   "triangles": 264,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.121,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.124,
+     1.53
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.245,
+    1.68
+   ],
+   "material_slots": [
+    {
+     "slot": "Brick",
+     "material": "M_CW_Brick",
+     "family": "brick",
+     "default_variant": "brick"
+    }
+   ],
+   "note": "unplastered, 1.53 m"
+  },
+  {
+   "name": "SM_CW_Brick_Stepped_2m",
+   "fbx": "SM_CW_Brick_Stepped_2m.fbx",
+   "category": "wall",
+   "style": "exposed_brick",
+   "snap_length_m": 2.0,
+   "triangles": 264,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.122,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.124,
+     1.53
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.246,
+    1.68
+   ],
+   "material_slots": [
+    {
+     "slot": "Brick",
+     "material": "M_CW_Brick",
+     "family": "brick",
+     "default_variant": "brick"
+    }
+   ],
+   "note": "unfinished stepped top"
+  },
+  {
+   "name": "SM_CW_Brick_1m",
+   "fbx": "SM_CW_Brick_1m.fbx",
+   "category": "wall",
+   "style": "exposed_brick",
+   "snap_length_m": 1.0,
+   "triangles": 136,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.122,
+     -0.15
+    ],
+    "max": [
+     1.0,
+     0.121,
+     1.53
+    ]
+   },
+   "size_m": [
+    1.0,
+    0.243,
+    1.68
+   ],
+   "material_slots": [
+    {
+     "slot": "Brick",
+     "material": "M_CW_Brick",
+     "family": "brick",
+     "default_variant": "brick"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_Block_2m",
+   "fbx": "SM_CW_Block_2m.fbx",
+   "category": "wall",
+   "style": "concrete_block",
+   "snap_length_m": 2.0,
+   "triangles": 306,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.114,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.111,
+     1.8
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.225,
+    1.95
+   ],
+   "material_slots": [
+    {
+     "slot": "Block",
+     "material": "M_CW_Block",
+     "family": "block",
+     "default_variant": "block"
+    }
+   ],
+   "note": "unplastered, 1.80 m"
+  },
+  {
+   "name": "SM_CW_Block_1m",
+   "fbx": "SM_CW_Block_1m.fbx",
+   "category": "wall",
+   "style": "concrete_block",
+   "snap_length_m": 1.0,
+   "triangles": 158,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.11,
+     -0.15
+    ],
+    "max": [
+     1.0,
+     0.112,
+     1.8
+    ]
+   },
+   "size_m": [
+    1.0,
+    0.222,
+    1.95
+   ],
+   "material_slots": [
+    {
+     "slot": "Block",
+     "material": "M_CW_Block",
+     "family": "block",
+     "default_variant": "block"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_Tall_2m",
+   "fbx": "SM_CW_Tall_2m.fbx",
+   "category": "wall",
+   "style": "institutional",
+   "snap_length_m": 2.0,
+   "triangles": 430,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.168,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.168,
+     2.4
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.336,
+    2.55
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "paleyellow"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": "2.40 m"
+  },
+  {
+   "name": "SM_CW_Tall_Glass_2m",
+   "fbx": "SM_CW_Tall_Glass_2m.fbx",
+   "category": "wall",
+   "style": "institutional",
+   "snap_length_m": 2.0,
+   "triangles": 986,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.168,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.168,
+     2.515
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.336,
+    2.665
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "paleyellow"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "broken-glass top"
+  },
+  {
+   "name": "SM_CW_Tall_Barbed_2m",
+   "fbx": "SM_CW_Tall_Barbed_2m.fbx",
+   "category": "wall",
+   "style": "institutional",
+   "snap_length_m": 2.0,
+   "triangles": 1438,
+   "bounds_m": {
+    "min": [
+     -0.0,
+     -0.168,
+     -0.15
+    ],
+    "max": [
+     2.0,
+     0.168,
+     2.92
+    ]
+   },
+   "size_m": [
+    2.0,
+    0.336,
+    3.07
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "barbed wire on angle posts"
+  },
+  {
+   "name": "SM_CW_Tall_1m",
+   "fbx": "SM_CW_Tall_1m.fbx",
+   "category": "wall",
+   "style": "institutional",
+   "snap_length_m": 1.0,
+   "triangles": 226,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.165,
+     -0.15
+    ],
+    "max": [
+     1.0,
+     0.172,
+     2.4
+    ]
+   },
+   "size_m": [
+    1.0,
+    0.337,
+    2.55
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "paleyellow"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_Pillar_Flat",
+   "fbx": "SM_CW_Pillar_Flat.fbx",
+   "category": "pillar",
+   "style": "pillar",
+   "snap_length_m": 0.38,
+   "triangles": 60,
+   "bounds_m": {
+    "min": [
+     -0.04,
+     -0.23,
+     -0.15
+    ],
+    "max": [
+     0.42,
+     0.23,
+     1.85
+    ]
+   },
+   "size_m": [
+    0.46,
+    0.46,
+    2.0
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": "0.38 m square, plain cap"
+  },
+  {
+   "name": "SM_CW_Pillar_Pyramid",
+   "fbx": "SM_CW_Pillar_Pyramid.fbx",
+   "category": "pillar",
+   "style": "pillar",
+   "snap_length_m": 0.38,
+   "triangles": 64,
+   "bounds_m": {
+    "min": [
+     -0.045,
+     -0.235,
+     -0.15
+    ],
+    "max": [
+     0.425,
+     0.235,
+     1.95
+    ]
+   },
+   "size_m": [
+    0.47,
+    0.47,
+    2.1
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": "pyramid cap"
+  },
+  {
+   "name": "SM_CW_Pillar_Tall",
+   "fbx": "SM_CW_Pillar_Tall.fbx",
+   "category": "pillar",
+   "style": "pillar",
+   "snap_length_m": 0.42,
+   "triangles": 60,
+   "bounds_m": {
+    "min": [
+     -0.04,
+     -0.25,
+     -0.15
+    ],
+    "max": [
+     0.46,
+     0.25,
+     2.58
+    ]
+   },
+   "size_m": [
+    0.5,
+    0.5,
+    2.73
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "paleyellow"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    }
+   ],
+   "note": "for the 2.4 m wall"
+  },
+  {
+   "name": "SM_CW_Pillar_Gate",
+   "fbx": "SM_CW_Pillar_Gate.fbx",
+   "category": "pillar",
+   "style": "gate_pillar",
+   "snap_length_m": 0.45,
+   "triangles": 278,
+   "bounds_m": {
+    "min": [
+     -0.05,
+     -0.275,
+     -0.15
+    ],
+    "max": [
+     0.5,
+     0.275,
+     2.15
+    ]
+   },
+   "size_m": [
+    0.55,
+    0.55,
+    2.3
+   ],
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_CW_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_CW_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "gate pillar, name-plate recess on the street face"
+  },
+  {
+   "name": "SM_CW_Gate_A_Closed",
+   "fbx": "SM_CW_Gate_A_Closed.fbx",
+   "category": "gate",
+   "style": "vehicle_gate_sheet_bar",
+   "snap_length_m": 3.5,
+   "triangles": 2752,
+   "bounds_m": {
+    "min": [
+     -0.011,
+     -0.06,
+     -0.04
+    ],
+    "max": [
+     3.511,
+     0.048,
+     1.77
+    ]
+   },
+   "size_m": [
+    3.522,
+    0.108,
+    1.81
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "two-leaf, sheet below, spear bars above"
+  },
+  {
+   "name": "SM_CW_Gate_A_HalfOpen",
+   "fbx": "SM_CW_Gate_A_HalfOpen.fbx",
+   "category": "gate",
+   "style": "vehicle_gate_sheet_bar",
+   "snap_length_m": 3.5,
+   "triangles": 2752,
+   "bounds_m": {
+    "min": [
+     -0.007,
+     -0.03,
+     -0.04
+    ],
+    "max": [
+     3.507,
+     1.337,
+     1.77
+    ]
+   },
+   "size_m": [
+    3.513,
+    1.367,
+    1.81
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "leaves 50 deg inward"
+  },
+  {
+   "name": "SM_CW_Gate_B_Closed",
+   "fbx": "SM_CW_Gate_B_Closed.fbx",
+   "category": "gate",
+   "style": "vehicle_gate_privacy",
+   "snap_length_m": 3.5,
+   "triangles": 2856,
+   "bounds_m": {
+    "min": [
+     -0.011,
+     -0.06,
+     -0.04
+    ],
+    "max": [
+     3.511,
+     0.048,
+     1.7
+    ]
+   },
+   "size_m": [
+    3.522,
+    0.108,
+    1.74
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "maroon"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "full sheet with ribs, ring band"
+  },
+  {
+   "name": "SM_CW_Gate_B_HalfOpen",
+   "fbx": "SM_CW_Gate_B_HalfOpen.fbx",
+   "category": "gate",
+   "style": "vehicle_gate_privacy",
+   "snap_length_m": 3.5,
+   "triangles": 2856,
+   "bounds_m": {
+    "min": [
+     -0.007,
+     -0.03,
+     -0.04
+    ],
+    "max": [
+     3.507,
+     1.337,
+     1.7
+    ]
+   },
+   "size_m": [
+    3.513,
+    1.367,
+    1.74
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "maroon"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_Gate_C_Closed",
+   "fbx": "SM_CW_Gate_C_Closed.fbx",
+   "category": "gate",
+   "style": "vehicle_gate_arched",
+   "snap_length_m": 3.5,
+   "triangles": 3768,
+   "bounds_m": {
+    "min": [
+     -0.011,
+     -0.06,
+     -0.04
+    ],
+    "max": [
+     3.511,
+     0.048,
+     1.78
+    ]
+   },
+   "size_m": [
+    3.522,
+    0.108,
+    1.82
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "arched bar gate"
+  },
+  {
+   "name": "SM_CW_Gate_C_HalfOpen",
+   "fbx": "SM_CW_Gate_C_HalfOpen.fbx",
+   "category": "gate",
+   "style": "vehicle_gate_arched",
+   "snap_length_m": 3.5,
+   "triangles": 3768,
+   "bounds_m": {
+    "min": [
+     -0.007,
+     -0.03,
+     -0.04
+    ],
+    "max": [
+     3.507,
+     1.338,
+     1.78
+    ]
+   },
+   "size_m": [
+    3.513,
+    1.368,
+    1.82
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_PedGate_A",
+   "fbx": "SM_CW_PedGate_A.fbx",
+   "category": "gate",
+   "style": "pedestrian_gate",
+   "snap_length_m": 1.0,
+   "triangles": 764,
+   "bounds_m": {
+    "min": [
+     -0.011,
+     -0.06,
+     0.06
+    ],
+    "max": [
+     1.0,
+     0.03,
+     1.62
+    ]
+   },
+   "size_m": [
+    1.011,
+    0.09,
+    1.56
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "1.0 m single leaf"
+  },
+  {
+   "name": "SM_CW_PedGate_A_HalfOpen",
+   "fbx": "SM_CW_PedGate_A_HalfOpen.fbx",
+   "category": "gate",
+   "style": "pedestrian_gate",
+   "snap_length_m": 1.0,
+   "triangles": 764,
+   "bounds_m": {
+    "min": [
+     -0.007,
+     -0.03,
+     0.06
+    ],
+    "max": [
+     0.754,
+     0.7,
+     1.62
+    ]
+   },
+   "size_m": [
+    0.761,
+    0.73,
+    1.56
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_PedGate_C",
+   "fbx": "SM_CW_PedGate_C.fbx",
+   "category": "gate",
+   "style": "pedestrian_gate",
+   "snap_length_m": 1.0,
+   "triangles": 1060,
+   "bounds_m": {
+    "min": [
+     -0.011,
+     -0.06,
+     0.06
+    ],
+    "max": [
+     1.0,
+     0.03,
+     1.62
+    ]
+   },
+   "size_m": [
+    1.011,
+    0.09,
+    1.56
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "name": "SM_CW_Kolam",
+   "fbx": "SM_CW_Kolam.fbx",
+   "category": "extra",
+   "style": "decal",
+   "snap_length_m": 0.0,
+   "triangles": 2,
+   "bounds_m": {
+    "min": [
+     -0.9,
+     -0.9,
+     0.004
+    ],
+    "max": [
+     0.9,
+     0.9,
+     0.004
+    ]
+   },
+   "size_m": [
+    1.8,
+    1.8,
+    0.0
+   ],
+   "material_slots": [
+    {
+     "slot": "Kolam",
+     "material": "M_CW_Kolam",
+     "family": "kolam",
+     "default_variant": "kolam"
+    }
+   ],
+   "note": "1.8 m ground decal, origin at its centre"
+  },
+  {
+   "name": "SM_CW_MeterBox",
+   "fbx": "SM_CW_MeterBox.fbx",
+   "category": "extra",
+   "style": "wall_prop",
+   "snap_length_m": 0.0,
+   "triangles": 64,
+   "bounds_m": {
+    "min": [
+     -0.18,
+     -0.17,
+     -0.1
+    ],
+    "max": [
+     0.18,
+     0.0,
+     1.54
+    ]
+   },
+   "size_m": [
+    0.36,
+    0.17,
+    1.64
+   ],
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_CW_Metal",
+     "family": "metal",
+     "default_variant": "silver"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "back at y=0: offset by half the wall thickness"
+  },
+  {
+   "name": "SM_CW_NumberPlaque",
+   "fbx": "SM_CW_NumberPlaque.fbx",
+   "category": "extra",
+   "style": "wall_prop",
+   "snap_length_m": 0.0,
+   "triangles": 122,
+   "bounds_m": {
+    "min": [
+     -0.1,
+     -0.007,
+     1.385
+    ],
+    "max": [
+     0.1,
+     0.0,
+     1.515
+    ]
+   },
+   "size_m": [
+    0.2,
+    0.007,
+    0.13
+   ],
+   "material_slots": [
+    {
+     "slot": "Palette",
+     "material": "M_CW_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "back at y=0"
+  }
+ ]
+}

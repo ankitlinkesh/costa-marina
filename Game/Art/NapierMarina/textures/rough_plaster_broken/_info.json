@@ -1,0 +1,54 @@
+{
+ "info": {
+  "type": 1,
+  "tags": [
+   "rough",
+   "brown",
+   "weathered",
+   "uneven",
+   "old",
+   "peeling",
+   "patches",
+   "cement",
+   "plastered",
+   "damaged"
+  ],
+  "date_published": 1529359200,
+  "name": "Rough Plaster Broken",
+  "old_id": 112,
+  "categories": [
+   "plaster-concrete",
+   "man made",
+   "wall",
+   "outdoor",
+   "dirty"
+  ],
+  "authors": {
+   "Rob Tuytel": "All"
+  },
+  "dimensions": [
+   1500,
+   1500
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "9d619c3bc2e3b46bd3e4e11f6dce09527351c2fc",
+  "description": "Free 8K texture of rough, weathered brown plaster - uneven, peeling patches over cement, scratched and dirty with pronounced chipped and damaged surface detail.",
+  "category_id": "ebaa964c-b45c-52e2-bd50-892d64616d87",
+  "category": "Concrete/Plaster & Stucco/Bare Plaster",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "weathered",
+    "damaged"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "2ae3dc6a",
+  "download_count": 43673,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/rough_plaster_broken.png?width=256&height=256&format=webp&v=2ae3dc6a"
+ }
+}

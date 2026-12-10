@@ -1,0 +1,40 @@
+[   68.1s] linked elements 1-4, 6, 7 and the vehicle library: ['camry', 'covered_car', 'hatch_old', 'jeep', 'landcruiser', 'moto_classic', 'moto_gd110', 'nexon', 'pickup', 'q3', 'scooter_vespa', 'sedan_generic', 'taxi_escape', 'veloster', 'volvo_s90']
+[   73.8s] BVH ready
+[   73.9s] traffic tries 464 placed 456
+[   74.0s] parked 298
+[  105.8s] camera CAM_v1_kamarajar_traffic [527.3, 395.5] 
+[  105.8s] camera CAM_v2_wallajah_junction [205.7, 203.6] 
+[  105.8s] camera CAM_v3_side_street_parked [69.9, 269.2] 
+[  105.8s] camera CAM_v4_car_closeup [152.9, 61.3] nexon at [149.011, 57.295]
+[  105.8s] camera CAM_v5_kamarajar_eye_footpath [545.9, 544.9] 
+[  105.8s] camera CAM_v6_night_kamarajar [512.3, 327.2] 
+[  107.0s] counts {'traffic': {'nexon': 77, 'volvo_s90': 26, 'sedan_generic': 48, 'veloster': 85, 'taxi_escape': 43, 'pickup': 38, 'jeep': 16, 'landcruiser': 36, 'q3': 34, 'hatch_old': 13, 'camry': 40}, 'parked_2w': {'scooter_vespa': 62, 'moto_gd110': 61, 'moto_classic': 57}, 'parked': {'q3': 9, 'taxi_escape': 12, 'camry': 13, 'covered_car': 6, 'volvo_s90': 6, 'nexon': 24, 'veloster': 13, 'sedan_generic': 21, 'landcruiser': 3, 'pickup': 9, 'hatch_old': 2}}
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[0]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[0]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[0]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[0]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.094  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[0]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[0]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[1]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[2]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[0]
+01:54.110  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[0]
+Info: Saved as "00_slice_master.blend"
+[  114.3s] saved
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

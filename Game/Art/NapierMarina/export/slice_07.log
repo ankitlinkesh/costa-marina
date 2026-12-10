@@ -1,0 +1,347 @@
+00:00.453  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\07_dressing.blend"
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend', '//04_beach_sea.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\06_buildings.blend', '//06_buildings.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+[  204.4s] collections {'D7_Poles_Cables': 1} objects with GN instances: 0
+[  204.4s] D7_Poles_Cables 1 parts 7776 polys
+03:36.875  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[  216.5s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:666: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  smap = {m.name: mi_for(m, any(h in m.name.lower() for h in HORIZ_HINT) or hshare > 0.5) for m in mats if m and m.use_nodes}
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_1_1.fbx'
+export finished in 0.0044 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_1_2.fbx'
+export finished in 0.0037 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_1_3.fbx'
+export finished in 0.0032 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_1_4.fbx'
+export finished in 0.0030 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_2_2.fbx'
+export finished in 0.0038 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_2_3.fbx'
+export finished in 0.0053 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_4_4.fbx'
+export finished in 0.0040 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_4_5.fbx'
+export finished in 0.0030 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_4_7.fbx'
+export finished in 0.0032 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_5_4.fbx'
+export finished in 0.0050 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_5_6.fbx'
+export finished in 0.0029 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_5_7.fbx'
+export finished in 0.0032 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\meshes/SM_Dress_Cables_6_4.fbx'
+export finished in 0.0032 sec.
+[  220.2s] D7_Poles_Cables -> 13 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_jacaranda_as_gulmohar.fbx'
+export finished in 2.7589 sec.
+[  230.8s] prop SM_jacaranda_as_gulmohar 3863832 tris 3 slots 1114 instances ['opaque', 'opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_neem_tree.fbx'
+export finished in 0.7496 sec.
+[  234.9s] prop SM_neem_tree 734222 tris 4 slots 2639 instances ['opaque', 'opaque', 'opaque', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_rain_tree_forest_tree.fbx'
+export finished in 0.1052 sec.
+[  236.5s] prop SM_rain_tree_forest_tree 195639 tris 5 slots 1284 instances ['masked', 'masked', 'masked', 'masked', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bent_coconut_palm.fbx'
+export finished in 0.0106 sec.
+[  241.7s] prop SM_bent_coconut_palm 4390 tris 5 slots 1080 instances ['masked', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_palm_medium_dense.fbx'
+export finished in 0.0176 sec.
+[  246.4s] prop SM_palm_medium_dense 15851 tris 4 slots 1503 instances ['opaque', 'opaque', 'masked', 'masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_nettle_plant_5.fbx'
+export finished in 0.0087 sec.
+[  247.7s] prop SM_nettle_plant_5 8080 tris 1 slots 2511 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_5.fbx'
+export finished in 0.0056 sec.
+[  248.9s] prop SM_grass_bermuda_01_5 19 tris 1 slots 2691 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_nettle_plant_4.fbx'
+export finished in 0.0096 sec.
+[  250.2s] prop SM_nettle_plant_4 6984 tris 1 slots 2387 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_nettle_plant_0.fbx'
+export finished in 0.0062 sec.
+[  251.3s] prop SM_nettle_plant_0 5896 tris 1 slots 2525 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_nettle_plant_3.fbx'
+export finished in 0.0038 sec.
+[  252.4s] prop SM_nettle_plant_3 1088 tris 1 slots 2501 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_nettle_plant_1.fbx'
+export finished in 0.0077 sec.
+[  253.4s] prop SM_nettle_plant_1 5664 tris 1 slots 2496 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_weed_plant_02_2.fbx'
+export finished in 0.0041 sec.
+[  254.5s] prop SM_weed_plant_02_2 1766 tris 1 slots 3759 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_1.fbx'
+export finished in 0.0030 sec.
+[  255.5s] prop SM_grass_bermuda_01_1 12 tris 1 slots 2676 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_weed_plant_02_3.fbx'
+export finished in 0.0038 sec.
+[  256.6s] prop SM_weed_plant_02_3 1928 tris 1 slots 3840 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_weed_plant_02_4.fbx'
+export finished in 0.0090 sec.
+[  257.7s] prop SM_weed_plant_02_4 2182 tris 1 slots 3820 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_weed_plant_02_0.fbx'
+export finished in 0.0051 sec.
+[  258.8s] prop SM_weed_plant_02_0 2967 tris 1 slots 3782 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_3.fbx'
+export finished in 0.0030 sec.
+[  259.8s] prop SM_grass_bermuda_01_3 12 tris 1 slots 2760 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_nettle_plant_2.fbx'
+export finished in 0.0067 sec.
+[  260.8s] prop SM_nettle_plant_2 3592 tris 1 slots 2391 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_4.fbx'
+export finished in 0.0027 sec.
+[  261.8s] prop SM_grass_bermuda_01_4 12 tris 1 slots 2681 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_9.fbx'
+export finished in 0.0028 sec.
+[  262.7s] prop SM_grass_bermuda_01_9 14 tris 1 slots 2735 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_0.fbx'
+export finished in 0.0031 sec.
+[  263.7s] prop SM_grass_bermuda_01_0 12 tris 1 slots 2719 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_8.fbx'
+export finished in 0.0028 sec.
+[  264.7s] prop SM_grass_bermuda_01_8 20 tris 1 slots 2692 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_weed_plant_02_1.fbx'
+export finished in 0.0046 sec.
+[  265.8s] prop SM_weed_plant_02_1 2273 tris 1 slots 3721 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_11.fbx'
+export finished in 0.0042 sec.
+[  266.8s] prop SM_grass_bermuda_01_11 30 tris 1 slots 2684 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_10.fbx'
+export finished in 0.0032 sec.
+[  268.0s] prop SM_grass_bermuda_01_10 24 tris 1 slots 2690 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_7.fbx'
+export finished in 0.0041 sec.
+[  269.2s] prop SM_grass_bermuda_01_7 8 tris 1 slots 2717 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_6.fbx'
+export finished in 0.0045 sec.
+[  270.4s] prop SM_grass_bermuda_01_6 17 tris 1 slots 2731 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_grass_bermuda_01_2.fbx'
+export finished in 0.0037 sec.
+[  271.6s] prop SM_grass_bermuda_01_2 19 tris 1 slots 2813 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_04_0.fbx'
+export finished in 0.0059 sec.
+[  272.8s] prop SM_shrub_04_0 3726 tris 1 slots 395 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_04_3.fbx'
+export finished in 0.0095 sec.
+[  274.0s] prop SM_shrub_04_3 10835 tris 1 slots 346 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_02_0.fbx'
+export finished in 0.0069 sec.
+[  275.1s] prop SM_shrub_02_0 7590 tris 1 slots 319 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_03_2.fbx'
+export finished in 0.0039 sec.
+[  276.1s] prop SM_shrub_03_2 1790 tris 1 slots 317 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_02_2.fbx'
+export finished in 0.0084 sec.
+[  277.3s] prop SM_shrub_02_2 9234 tris 1 slots 331 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_04_2.fbx'
+export finished in 0.0079 sec.
+[  278.5s] prop SM_shrub_04_2 6177 tris 1 slots 349 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bougainvillea_from_shrub_01_0.fbx'
+export finished in 0.0089 sec.
+[  279.8s] prop SM_bougainvillea_from_shrub_01_0 8780 tris 1 slots 45 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_04_1.fbx'
+export finished in 0.0070 sec.
+[  280.9s] prop SM_shrub_04_1 6589 tris 1 slots 341 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_03_0.fbx'
+export finished in 0.0077 sec.
+[  282.1s] prop SM_shrub_03_0 2385 tris 1 slots 341 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_03_1.fbx'
+export finished in 0.0049 sec.
+[  283.2s] prop SM_shrub_03_1 2134 tris 1 slots 376 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_03_3.fbx'
+export finished in 0.0081 sec.
+[  284.4s] prop SM_shrub_03_3 1978 tris 1 slots 346 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bougainvillea_from_shrub_01_3.fbx'
+export finished in 0.0094 sec.
+[  285.6s] prop SM_bougainvillea_from_shrub_01_3 4040 tris 1 slots 37 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_02_1.fbx'
+export finished in 0.0058 sec.
+[  286.6s] prop SM_shrub_02_1 5242 tris 1 slots 377 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bougainvillea_from_shrub_01_4.fbx'
+export finished in 0.0071 sec.
+[  287.9s] prop SM_bougainvillea_from_shrub_01_4 3836 tris 1 slots 46 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_shrub_02_3.fbx'
+export finished in 0.0059 sec.
+[  289.0s] prop SM_shrub_02_3 5188 tris 1 slots 339 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bougainvillea_from_shrub_01_1.fbx'
+export finished in 0.0067 sec.
+[  290.3s] prop SM_bougainvillea_from_shrub_01_1 6064 tris 1 slots 53 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bougainvillea_from_shrub_01_2.fbx'
+export finished in 0.0076 sec.
+[  291.5s] prop SM_bougainvillea_from_shrub_01_2 5348 tris 1 slots 33 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_tree_guard_brick.fbx'
+export finished in 0.0044 sec.
+[  292.8s] prop SM_tree_guard_brick 72 tris 1 slots 21 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_lamp_main_chennai.fbx'
+export finished in 0.0059 sec.
+[  294.3s] prop SM_lamp_main_chennai 106 tris 3 slots 168 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_roadsign_road_kamarajar.fbx'
+export finished in 0.0038 sec.
+[  294.6s] prop SM_roadsign_road_kamarajar 44 tris 2 slots 1 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_roadsign_road_rajaji.fbx'
+export finished in 0.0030 sec.
+[  294.9s] prop SM_roadsign_road_rajaji 44 tris 2 slots 2 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_roadsign_road_vhr.fbx'
+export finished in 0.0032 sec.
+[  295.2s] prop SM_roadsign_road_vhr 44 tris 2 slots 1 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_roadsign_road_wallajah.fbx'
+export finished in 0.0040 sec.
+[  295.6s] prop SM_roadsign_road_wallajah 44 tris 2 slots 1 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_roadsign_road_sivananda.fbx'
+export finished in 0.0040 sec.
+[  295.9s] prop SM_roadsign_road_sivananda 44 tris 2 slots 2 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_roadsign_road_adams.fbx'
+export finished in 0.0038 sec.
+[  296.2s] prop SM_roadsign_road_adams 44 tris 2 slots 2 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_lamp_median_chennai.fbx'
+export finished in 0.0042 sec.
+[  296.5s] prop SM_lamp_median_chennai 148 tris 3 slots 54 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_concrete_bench.fbx'
+export finished in 0.0049 sec.
+[  297.7s] prop SM_concrete_bench 1124 tris 1 slots 10 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_wheelie_bin.fbx'
+export finished in 0.0043 sec.
+[  297.9s] prop SM_wheelie_bin 132 tris 2 slots 5 instances ['opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_concrete_bollard.fbx'
+export finished in 0.0133 sec.
+[  303.9s] prop SM_concrete_bollard 8312 tris 1 slots 18 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bus_shelter.fbx'
+export finished in 0.0539 sec.
+[  310.4s] prop SM_bus_shelter 54604 tris 5 slots 2 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_psc_pole.fbx'
+export finished in 0.0048 sec.
+[  310.6s] prop SM_psc_pole 346 tris 4 slots 92 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_vintage_bicycle.fbx'
+export finished in 0.4124 sec.
+[  312.3s] prop SM_vintage_bicycle 658288 tris 17 slots 38 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_scooter.fbx'
+export finished in 0.0603 sec.
+[  314.5s] prop SM_scooter 68424 tris 12 slots 121 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_bananas.fbx'
+export finished in 0.0299 sec.
+[  315.8s] prop SM_bananas 46868 tris 1 slots 51 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_plastic_monobloc_chair_01.fbx'
+export finished in 0.0076 sec.
+[  317.0s] prop SM_plastic_monobloc_chair_01 3356 tris 1 slots 41 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_cardboard_box_01.fbx'
+export finished in 0.0128 sec.
+[  318.4s] prop SM_cardboard_box_01 16952 tris 1 slots 67 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_barrel_01.fbx'
+export finished in 0.0062 sec.
+[  319.7s] prop SM_barrel_01 2682 tris 1 slots 21 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_plastic_crate_01.fbx'
+export finished in 0.0217 sec.
+[  321.1s] prop SM_plastic_crate_01 18320 tris 1 slots 16 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_cement_bag.fbx'
+export finished in 0.0053 sec.
+[  322.3s] prop SM_cement_bag 844 tris 1 slots 47 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_wooden_crate_02.fbx'
+export finished in 0.0088 sec.
+[  323.7s] prop SM_wooden_crate_02 5176 tris 1 slots 67 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_trashbag.fbx'
+export finished in 0.0100 sec.
+[  325.0s] prop SM_trashbag 4482 tris 1 slots 35 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_plastic_crate_02.fbx'
+export finished in 0.0104 sec.
+[  326.5s] prop SM_plastic_crate_02 5840 tris 1 slots 22 instances ['masked']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_barrel_03.fbx'
+export finished in 0.0047 sec.
+[  327.8s] prop SM_barrel_03 1473 tris 1 slots 25 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/07_dressing\\props/SM_plastic_crate_03.fbx'
+export finished in 0.0178 sec.
+[  329.1s] prop SM_plastic_crate_03 21740 tris 1 slots 12 instances ['opaque']
+[  329.1s] lights D7_NightLights 368
+[  330.2s] SELFCHECK props=72 instances=79275 lights=368
+[  330.2s] SELFCHECK meshes=13 per_collection={'D7_Poles_Cables': 13} materials=1 bakes=0 tris=15552 fallbacks=0 missing=[]
+EXPORT_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,61 @@
+ℹ️  blendkit: Verbose is enabled [22:28:19.101, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [22:28:19.102, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [22:28:19.103, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 7ef96b3d-7d0a-4cae-bef8-92270b988dd4
+ℹ️  blendkit: Created new search history step [22:28:19.110, search.py:2799]
+ℹ️  blendkit: No temporarily enabled addons to clean up [22:28:19.110, download.py:465]
+ℹ️  blendkit: Blendkit-Client v1.13.13 starting on http://127.0.0.1:62485 [22:28:19.136, client_lib.py:939]
+ℹ️  blendkit: Expectedly, first request for BKClient reports failed: HTTPConnectionPool(host='127.0.0.1', port=62485): Max retries exceeded with url: /v1.13/report (Caused by ConnectTimeoutError(<urllib3.connection.HTTPConnection object at 0x00000234C88C9FD0>, 'Connection to 127.0.0.1 timed out. (connect timeout=0.05)')) <class 'requests.exceptions.ConnectTimeout'> [22:28:19.228, timer.py:130]
+ℹ️  blendkit: Blendkit-Client is running on port 62485! [22:28:20.245, timer.py:285]
+CLIENT_RUNNING True
+ℹ️  blendkit: Bookmarks loaded [22:28:21.295, ratings_utils.py:95]
+DOWNLOADED Tata Nexon royalty_free
+DOWNLOADED Suzuki Alto - Realistic 3D Car Model royalty_free
+DOWNLOADED NYPD Toyota Camry royalty_free
+DOWNLOADED Taxi royalty_free
+DOWNLOADED Toyota Land Cruiser 200 royalty_free
+DOWNLOADED Volvo S90 royalty_free
+01:37.891  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[1]
+01:37.891  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[2]
+01:37.891  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[0]
+01:37.891  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[1]
+01:37.891  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[2]
+01:37.891  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[0]
+01:38.000  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[1]
+01:38.000  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[2]
+01:38.000  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[0]
+01:38.000  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[1]
+01:38.000  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[2]
+01:38.000  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[0]
+DOWNLOADED Generic Sport Sedan 2022 PL royalty_free
+DOWNLOADED 2020 Audi Q3 Sportback royalty_free
+02:34.906  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[1]
+02:34.906  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[2]
+02:34.906  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[0]
+02:34.922  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[1]
+02:34.922  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[2]
+02:34.922  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[0]
+02:34.922  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.003' - nodes["Disney Material"].inputs[0].default_value[1]
+02:34.922  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.003' - nodes["Disney Material"].inputs[0].default_value[2]
+02:34.922  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.003' - nodes["Disney Material"].inputs[0].default_value[0]
+02:41.500  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[1]
+02:41.500  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[2]
+02:41.500  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[0]
+02:41.516  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[1]
+02:41.516  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[2]
+02:41.516  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[0]
+DOWNLOADED Jotun Midsize Pickup Truck PL royalty_free
+DOWNLOADED Military Jeep royalty_free
+DOWNLOADED Suzuki GD 110 royalty_free
+DOWNLOADED Motor Bike royalty_free
+DOWNLOADED Bike royalty_free
+DOWNLOADED Piaggio VESPA 125 GTR (1974) scooter royalty_free
+DOWNLOADED Neoplan Skyliner bus royalty_free
+done
+ℹ️  blendkit: Unregistering Blendkit add-on [22:31:58.417, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [22:31:58.417, download.py:465]
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

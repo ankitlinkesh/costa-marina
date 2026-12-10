@@ -1,0 +1,344 @@
+00:00.328  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend"
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+[    1.0s] collections {'E4_Export_flat_water': 1, 'E4_InlandWater': 11, 'E4_Beach': 11, 'E4_Boats': 4} objects with GN instances: 0
+[    1.0s] E4_Export_flat_water 1 parts 11380 polys
+[    1.0s] E4_InlandWater 11 parts 1559 polys
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:181: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  out = next((n for n in m.node_tree.nodes if n.type == "OUTPUT_MATERIAL" and n.is_active_output), None) if m.use_nodes else None
+[    1.0s] skip decal B4_promenade_sand_spill ['M4_Sand_spill_on_promenade']
+[    1.0s] skip decal B4_sand_on_lane_minor_10 ['M4_Sand_blown_over_lane']
+[    1.0s] skip decal B4_sand_on_lane_minor_31 ['M4_Sand_blown_over_lane']
+[    1.0s] skip decal B4_tracks_atv_patrol_a ['M4_Tyre_track']
+[    1.0s] skip decal B4_tracks_atv_patrol_b ['M4_Tyre_track']
+[    1.0s] skip decal B4_tracks_tractor ['M4_Tyre_track']
+[    1.0s] skip decal B4_tracks_atv_ramp ['M4_Tyre_track']
+[    1.0s] E4_Beach 4 parts 4281 polys
+[    1.0s] E4_Boats 4 parts 4192 polys
+00:02.328  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[    2.0s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:189: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  return m is not None and m.use_nodes and any(n.type == "ATTRIBUTE" and n.attribute_type == "OBJECT" and n.attribute_name == "paint"
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:740: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  for m in mats if m and m.use_nodes}
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_6_1.fbx'
+export finished in 0.0077 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_6_2.fbx'
+export finished in 0.0047 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_6_4.fbx'
+export finished in 0.0042 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_7_1.fbx'
+export finished in 0.0052 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_7_2.fbx'
+export finished in 0.0065 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_7_3.fbx'
+export finished in 0.0052 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_7_4.fbx'
+export finished in 0.0054 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_7_5.fbx'
+export finished in 0.0052 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Sea_7_6.fbx'
+export finished in 0.0046 sec.
+[    2.2s] E4_Export_flat_water -> 9 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_0_4.fbx'
+export finished in 0.0028 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_0_5.fbx'
+export finished in 0.0033 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_0_6.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_0_7.fbx'
+export finished in 0.0028 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_1_0.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_1_1.fbx'
+export finished in 0.0026 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_1_4.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_1_5.fbx'
+export finished in 0.0026 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_1_6.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_1_7.fbx'
+export finished in 0.0027 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_1_8.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_1.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_2.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_3.fbx'
+export finished in 0.0026 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_4.fbx'
+export finished in 0.0026 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_5.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_6.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_7.fbx'
+export finished in 0.0044 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_2_8.fbx'
+export finished in 0.0028 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_3_4.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_3_5.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_3_6.fbx'
+export finished in 0.0044 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_3_7.fbx'
+export finished in 0.0032 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_3_8.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_4_4.fbx'
+export finished in 0.0025 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_5_3.fbx'
+export finished in 0.0029 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_5_4.fbx'
+export finished in 0.0036 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_6_3.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_6_4.fbx'
+export finished in 0.0024 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_7_2.fbx'
+export finished in 0.0023 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_7_3.fbx'
+export finished in 0.0027 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Water_Inland_7_4.fbx'
+export finished in 0.0025 sec.
+[    2.5s] E4_InlandWater -> 32 tiles
+[    2.5s] swatch cached M4_Sand_drift
+[    2.5s] swatch cached M4_Granite_steps
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Beach_3_1.fbx'
+export finished in 0.0075 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Beach_3_2.fbx'
+export finished in 0.0028 sec.
+[    2.5s] E4_Beach -> 2 tiles
+[    2.5s] swatch cached M4_Kattumaram_wood
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Boats_6_2.fbx'
+export finished in 0.0072 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\meshes/SM_Boats_7_2.fbx'
+export finished in 0.0035 sec.
+[    2.6s] E4_Boats -> 2 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v1_1.fbx'
+export finished in 0.0037 sec.
+[    2.6s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v1_1 2810 tris 3 slots 6505 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v1_0.fbx'
+export finished in 0.0042 sec.
+[    2.6s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v1_0 2810 tris 4 slots 6492 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v1_2.fbx'
+export finished in 0.0041 sec.
+[    2.7s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v1_2 2254 tris 3 slots 6390 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v0_1.fbx'
+export finished in 0.0031 sec.
+[    2.7s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v0_1 1420 tris 3 slots 2597 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v0_2.fbx'
+export finished in 0.0033 sec.
+[    2.7s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v0_2 1698 tris 3 slots 2629 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v0_0.fbx'
+export finished in 0.0033 sec.
+[    2.7s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v0_0 1976 tris 3 slots 2562 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v3_2.fbx'
+export finished in 0.0039 sec.
+[    2.7s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v3_2 3366 tris 4 slots 1091 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v3_1.fbx'
+export finished in 0.0037 sec.
+[    2.7s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v3_1 2810 tris 4 slots 1078 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v3_0.fbx'
+export finished in 0.0040 sec.
+[    2.7s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v3_0 3088 tris 4 slots 1053 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v2_0.fbx'
+export finished in 0.0036 sec.
+[    2.8s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v2_0 2752 tris 4 slots 212 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v2_1.fbx'
+export finished in 0.0037 sec.
+[    2.8s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v2_1 2752 tris 4 slots 193 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_hyacinth_mats__SRC_hyacinth_v2_2.fbx'
+export finished in 0.0038 sec.
+[    2.8s] prop SM_W4_hyacinth_mats__SRC_hyacinth_v2_2 3586 tris 4 slots 160 instances ['opaque', 'opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb0_bottle_1.fbx'
+export finished in 0.0025 sec.
+[    2.8s] prop SM_W4_floating_debris__SRC_deb0_bottle_1 248 tris 3 slots 65 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb0_bottle_2.fbx'
+export finished in 0.0027 sec.
+[    2.8s] prop SM_W4_floating_debris__SRC_deb0_bottle_2 248 tris 3 slots 56 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb3_husk_0.fbx'
+export finished in 0.0026 sec.
+[    3.3s] prop SM_W4_floating_debris__SRC_deb3_husk_0 224 tris 1 slots 43 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb4_stick_0.fbx'
+export finished in 0.0025 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb4_stick_0 178 tris 1 slots 41 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb1_thermocol_0.fbx'
+export finished in 0.0020 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb1_thermocol_0 44 tris 1 slots 36 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb1_thermocol_1.fbx'
+export finished in 0.0019 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb1_thermocol_1 44 tris 1 slots 38 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb4_stick_1.fbx'
+export finished in 0.0020 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb4_stick_1 122 tris 1 slots 41 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb5_wrapper_1.fbx'
+export finished in 0.0020 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb5_wrapper_1 36 tris 1 slots 20 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb0_bottle_0.fbx'
+export finished in 0.0023 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb0_bottle_0 248 tris 3 slots 68 instances ['opaque', 'opaque', 'opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb3_husk_2.fbx'
+export finished in 0.0021 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb3_husk_2 224 tris 1 slots 37 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb2_bag_2.fbx'
+export finished in 0.0022 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb2_bag_2 72 tris 1 slots 57 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb1_thermocol_2.fbx'
+export finished in 0.0023 sec.
+[    3.8s] prop SM_W4_floating_debris__SRC_deb1_thermocol_2 44 tris 1 slots 37 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb3_husk_1.fbx'
+export finished in 0.0021 sec.
+[    3.9s] prop SM_W4_floating_debris__SRC_deb3_husk_1 224 tris 1 slots 41 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb5_wrapper_0.fbx'
+export finished in 0.0022 sec.
+[    3.9s] prop SM_W4_floating_debris__SRC_deb5_wrapper_0 36 tris 1 slots 24 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb2_bag_0.fbx'
+export finished in 0.0021 sec.
+[    3.9s] prop SM_W4_floating_debris__SRC_deb2_bag_0 72 tris 1 slots 55 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb2_bag_1.fbx'
+export finished in 0.0024 sec.
+[    3.9s] prop SM_W4_floating_debris__SRC_deb2_bag_1 72 tris 1 slots 50 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb5_wrapper_2.fbx'
+export finished in 0.0022 sec.
+[    3.9s] prop SM_W4_floating_debris__SRC_deb5_wrapper_2 36 tris 1 slots 23 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_W4_floating_debris__SRC_deb4_stick_2.fbx'
+export finished in 0.0025 sec.
+[    3.9s] prop SM_W4_floating_debris__SRC_deb4_stick_2 122 tris 1 slots 38 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr0_weed_1.fbx'
+export finished in 0.0073 sec.
+[    3.9s] prop SM_B4_wrack_items__SRC_wr0_weed_1 4770 tris 1 slots 811 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr2_drift_1.fbx'
+export finished in 0.0025 sec.
+[    3.9s] prop SM_B4_wrack_items__SRC_wr2_drift_1 178 tris 1 slots 70 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr0_weed_0.fbx'
+export finished in 0.0054 sec.
+[    3.9s] prop SM_B4_wrack_items__SRC_wr0_weed_0 6255 tris 1 slots 797 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr4_twig_0.fbx'
+export finished in 0.0024 sec.
+[    3.9s] prop SM_B4_wrack_items__SRC_wr4_twig_0 178 tris 1 slots 144 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr0_weed_2.fbx'
+export finished in 0.0059 sec.
+[    3.9s] prop SM_B4_wrack_items__SRC_wr0_weed_2 6966 tris 1 slots 787 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr3_litter_0.fbx'
+export finished in 0.0024 sec.
+[    4.0s] prop SM_B4_wrack_items__SRC_wr3_litter_0 36 tris 1 slots 222 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr1_husk_1.fbx'
+export finished in 0.0023 sec.
+[    4.0s] prop SM_B4_wrack_items__SRC_wr1_husk_1 224 tris 1 slots 216 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr0_weed_3.fbx'
+export finished in 0.0059 sec.
+[    4.0s] prop SM_B4_wrack_items__SRC_wr0_weed_3 6750 tris 1 slots 788 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr3_litter_1.fbx'
+export finished in 0.0022 sec.
+[    4.0s] prop SM_B4_wrack_items__SRC_wr3_litter_1 36 tris 1 slots 229 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr3_litter_2.fbx'
+export finished in 0.0015 sec.
+[    4.0s] prop SM_B4_wrack_items__SRC_wr3_litter_2 2 tris 1 slots 208 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr1_husk_0.fbx'
+export finished in 0.0026 sec.
+[    4.0s] prop SM_B4_wrack_items__SRC_wr1_husk_0 224 tris 1 slots 218 instances ['opaque']
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_beach_sea\\props/SM_B4_wrack_items__SRC_wr2_drift_0.fbx'
+export finished in 0.0023 sec.
+[    4.0s] prop SM_B4_wrack_items__SRC_wr2_drift_0 178 tris 1 slots 65 instances ['opaque']
+[    4.4s] SELFCHECK props=42 instances=36287 lights=0
+[    4.4s] SELFCHECK meshes=45 per_collection={'E4_Export_flat_water': 9, 'E4_InlandWater': 32, 'E4_Beach': 2, 'E4_Boats': 2} materials=14 bakes=0 tris=41389 fallbacks=0 missing=[]
+EXPORT_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit
+
+real	0m4.987s
+user	0m0.000s
+sys	0m0.000s

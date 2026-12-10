@@ -1,0 +1,485 @@
+{
+ "element": "04_decals",
+ "blend": "04_beach_sea",
+ "collections": [
+  "E4_Beach"
+ ],
+ "coordinates": "slice-local metres, X east, Y north, Z up; origin SW corner E 4030200 N 2805850 EPSG:7755",
+ "tile_m": 200.0,
+ "materials": [
+  {
+   "mi": "MI_NM_Beach_Decal_3_0",
+   "source": "SM_Beach_Decal_3_0",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_3_0_BC.png",
+   "r": "textures/T_NM_Beach_Decal_3_0_R.png",
+   "n": "textures/T_NM_Beach_Decal_3_0_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_3_1",
+   "source": "SM_Beach_Decal_3_1",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_3_1_BC.png",
+   "r": "textures/T_NM_Beach_Decal_3_1_R.png",
+   "n": "textures/T_NM_Beach_Decal_3_1_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_3_2",
+   "source": "SM_Beach_Decal_3_2",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_3_2_BC.png",
+   "r": "textures/T_NM_Beach_Decal_3_2_R.png",
+   "n": "textures/T_NM_Beach_Decal_3_2_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_4_2",
+   "source": "SM_Beach_Decal_4_2",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_4_2_BC.png",
+   "r": "textures/T_NM_Beach_Decal_4_2_R.png",
+   "n": "textures/T_NM_Beach_Decal_4_2_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_6_2",
+   "source": "SM_Beach_Decal_6_2",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_6_2_BC.png",
+   "r": "textures/T_NM_Beach_Decal_6_2_R.png",
+   "n": "textures/T_NM_Beach_Decal_6_2_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_6_3",
+   "source": "SM_Beach_Decal_6_3",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_6_3_BC.png",
+   "r": "textures/T_NM_Beach_Decal_6_3_R.png",
+   "n": "textures/T_NM_Beach_Decal_6_3_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_6_4",
+   "source": "SM_Beach_Decal_6_4",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_6_4_BC.png",
+   "r": "textures/T_NM_Beach_Decal_6_4_R.png",
+   "n": "textures/T_NM_Beach_Decal_6_4_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_7_2",
+   "source": "SM_Beach_Decal_7_2",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_7_2_BC.png",
+   "r": "textures/T_NM_Beach_Decal_7_2_R.png",
+   "n": "textures/T_NM_Beach_Decal_7_2_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_7_3",
+   "source": "SM_Beach_Decal_7_3",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_7_3_BC.png",
+   "r": "textures/T_NM_Beach_Decal_7_3_R.png",
+   "n": "textures/T_NM_Beach_Decal_7_3_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  },
+  {
+   "mi": "MI_NM_Beach_Decal_7_4",
+   "source": "SM_Beach_Decal_7_4",
+   "kind": "unique",
+   "tile_m": null,
+   "bc": "textures/T_NM_Beach_Decal_7_4_BC.png",
+   "r": "textures/T_NM_Beach_Decal_7_4_R.png",
+   "n": "textures/T_NM_Beach_Decal_7_4_N.png",
+   "metallic": 0.0,
+   "masked": true,
+   "shared": false,
+   "paint": null
+  }
+ ],
+ "meshes": [
+  {
+   "name": "SM_Beach_Decal_3_0",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_3_0.fbx",
+   "location_m": [
+    504.75,
+    -0.5,
+    4.54
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_3_0"
+    }
+   ],
+   "triangles": 16,
+   "bounds_m": [
+    2.5,
+    1.0,
+    0.544
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_3_1",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_3_1.fbx",
+   "location_m": [
+    499.6317,
+    100.0755,
+    3.9069
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_spill_on_promenade",
+     "mi": "MI_NM_Beach_Decal_3_1"
+    },
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_3_1"
+    }
+   ],
+   "triangles": 14156,
+   "bounds_m": [
+    94.737,
+    200.151,
+    2.322
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_3_2",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_3_2.fbx",
+   "location_m": [
+    540.0,
+    272.903,
+    4.4588
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_spill_on_promenade",
+     "mi": "MI_NM_Beach_Decal_3_2"
+    },
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_3_2"
+    }
+   ],
+   "triangles": 2394,
+   "bounds_m": [
+    120.0,
+    146.194,
+    1.207
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_4_2",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_4_2.fbx",
+   "location_m": [
+    647.0,
+    302.5,
+    3.9739
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_4_2"
+    }
+   ],
+   "triangles": 2302,
+   "bounds_m": [
+    94.0,
+    22.0,
+    0.537
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_6_2",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_6_2.fbx",
+   "location_m": [
+    1139.5,
+    383.25,
+    0.7897
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_6_2"
+    }
+   ],
+   "triangles": 2916,
+   "bounds_m": [
+    121.0,
+    33.5,
+    0.408
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_6_3",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_6_3.fbx",
+   "location_m": [
+    1067.5,
+    407.75,
+    0.8403
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_6_3"
+    }
+   ],
+   "triangles": 832,
+   "bounds_m": [
+    36.0,
+    15.5,
+    0.35
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_6_4",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_6_4.fbx",
+   "location_m": [
+    1177.0,
+    691.0,
+    0.4918
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_6_4"
+    }
+   ],
+   "triangles": 1148,
+   "bounds_m": [
+    46.0,
+    20.0,
+    0.335
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_7_2",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_7_2.fbx",
+   "location_m": [
+    1247.25,
+    382.5,
+    0.4916
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_7_2"
+    }
+   ],
+   "triangles": 2496,
+   "bounds_m": [
+    94.5,
+    35.0,
+    0.75
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_7_3",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_7_3.fbx",
+   "location_m": [
+    1298.5,
+    408.25,
+    0.6602
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_7_3"
+    }
+   ],
+   "triangles": 470,
+   "bounds_m": [
+    15.0,
+    16.5,
+    0.416
+   ]
+  },
+  {
+   "name": "SM_Beach_Decal_7_4",
+   "source": "E4_Beach",
+   "fbx": "meshes/SM_Beach_Decal_7_4.fbx",
+   "location_m": [
+    1264.75,
+    643.25,
+    0.5068
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M4_Sand_blown_over_lane",
+     "mi": "MI_NM_Beach_Decal_7_4"
+    }
+   ],
+   "triangles": 3590,
+   "bounds_m": [
+    129.5,
+    81.5,
+    1.24
+   ]
+  }
+ ],
+ "props": [],
+ "probes": [],
+ "fallbacks": [],
+ "lights": []
+}

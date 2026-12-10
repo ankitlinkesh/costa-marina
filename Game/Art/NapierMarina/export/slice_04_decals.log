@@ -1,0 +1,109 @@
+00:00.328  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend"
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+[    0.9s] collections {'E4_Beach': 12} objects with GN instances: 1
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:186: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  out = next((n for n in m.node_tree.nodes if n.type == "OUTPUT_MATERIAL" and n.is_active_output), None) if m.use_nodes else None
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:197: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m is None or not m.use_nodes:
+[    1.0s] E4_Beach 3 parts 15160 polys
+00:02.281  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[    2.0s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[    8.1s] decal alpha coverage NM_Beach_Decal_3_0 0.806
+[    8.1s] baked MI_NM_Beach_Decal_3_0
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_3_0.fbx'
+export finished in 0.0026 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   13.4s] decal alpha coverage NM_Beach_Decal_3_1 0.08
+[   13.4s] baked MI_NM_Beach_Decal_3_1
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_3_1.fbx'
+export finished in 0.0123 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   18.3s] decal alpha coverage NM_Beach_Decal_3_2 0.022
+[   18.3s] baked MI_NM_Beach_Decal_3_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_3_2.fbx'
+export finished in 0.0066 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   23.5s] decal alpha coverage NM_Beach_Decal_4_2 0.155
+[   23.5s] baked MI_NM_Beach_Decal_4_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_4_2.fbx'
+export finished in 0.0066 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   28.7s] decal alpha coverage NM_Beach_Decal_6_2 0.106
+[   28.7s] baked MI_NM_Beach_Decal_6_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_6_2.fbx'
+export finished in 0.0058 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   34.0s] decal alpha coverage NM_Beach_Decal_6_3 0.202
+[   34.0s] baked MI_NM_Beach_Decal_6_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_6_3.fbx'
+export finished in 0.0033 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   39.2s] decal alpha coverage NM_Beach_Decal_6_4 0.172
+[   39.2s] baked MI_NM_Beach_Decal_6_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_6_4.fbx'
+export finished in 0.0033 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   44.3s] decal alpha coverage NM_Beach_Decal_7_2 0.11
+[   44.3s] baked MI_NM_Beach_Decal_7_2
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_7_2.fbx'
+export finished in 0.0055 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   49.6s] decal alpha coverage NM_Beach_Decal_7_3 0.252
+[   49.6s] baked MI_NM_Beach_Decal_7_3
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_7_3.fbx'
+export finished in 0.0030 sec.
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   54.6s] decal alpha coverage NM_Beach_Decal_7_4 0.058
+[   54.6s] baked MI_NM_Beach_Decal_7_4
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/04_decals\\meshes/SM_Beach_Decal_7_4.fbx'
+export finished in 0.0047 sec.
+[   54.6s] E4_Beach -> 10 tiles
+[   54.6s] SELFCHECK props=0 instances=0 lights=0
+[   54.6s] SELFCHECK meshes=10 per_collection={'E4_Beach': 10} materials=10 bakes=30 tris=30320 fallbacks=0 missing=[]
+EXPORT_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

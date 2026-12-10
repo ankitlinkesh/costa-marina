@@ -1,0 +1,98 @@
+[   27.7s] collections {'B6_Buildings': 1, 'B6_shop': 337, 'B6_res': 1732, 'B6_inst': 227, 'B6_colonial': 6, 'B6_heritage': 4} objects with GN instances: 0
+[   27.8s] B6_Buildings 1 parts 267553 polys
+[   35.2s] B6_shop 337 parts 324961 polys
+[   73.2s] B6_res 1732 parts 1846451 polys
+[   78.2s] B6_inst 227 parts 247683 polys
+[   78.3s] B6_colonial 6 parts 49194 polys
+[   78.4s] B6_heritage 4 parts 7648 polys
+[   80.1s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+[   80.2s] swatch cached M6_GroundPaving
+[   84.0s] B6_Buildings -> 30 tiles
+[   87.3s] baked swatch M6_Cloth vertical
+[   90.1s] baked swatch M6_DishWhite vertical
+[   90.1s] swatch cached M6_Forecourt
+[   90.1s] swatch cached M6_Granite
+[   93.0s] baked swatch M6_Grille vertical
+[   95.9s] baked swatch M6_MetalGrey vertical
+[   98.7s] baked swatch M6_PVC vertical
+[   98.7s] swatch cached M6_RawConcrete
+[   98.7s] swatch cached M6_RoofDeck
+[   98.7s] swatch cached M6_Shutter
+[  102.7s] baked swatch M6_Trim vertical
+[  106.7s] baked swatch M6_Plaster vertical
+[  106.8s] sign M6_Sign_sign_13 (1536, 320)
+[  106.9s] sign M6_Sign_sign_16 (1536, 320)
+[  107.0s] sign M6_Sign_sign_23 (1536, 320)
+[  107.1s] sign M6_Sign_sign_33 (1536, 320)
+[  107.1s] swatch cached M6_SheetRoof
+[  107.2s] sign M6_Sign_sign_32 (1536, 320)
+[  107.3s] sign M6_Sign_sign_10 (1536, 320)
+[  107.4s] sign M6_Sign_sign_27 (1536, 320)
+[  107.5s] sign M6_Sign_sign_02 (1536, 320)
+[  107.6s] sign M6_Sign_sign_11 (1536, 320)
+[  107.7s] sign M6_Sign_sign_09 (1536, 320)
+[  107.8s] sign M6_Sign_sign_07 (1536, 320)
+[  107.9s] sign M6_Sign_sign_34 (1536, 320)
+[  108.0s] sign M6_Sign_sign_26 (1536, 320)
+[  108.1s] sign M6_Sign_sign_24 (1536, 320)
+[  108.1s] sign M6_Sign_sign_08 (1536, 320)
+[  108.2s] sign M6_Sign_sign_04 (1536, 320)
+[  108.3s] sign M6_Sign_sign_00 (1536, 320)
+[  108.4s] sign M6_Sign_sign_35 (1536, 320)
+[  108.5s] sign M6_Sign_sign_20 (1536, 320)
+[  108.6s] sign M6_Sign_sign_12 (1536, 320)
+[  109.1s] sign M6_Sign_sign_31 (1536, 320)
+[  109.2s] sign M6_Sign_sign_21 (1536, 320)
+[  109.3s] sign M6_Sign_sign_01 (1536, 320)
+[  109.3s] sign M6_Sign_sign_18 (1536, 320)
+[  109.4s] sign M6_Sign_sign_28 (1536, 320)
+[  109.5s] sign M6_Sign_sign_29 (1536, 320)
+[  109.6s] sign M6_Sign_sign_17 (1536, 320)
+[  109.7s] sign M6_Sign_sign_06 (1536, 320)
+[  109.8s] sign M6_Sign_sign_03 (1536, 320)
+[  109.9s] sign M6_Sign_sign_19 (1536, 320)
+[  110.0s] sign M6_Sign_sign_25 (1536, 320)
+[  110.1s] sign M6_Sign_sign_05 (1536, 320)
+[  110.2s] sign M6_Sign_sign_15 (1536, 320)
+[  110.3s] sign M6_Sign_sign_30 (1536, 320)
+[  110.3s] sign M6_Sign_sign_14 (1536, 320)
+[  110.4s] sign M6_Sign_sign_22 (1536, 320)
+[  113.6s] B6_shop -> 17 tiles
+[  124.7s] B6_res -> 40 tiles
+[  126.6s] B6_inst -> 9 tiles
+[  126.6s] swatch cached M6_RedBrick
+[  129.5s] baked swatch M6_Glass vertical
+[  132.3s] baked swatch M6_RailingBlack vertical
+[  132.8s] B6_colonial -> 4 tiles
+[  133.1s] B6_heritage -> 2 tiles
+[  136.0s] prop SM_S_shop_interior_0 2124 tris 6 slots 142 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+[  136.1s] prop SM_S_shop_interior_3 2100 tris 6 slots 124 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+[  136.3s] prop SM_W_alu_90x120 62 tris 2 slots 4615 instances ['opaque', 'opaque']
+[  138.0s] prop SM_AC_exterior_aircon_unit_rusted 9493 tris 2 slots 3910 instances ['opaque', 'masked']
+[  138.1s] prop SM_W_alu_120x135 62 tris 2 slots 3278 instances ['opaque', 'opaque']
+[  138.3s] prop SM_D_wood 84 tris 2 slots 4938 instances ['opaque', 'opaque']
+[  138.4s] prop SM_W_alu_150x135 62 tris 2 slots 542 instances ['opaque', 'opaque']
+[  138.5s] prop SM_D_glass 146 tris 3 slots 2466 instances ['opaque', 'opaque', 'opaque']
+[  139.5s] prop SM_T_faded 844 tris 3 slots 1146 instances ['opaque', 'opaque', 'opaque']
+[  139.6s] prop SM_S_shop_interior_2 2064 tris 5 slots 144 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+[  139.8s] prop SM_W_vert_90x120 206 tris 3 slots 6521 instances ['opaque', 'opaque', 'opaque']
+[  139.9s] prop SM_W_vert_180x135 314 tris 3 slots 2820 instances ['opaque', 'opaque', 'opaque']
+[  141.5s] prop SM_AC_exterior_aircon_unit 9493 tris 2 slots 3945 instances ['opaque', 'masked']
+[  141.6s] prop SM_T_black 844 tris 3 slots 2257 instances ['opaque', 'opaque', 'opaque']
+[  141.8s] prop SM_S_shop_interior_1 2160 tris 6 slots 175 instances ['opaque', 'opaque', 'opaque', 'opaque', 'opaque', 'opaque']
+[  142.7s] prop SM_W_boxout_120x135 412 tris 4 slots 1333 instances ['opaque', 'opaque', 'opaque', 'opaque']
+[  142.8s] prop SM_W_boxout_180x135 484 tris 4 slots 1223 instances ['opaque', 'opaque', 'opaque', 'opaque']
+[  142.9s] prop SM_W_boxout_90x120 376 tris 4 slots 1880 instances ['opaque', 'opaque', 'opaque', 'opaque']
+[  143.1s] prop SM_W_box_90x120 290 tris 3 slots 9292 instances ['opaque', 'opaque', 'opaque']
+[  143.2s] prop SM_T_rcc 72 tris 2 slots 307 instances ['opaque', 'opaque']
+[  143.3s] prop SM_W_alu_180x135 62 tris 2 slots 2448 instances ['opaque', 'opaque']
+[  143.5s] prop SM_W_box_120x135 314 tris 3 slots 6292 instances ['opaque', 'opaque', 'opaque']
+[  143.6s] prop SM_W_box_150x135 362 tris 3 slots 1020 instances ['opaque', 'opaque', 'opaque']
+[  143.7s] prop SM_W_box_180x135 398 tris 3 slots 3415 instances ['opaque', 'opaque', 'opaque']
+[  143.8s] prop SM_W_vert_150x135 278 tris 3 slots 833 instances ['opaque', 'opaque', 'opaque']
+[  143.9s] prop SM_W_vert_120x135 230 tris 3 slots 4121 instances ['opaque', 'opaque', 'opaque']
+[  144.0s] prop SM_W_boxout_150x135 448 tris 4 slots 337 instances ['opaque', 'opaque', 'opaque', 'opaque']
+[  144.1s] prop SM_D_gate 240 tris 3 slots 383 instances ['opaque', 'opaque', 'opaque']
+[  145.0s] prop SM_W_louvre_120x240 686 tris 3 slots 85 instances ['opaque', 'opaque', 'opaque']
+[  145.8s] SELFCHECK props=29 instances=69992 lights=0
+[  145.8s] SELFCHECK meshes=102 per_collection={'B6_Buildings': 30, 'B6_shop': 17, 'B6_res': 40, 'B6_inst': 9, 'B6_colonial': 4, 'B6_heritage': 2} materials=54 bakes=27 tris=5543479 fallbacks=0 missing=[]

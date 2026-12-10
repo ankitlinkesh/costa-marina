@@ -1,0 +1,61 @@
+{
+ "info": {
+  "date_published": 1666656000,
+  "name": "Square Concrete Pavers",
+  "type": 1,
+  "staging": null,
+  "dimensions": [
+   1799.9999523162842,
+   1799.9999523162842
+  ],
+  "authors": {
+   "Amal Kumar": "All"
+  },
+  "info": null,
+  "tags": [
+   "pavement",
+   "tiles",
+   "square",
+   "cement",
+   "concrete",
+   "pattern",
+   "weathered",
+   "brown",
+   "urban",
+   "sidewalk",
+   "floor",
+   "flat",
+   "city"
+  ],
+  "prepaid": true,
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "sponsors": [
+   "77433244"
+  ],
+  "files_hash": "45c161d7c479096ff1687e251892a21e28eee651",
+  "description": "Free 8K texture of brown weathered square concrete pavers with a tight grid pattern, shallow grout lines, worn edges and subtle dirt on a rough matte cement surface.",
+  "categories": [
+   "man made",
+   "floor",
+   "outdoor",
+   "concrete",
+   "plaster-concrete"
+  ],
+  "category_id": "ce26ba57-ef4b-54d4-a954-9a85bb053b9e",
+  "category": "Brick & Block/Concrete Block & Paver/Interlocking Pavers",
+  "attributes": {
+   "surface_use": "paving",
+   "condition": [
+    "weathered"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "05a1d91e",
+  "download_count": 15269,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/square_concrete_pavers.png?width=256&height=256&format=webp&v=05a1d91e"
+ }
+}

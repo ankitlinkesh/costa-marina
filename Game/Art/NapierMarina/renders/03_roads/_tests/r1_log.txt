@@ -1,0 +1,23 @@
+00:00.266  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend"
+00:00.453  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.469  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+00:02.203  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+CYCLES DEVICE: OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU
+00:26.172  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\03_roads\r1_CAM_a2_war_memorial_oblique.png'
+2026-11-25 11:32 r1 CAM_a2_war_memorial_oblique 1600x900 samples=128 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 24s
+00:46.031  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\03_roads\r1_CAM_a_high_oblique.png'
+2026-11-25 11:33 r1 CAM_a_high_oblique 1600x900 samples=128 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 20s
+00:57.500  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\03_roads\r1_CAM_b_driver_K_south.png'
+2026-11-25 11:33 r1 CAM_b_driver_K_south 1600x900 samples=128 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 11s
+01:08.375  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\03_roads\r1_CAM_c_off_bridge_seam.png'
+2026-11-25 11:33 r1 CAM_c_off_bridge_seam 1600x900 samples=128 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 11s
+01:19.500  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\03_roads\r1_CAM_d_junction_wallajah.png'
+2026-11-25 11:33 r1 CAM_d_junction_wallajah 1600x900 samples=128 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 11s
+01:31.500  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\03_roads\r1_CAM_e_promenade_pedestrian.png'
+2026-11-25 11:33 r1 CAM_e_promenade_pedestrian 1600x900 samples=128 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 12s
+01:45.469  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\03_roads\r1_CAM_f_kerb_drain_closeup.png'
+2026-11-25 11:34 r1 CAM_f_kerb_drain_closeup 1600x900 samples=128 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 14s
+done
+
+Blender quit

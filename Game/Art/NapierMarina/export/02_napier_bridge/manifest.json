@@ -1,0 +1,1008 @@
+{
+ "element": "02_napier_bridge",
+ "blend": "02_napier_bridge",
+ "collections": [
+  "BR_Deck",
+  "BR_Structure",
+  "BR_Arches",
+  "BR_Railings",
+  "BR_Lights"
+ ],
+ "coordinates": "slice-local metres, X east, Y north, Z up; origin SW corner E 4030200 N 2805850 EPSG:7755",
+ "tile_m": 200.0,
+ "materials": [
+  {
+   "mi": "MI_NM_M_BR_PaintedConcrete",
+   "source": "M_BR_PaintedConcrete",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_PaintedConcrete_BC.png",
+   "r": "../_shared/textures/T_M_BR_PaintedConcrete_R.png",
+   "n": "../_shared/textures/T_M_BR_PaintedConcrete_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_Concrete",
+   "source": "M_BR_Concrete",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_Concrete_BC.png",
+   "r": "../_shared/textures/T_M_BR_Concrete_R.png",
+   "n": "../_shared/textures/T_M_BR_Concrete_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_KerbPaint",
+   "source": "M_BR_KerbPaint",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_KerbPaint_BC.png",
+   "r": "../_shared/textures/T_M_BR_KerbPaint_R.png",
+   "n": "../_shared/textures/T_M_BR_KerbPaint_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_Footpath",
+   "source": "M_BR_Footpath",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_Footpath_BC.png",
+   "r": "../_shared/textures/T_M_BR_Footpath_R.png",
+   "n": "../_shared/textures/T_M_BR_Footpath_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_MedianSoil",
+   "source": "M_BR_MedianSoil",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_MedianSoil_BC.png",
+   "r": "../_shared/textures/T_M_BR_MedianSoil_R.png",
+   "n": "../_shared/textures/T_M_BR_MedianSoil_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_Asphalt",
+   "source": "M_BR_Asphalt",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_Asphalt_BC.png",
+   "r": "../_shared/textures/T_M_BR_Asphalt_R.png",
+   "n": "../_shared/textures/T_M_BR_Asphalt_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_Marking",
+   "source": "M_BR_Marking",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_Marking_BC.png",
+   "r": "../_shared/textures/T_M_BR_Marking_R.png",
+   "n": "../_shared/textures/T_M_BR_Marking_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_SteelJoint",
+   "source": "M_BR_SteelJoint",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_SteelJoint_BC.png",
+   "r": "../_shared/textures/T_M_BR_SteelJoint_R.png",
+   "n": "../_shared/textures/T_M_BR_SteelJoint_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_Rubber",
+   "source": "M_BR_Rubber",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_Rubber_BC.png",
+   "r": "../_shared/textures/T_M_BR_Rubber_R.png",
+   "n": "../_shared/textures/T_M_BR_Rubber_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_CastIron",
+   "source": "M_BR_CastIron",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_CastIron_BC.png",
+   "r": "../_shared/textures/T_M_BR_CastIron_R.png",
+   "n": "../_shared/textures/T_M_BR_CastIron_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_GullyPit",
+   "source": "M_BR_GullyPit",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_GullyPit_BC.png",
+   "r": "../_shared/textures/T_M_BR_GullyPit_R.png",
+   "n": "../_shared/textures/T_M_BR_GullyPit_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_Plaque",
+   "source": "M_BR_Plaque",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_Plaque_BC.png",
+   "r": "../_shared/textures/T_M_BR_Plaque_R.png",
+   "n": "../_shared/textures/T_M_BR_Plaque_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_PolePaint",
+   "source": "M_BR_PolePaint",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_PolePaint_BC.png",
+   "r": "../_shared/textures/T_M_BR_PolePaint_R.png",
+   "n": "../_shared/textures/T_M_BR_PolePaint_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_LampHousing",
+   "source": "M_BR_LampHousing",
+   "metallic": 0.7,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_LampHousing_BC.png",
+   "r": "../_shared/textures/T_M_BR_LampHousing_R.png",
+   "n": "../_shared/textures/T_M_BR_LampHousing_N.png"
+  },
+  {
+   "mi": "MI_NM_M_BR_LampLens",
+   "source": "M_BR_LampLens",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_BR_LampLens_BC.png",
+   "r": "../_shared/textures/T_M_BR_LampLens_R.png",
+   "n": "../_shared/textures/T_M_BR_LampLens_N.png"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "SM_Structures_Deck_3_4",
+   "source": "BR_Deck",
+   "fbx": "meshes/SM_Structures_Deck_3_4.fbx",
+   "location_m": [
+    581.1719,
+    704.8874,
+    1.5497
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Concrete",
+     "mi": "MI_NM_M_BR_Concrete"
+    },
+    {
+     "slot": "M_BR_KerbPaint",
+     "mi": "MI_NM_M_BR_KerbPaint"
+    },
+    {
+     "slot": "M_BR_Footpath",
+     "mi": "MI_NM_M_BR_Footpath"
+    },
+    {
+     "slot": "M_BR_MedianSoil",
+     "mi": "MI_NM_M_BR_MedianSoil"
+    },
+    {
+     "slot": "M_BR_Asphalt",
+     "mi": "MI_NM_M_BR_Asphalt"
+    },
+    {
+     "slot": "M_BR_Marking",
+     "mi": "MI_NM_M_BR_Marking"
+    },
+    {
+     "slot": "M_BR_SteelJoint",
+     "mi": "MI_NM_M_BR_SteelJoint"
+    },
+    {
+     "slot": "M_BR_Rubber",
+     "mi": "MI_NM_M_BR_Rubber"
+    },
+    {
+     "slot": "M_BR_CastIron",
+     "mi": "MI_NM_M_BR_CastIron"
+    },
+    {
+     "slot": "M_BR_GullyPit",
+     "mi": "MI_NM_M_BR_GullyPit"
+    }
+   ],
+   "triangles": 101153,
+   "bounds_m": [
+    51.628,
+    175.328,
+    3.697
+   ]
+  },
+  {
+   "name": "SM_Structures_Deck_4_4",
+   "source": "BR_Deck",
+   "fbx": "meshes/SM_Structures_Deck_4_4.fbx",
+   "location_m": [
+    608.8073,
+    734.9578,
+    1.5497
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Concrete",
+     "mi": "MI_NM_M_BR_Concrete"
+    },
+    {
+     "slot": "M_BR_KerbPaint",
+     "mi": "MI_NM_M_BR_KerbPaint"
+    },
+    {
+     "slot": "M_BR_Footpath",
+     "mi": "MI_NM_M_BR_Footpath"
+    },
+    {
+     "slot": "M_BR_MedianSoil",
+     "mi": "MI_NM_M_BR_MedianSoil"
+    },
+    {
+     "slot": "M_BR_Asphalt",
+     "mi": "MI_NM_M_BR_Asphalt"
+    },
+    {
+     "slot": "M_BR_Marking",
+     "mi": "MI_NM_M_BR_Marking"
+    },
+    {
+     "slot": "M_BR_SteelJoint",
+     "mi": "MI_NM_M_BR_SteelJoint"
+    },
+    {
+     "slot": "M_BR_Rubber",
+     "mi": "MI_NM_M_BR_Rubber"
+    },
+    {
+     "slot": "M_BR_CastIron",
+     "mi": "MI_NM_M_BR_CastIron"
+    },
+    {
+     "slot": "M_BR_GullyPit",
+     "mi": "MI_NM_M_BR_GullyPit"
+    }
+   ],
+   "triangles": 37063,
+   "bounds_m": [
+    33.687,
+    115.187,
+    3.697
+   ]
+  },
+  {
+   "name": "SM_Structures_Structure_3_4",
+   "source": "BR_Structure",
+   "fbx": "meshes/SM_Structures_Structure_3_4.fbx",
+   "location_m": [
+    581.3406,
+    707.3197,
+    -3.3
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_CastIron",
+     "mi": "MI_NM_M_BR_CastIron"
+    },
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Concrete",
+     "mi": "MI_NM_M_BR_Concrete"
+    },
+    {
+     "slot": "M_BR_SteelJoint",
+     "mi": "MI_NM_M_BR_SteelJoint"
+    },
+    {
+     "slot": "M_BR_Rubber",
+     "mi": "MI_NM_M_BR_Rubber"
+    }
+   ],
+   "triangles": 12878,
+   "bounds_m": [
+    47.051,
+    156.81,
+    7.696
+   ]
+  },
+  {
+   "name": "SM_Structures_Structure_4_4",
+   "source": "BR_Structure",
+   "fbx": "meshes/SM_Structures_Structure_4_4.fbx",
+   "location_m": [
+    607.8801,
+    736.1058,
+    -3.3
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_CastIron",
+     "mi": "MI_NM_M_BR_CastIron"
+    },
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Concrete",
+     "mi": "MI_NM_M_BR_Concrete"
+    },
+    {
+     "slot": "M_BR_SteelJoint",
+     "mi": "MI_NM_M_BR_SteelJoint"
+    },
+    {
+     "slot": "M_BR_Rubber",
+     "mi": "MI_NM_M_BR_Rubber"
+    }
+   ],
+   "triangles": 4802,
+   "bounds_m": [
+    32.939,
+    86.006,
+    7.696
+   ]
+  },
+  {
+   "name": "SM_Structures_Arches_3_4",
+   "source": "BR_Arches",
+   "fbx": "meshes/SM_Structures_Arches_3_4.fbx",
+   "location_m": [
+    581.1094,
+    707.3156,
+    3.4025
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Rubber",
+     "mi": "MI_NM_M_BR_Rubber"
+    }
+   ],
+   "triangles": 84585,
+   "bounds_m": [
+    38.335,
+    141.441,
+    7.773
+   ]
+  },
+  {
+   "name": "SM_Structures_Arches_4_4",
+   "source": "BR_Arches",
+   "fbx": "meshes/SM_Structures_Arches_4_4.fbx",
+   "location_m": [
+    609.9612,
+    731.165,
+    3.4025
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Rubber",
+     "mi": "MI_NM_M_BR_Rubber"
+    }
+   ],
+   "triangles": 31767,
+   "bounds_m": [
+    20.519,
+    88.377,
+    7.773
+   ]
+  },
+  {
+   "name": "SM_Structures_Railings_3_4",
+   "source": "BR_Railings",
+   "fbx": "meshes/SM_Structures_Railings_3_4.fbx",
+   "location_m": [
+    578.5376,
+    704.8875,
+    3.2385
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Plaque",
+     "mi": "MI_NM_M_BR_Plaque"
+    }
+   ],
+   "triangles": 288563,
+   "bounds_m": [
+    43.386,
+    159.523,
+    3.085
+   ]
+  },
+  {
+   "name": "SM_Structures_Railings_4_4",
+   "source": "BR_Railings",
+   "fbx": "meshes/SM_Structures_Railings_4_4.fbx",
+   "location_m": [
+    611.9299,
+    727.3741,
+    3.2983
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PaintedConcrete",
+     "mi": "MI_NM_M_BR_PaintedConcrete"
+    },
+    {
+     "slot": "M_BR_Plaque",
+     "mi": "MI_NM_M_BR_Plaque"
+    }
+   ],
+   "triangles": 114453,
+   "bounds_m": [
+    24.468,
+    100.268,
+    2.862
+   ]
+  },
+  {
+   "name": "SM_Structures_Lights_3_4",
+   "source": "BR_Lights",
+   "fbx": "meshes/SM_Structures_Lights_3_4.fbx",
+   "location_m": [
+    580.1246,
+    707.3196,
+    3.5009
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PolePaint",
+     "mi": "MI_NM_M_BR_PolePaint"
+    },
+    {
+     "slot": "M_BR_LampHousing",
+     "mi": "MI_NM_M_BR_LampHousing"
+    },
+    {
+     "slot": "M_BR_LampLens",
+     "mi": "MI_NM_M_BR_LampLens"
+    }
+   ],
+   "triangles": 16930,
+   "bounds_m": [
+    39.779,
+    142.476,
+    11.903
+   ]
+  },
+  {
+   "name": "SM_Structures_Lights_4_4",
+   "source": "BR_Lights",
+   "fbx": "meshes/SM_Structures_Lights_4_4.fbx",
+   "location_m": [
+    610.9485,
+    726.8989,
+    3.5103
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_BR_PolePaint",
+     "mi": "MI_NM_M_BR_PolePaint"
+    },
+    {
+     "slot": "M_BR_LampHousing",
+     "mi": "MI_NM_M_BR_LampHousing"
+    },
+    {
+     "slot": "M_BR_LampLens",
+     "mi": "MI_NM_M_BR_LampLens"
+    }
+   ],
+   "triangles": 6926,
+   "bounds_m": [
+    21.962,
+    91.609,
+    11.903
+   ]
+  }
+ ],
+ "props": [],
+ "probes": [
+  {
+   "xy": [
+    615.68,
+    778.21
+   ],
+   "hits": {
+    "BR_Deck": [
+     {
+      "z": 3.343,
+      "material": "M_BR_Asphalt"
+     },
+     {
+      "z": 3.285,
+      "material": "M_BR_Concrete"
+     },
+     {
+      "z": 1.615,
+      "material": "M_BR_Concrete"
+     }
+    ]
+   }
+  }
+ ],
+ "fallbacks": [],
+ "lights": [
+  {
+   "name": "BR_lightpole_E_0_lamp",
+   "type": "SPOT",
+   "location_m": [
+    587.058,
+    636.943,
+    13.771
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_E_1_lamp",
+   "type": "SPOT",
+   "location_m": [
+    592.407,
+    659.45,
+    14.39
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_E_2_lamp",
+   "type": "SPOT",
+   "location_m": [
+    597.756,
+    681.956,
+    14.922
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_E_3_lamp",
+   "type": "SPOT",
+   "location_m": [
+    603.104,
+    704.463,
+    15.088
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_E_4_lamp",
+   "type": "SPOT",
+   "location_m": [
+    608.453,
+    726.969,
+    14.809
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_E_5_lamp",
+   "type": "SPOT",
+   "location_m": [
+    613.802,
+    749.476,
+    14.207
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_E_6_lamp",
+   "type": "SPOT",
+   "location_m": [
+    619.151,
+    771.982,
+    13.605
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_W_0_lamp",
+   "type": "SPOT",
+   "location_m": [
+    563.014,
+    642.657,
+    13.761
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_W_1_lamp",
+   "type": "SPOT",
+   "location_m": [
+    568.363,
+    665.164,
+    14.38
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_W_2_lamp",
+   "type": "SPOT",
+   "location_m": [
+    573.711,
+    687.67,
+    14.913
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_W_3_lamp",
+   "type": "SPOT",
+   "location_m": [
+    579.06,
+    710.177,
+    15.079
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_W_4_lamp",
+   "type": "SPOT",
+   "location_m": [
+    584.409,
+    732.683,
+    14.8
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_W_5_lamp",
+   "type": "SPOT",
+   "location_m": [
+    589.758,
+    755.19,
+    14.198
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  },
+  {
+   "name": "BR_lightpole_W_6_lamp",
+   "type": "SPOT",
+   "location_m": [
+    595.107,
+    777.696,
+    13.596
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "energy_w": 2500.0,
+   "color": [
+    1.0,
+    0.88,
+    0.72
+   ],
+   "spot_deg": 120.0
+  }
+ ]
+}

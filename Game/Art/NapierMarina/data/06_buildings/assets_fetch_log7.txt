@@ -1,0 +1,35 @@
+MODEL street_lamp_01 {'Josh Dean': 'All'} polycount 30610
+MODEL metal_trash_can {'GurJas Studios': 'All'} polycount 13960
+MODEL plastic_crate_01 {'PierreB3D': 'All'} polycount 18320
+MODEL plastic_crate_02 {'Fabi_G': 'All'} polycount 5840
+MODEL plastic_crate_03 {'Pacific Penguin': 'All'} polycount 21740
+MODEL Barrel_01 {'Jorge Camacho': 'All'} polycount 2682
+MODEL barrel_03 {'Serhii Khromov': 'All'} polycount 1473
+MODEL wooden_crate_01 {'James Ray Cock': 'All'} polycount 6576
+MODEL wooden_crate_02 {'James Ray Cock': 'modeling', 'Jurita Burger': 'graphic design'} polycount 5176
+MODEL cardboard_box_01 {'Rahul Chaudhary': 'All'} polycount 16952
+MODEL trashbag {'Benny Weimer': 'All'} polycount 4482
+MODEL plastic_monobloc_chair_01 {'Kuutti Siitonen': 'All'} polycount 3356
+MODEL cement_bag {'PierreB3D': 'All'} polycount 844
+MODEL concrete_road_barrier {'Amal Kumar': 'All'} polycount 80776
+MODEL modular_electricity_poles {'James Ray Cock': 'All'} polycount 200610
+MODEL modular_electric_cables {'Kuutti Siitonen': 'All'} polycount 42078
+MODEL jacaranda_tree {'Rob Tuytel': 'guidance', 'Rico Cilliers': 'All'} polycount 312356
+MODEL tree_small_02 {'Rico Cilliers': 'All'} polycount 4652585
+MODEL island_tree_02 {'Rob Tuytel': 'scanning, processing', 'Rico Cilliers': 'cleanup, processing'} polycount 1762064
+MODEL shrub_01 {'Rico Cilliers': 'All'} polycount 282224
+MODEL shrub_02 {'Rico Cilliers': 'All'} polycount 52317
+MODEL shrub_03 {'Rico Cilliers': 'All'} polycount 16955
+MODEL shrub_04 {'Rico Cilliers': 'All'} polycount 47813
+MODEL weed_plant_02 {'Rob Tuytel': 'Photography', 'Rico Cilliers': 'Modeling'} polycount 17062
+MODEL nettle_plant {'Rob Tuytel': 'Photography', 'Rico Cilliers': 'modeling'} polycount 46195
+MODEL grass_bermuda_01 {'Rico Cilliers': 'All'} polycount 223596
+MODEL potted_plant_01 {'Rico Cilliers': 'All'} polycount 96030
+MODEL potted_plant_02 {'Rico Cilliers': 'All'} polycount 69806
+MODEL planter_pot_clay {'Amal Kumar': 'All'} polycount 3080
+MODEL wooden_stool_01 {'Kuutti Siitonen': 'All'} polycount 10946
+MODEL bananas {'Alexander Shulha': 'All'} polycount 46868
+MODEL utility_box_02 {'James Ray Cock': 'All'} polycount 6268
+MODEL pachira_aquatica_01 {'Rob Tuytel': 'scanning', 'Rico Cilliers': 'modeling'} polycount 76914
+MODEL painted_wooden_bench {'Kirill Sannikov': 'All'} polycount 630
+done

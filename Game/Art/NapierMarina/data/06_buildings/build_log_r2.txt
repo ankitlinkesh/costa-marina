@@ -1,0 +1,36 @@
+[    1.8s] linked elements 1-4
+[    4.8s] surface BVH ready
+[    5.0s] materials 63
+[    5.1s] modules built 31 AC bbox (-0.39, -0.16, -0.32) (0.41, 0.22, 0.61)
+[    5.1s] buildings 0 / 2306 tris 1954 instances 37
+[    5.9s] buildings 100 / 2306 tris 169872 instances 2221
+[    6.8s] buildings 200 / 2306 tris 329704 instances 4152
+[    8.2s] buildings 300 / 2306 tris 551810 instances 8006
+[    9.3s] buildings 400 / 2306 tris 733390 instances 10613
+[   10.3s] buildings 500 / 2306 tris 890970 instances 12725
+[   11.7s] buildings 600 / 2306 tris 1092101 instances 14805
+[   13.0s] buildings 700 / 2306 tris 1282359 instances 16799
+[   14.5s] buildings 800 / 2306 tris 1478543 instances 19079
+[   16.0s] buildings 900 / 2306 tris 1658133 instances 21200
+[   17.7s] buildings 1000 / 2306 tris 1867187 instances 23441
+[   19.1s] buildings 1100 / 2306 tris 2010389 instances 25661
+[   21.0s] buildings 1200 / 2306 tris 2175311 instances 28479
+[   23.2s] buildings 1300 / 2306 tris 2347331 instances 31488
+[   25.1s] buildings 1400 / 2306 tris 2492645 instances 33670
+[   27.1s] buildings 1500 / 2306 tris 2641345 instances 35869
+[   29.0s] buildings 1600 / 2306 tris 2766825 instances 37839
+[   31.2s] buildings 1700 / 2306 tris 2901075 instances 39906
+[   34.5s] buildings 1800 / 2306 tris 3211917 instances 44483
+[   38.5s] buildings 1900 / 2306 tris 3562747 instances 49516
+[   42.7s] buildings 2000 / 2306 tris 3922725 instances 54836
+[   46.8s] buildings 2100 / 2306 tris 4239789 instances 59505
+[   51.3s] buildings 2200 / 2306 tris 4563817 instances 64464
+[   56.3s] buildings 2300 / 2306 tris 4920951 instances 69730
+[   56.5s] buildings done 2306 4940551 69992
+[   58.0s] paving 267553
+[   58.5s] campus wall points 652
+Info: Saved as "06_buildings.blend"
+[   63.8s] saved C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\06_buildings.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

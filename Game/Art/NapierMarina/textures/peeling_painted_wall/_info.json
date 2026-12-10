@@ -1,0 +1,56 @@
+{
+ "info": {
+  "name": "Peeling Painted Wall",
+  "categories": [
+   "wall",
+   "man made"
+  ],
+  "type": 1,
+  "tags": [
+   "painted",
+   "peeling",
+   "peeling paint",
+   "wall",
+   "concrete",
+   "cracked",
+   "scuffed",
+   "scratched",
+   "deteriorated",
+   "cracking paint",
+   "flaking"
+  ],
+  "authors": {
+   "Dimitrios Savva": "All"
+  },
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "dimensions": [
+   1800.0000715255737,
+   1800.0000715255737
+  ],
+  "date_published": 1732147200,
+  "staging": null,
+  "files_hash": "e3a5ea448465b946fd1281e8e1c20c6a71114f33",
+  "description": "Free 8K texture of a peeling painted concrete wall - cracked, flaking paint with scuffs, scratches and rough exposed substrate showing pronounced surface relief.",
+  "category_id": "3dbd0e49-fa4a-5494-ab0a-08e11ce9bb29",
+  "category": "Concrete/Cast Walls & Floors/Painted Concrete",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "painted",
+    "damaged",
+    "cracked",
+    "worn"
+   ],
+   "origin": "man_made"
+  },
+  "sponsors": [
+   "128081732"
+  ],
+  "img_version": "c9e036dd",
+  "download_count": 13210,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/peeling_painted_wall.png?width=256&height=256&format=webp&v=c9e036dd"
+ }
+}

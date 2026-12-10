@@ -1,0 +1,6079 @@
+{
+ "element": "03_roads",
+ "blend": "03_roads",
+ "collections": [
+  "RD_Asphalt",
+  "RD_Markings",
+  "RD_Kerbs",
+  "RD_Footpaths",
+  "RD_Medians",
+  "RD_Drainage",
+  "RD_Bridges"
+ ],
+ "coordinates": "slice-local metres, X east, Y north, Z up; origin SW corner E 4030200 N 2805850 EPSG:7755",
+ "tile_m": 200.0,
+ "materials": [
+  {
+   "mi": "MI_NM_M_RD_asphalt",
+   "source": "M_RD_asphalt",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_asphalt_BC.png",
+   "r": "../_shared/textures/T_M_RD_asphalt_R.png",
+   "n": "../_shared/textures/T_M_RD_asphalt_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_mark_white",
+   "source": "M_RD_mark_white",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_mark_white_BC.png",
+   "r": "../_shared/textures/T_M_RD_mark_white_R.png",
+   "n": "../_shared/textures/T_M_RD_mark_white_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_mark_yellow",
+   "source": "M_RD_mark_yellow",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_mark_yellow_BC.png",
+   "r": "../_shared/textures/T_M_RD_mark_yellow_R.png",
+   "n": "../_shared/textures/T_M_RD_mark_yellow_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_kerb_black",
+   "source": "M_RD_kerb_black",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_kerb_black_BC.png",
+   "r": "../_shared/textures/T_M_RD_kerb_black_R.png",
+   "n": "../_shared/textures/T_M_RD_kerb_black_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_fp_pavers",
+   "source": "M_RD_fp_pavers",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_fp_pavers_BC.png",
+   "r": "../_shared/textures/T_M_RD_fp_pavers_R.png",
+   "n": "../_shared/textures/T_M_RD_fp_pavers_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_edging",
+   "source": "M_RD_edging",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_edging_BC.png",
+   "r": "../_shared/textures/T_M_RD_edging_R.png",
+   "n": "../_shared/textures/T_M_RD_edging_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_fp_pavers_tactile",
+   "source": "M_RD_fp_pavers_tactile",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_fp_pavers_tactile_BC.png",
+   "r": "../_shared/textures/T_M_RD_fp_pavers_tactile_R.png",
+   "n": "../_shared/textures/T_M_RD_fp_pavers_tactile_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_fp_promenade",
+   "source": "M_RD_fp_promenade",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_fp_promenade_BC.png",
+   "r": "../_shared/textures/T_M_RD_fp_promenade_R.png",
+   "n": "../_shared/textures/T_M_RD_fp_promenade_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_median",
+   "source": "M_RD_median",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_median_BC.png",
+   "r": "../_shared/textures/T_M_RD_median_R.png",
+   "n": "../_shared/textures/T_M_RD_median_N.png"
+  },
+  {
+   "mi": "MI_NM_M_RD_parapet",
+   "source": "M_RD_parapet",
+   "metallic": 0.0,
+   "masked": false,
+   "shared": true,
+   "paint": null,
+   "kind": "tiled",
+   "tile_m": 4.0,
+   "bc": "../_shared/textures/T_M_RD_parapet_BC.png",
+   "r": "../_shared/textures/T_M_RD_parapet_R.png",
+   "n": "../_shared/textures/T_M_RD_parapet_N.png"
+  }
+ ],
+ "meshes": [
+  {
+   "name": "SM_Roads_Asphalt_0_2",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_0_2.fbx",
+   "location_m": [
+    -1.1749,
+    305.9946,
+    4.3932
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 158,
+   "bounds_m": [
+    2.934,
+    138.927,
+    0.347
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_0_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_0_4.fbx",
+   "location_m": [
+    -2.0284,
+    705.4277,
+    4.3492
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 162,
+   "bounds_m": [
+    4.765,
+    8.719,
+    0.081
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_0_5",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_0_5.fbx",
+   "location_m": [
+    -0.1394,
+    873.1818,
+    2.8815
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 2,
+   "bounds_m": [
+    1.2,
+    1.8,
+    0.292
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_0_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_0_6.fbx",
+   "location_m": [
+    -0.5762,
+    1128.7515,
+    3.0362
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 18,
+   "bounds_m": [
+    1.2,
+    29.224,
+    0.11
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_0_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_0_7.fbx",
+   "location_m": [
+    -0.3306,
+    1331.3287,
+    2.2971
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 6,
+   "bounds_m": [
+    0.9,
+    3.118,
+    0.849
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_1",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_1.fbx",
+   "location_m": [
+    100.0299,
+    100.3294,
+    3.4512
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 13216,
+   "bounds_m": [
+    200.84,
+    200.337,
+    2.062
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_2",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_2.fbx",
+   "location_m": [
+    99.918,
+    288.4966,
+    4.3932
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 35146,
+   "bounds_m": [
+    200.905,
+    177.598,
+    1.0
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_3",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_3.fbx",
+   "location_m": [
+    181.4991,
+    584.2278,
+    5.2874
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 2141,
+   "bounds_m": [
+    37.56,
+    32.113,
+    0.524
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_4.fbx",
+   "location_m": [
+    99.8442,
+    700.6458,
+    2.8265
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 24146,
+   "bounds_m": [
+    200.788,
+    202.323,
+    2.566
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_5",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_5.fbx",
+   "location_m": [
+    99.8924,
+    899.7911,
+    2.6646
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 2989,
+   "bounds_m": [
+    201.264,
+    203.432,
+    0.678
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_6.fbx",
+   "location_m": [
+    99.6623,
+    1099.5354,
+    2.9971
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 3836,
+   "bounds_m": [
+    201.41,
+    202.42,
+    0.456
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_7.fbx",
+   "location_m": [
+    72.8752,
+    1300.1384,
+    2.1545
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 2310,
+   "bounds_m": [
+    145.703,
+    201.234,
+    1.449
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_1_8",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_1_8.fbx",
+   "location_m": [
+    119.7317,
+    1400.5647,
+    3.1459
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 12,
+   "bounds_m": [
+    3.517,
+    1.438,
+    0.038
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_0",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_0.fbx",
+   "location_m": [
+    248.8075,
+    -0.3273,
+    5.1456
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 5,
+   "bounds_m": [
+    3.118,
+    1.2,
+    0.165
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_1",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_1.fbx",
+   "location_m": [
+    300.0373,
+    101.0055,
+    5.1058
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 6264,
+   "bounds_m": [
+    200.88,
+    202.066,
+    0.862
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_2",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_2.fbx",
+   "location_m": [
+    300.6334,
+    299.2692,
+    4.6965
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 37719,
+   "bounds_m": [
+    202.242,
+    202.264,
+    1.001
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_3",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_3.fbx",
+   "location_m": [
+    299.9495,
+    500.0438,
+    2.8611
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 25231,
+   "bounds_m": [
+    200.385,
+    200.784,
+    3.047
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_4.fbx",
+   "location_m": [
+    299.8563,
+    700.788,
+    2.5777
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 19025,
+   "bounds_m": [
+    200.391,
+    202.304,
+    2.738
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_5",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_5.fbx",
+   "location_m": [
+    300.7744,
+    896.5291,
+    2.3726
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 3496,
+   "bounds_m": [
+    202.674,
+    196.369,
+    1.109
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_6.fbx",
+   "location_m": [
+    300.7459,
+    1110.1735,
+    2.6252
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 1468,
+   "bounds_m": [
+    202.171,
+    180.184,
+    0.637
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_7.fbx",
+   "location_m": [
+    357.7093,
+    1299.8085,
+    2.6127
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 3113,
+   "bounds_m": [
+    89.333,
+    200.925,
+    0.605
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_2_8",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_2_8.fbx",
+   "location_m": [
+    356.4477,
+    1400.4348,
+    2.6298
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 14,
+   "bounds_m": [
+    86.328,
+    1.349,
+    0.525
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_0",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_0.fbx",
+   "location_m": [
+    471.9456,
+    -1.0786,
+    3.8939
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 134,
+   "bounds_m": [
+    69.224,
+    2.716,
+    1.978
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_1",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_1.fbx",
+   "location_m": [
+    473.4361,
+    100.1079,
+    3.8904
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 39726,
+   "bounds_m": [
+    147.382,
+    200.98,
+    2.133
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_2",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_2.fbx",
+   "location_m": [
+    499.3524,
+    299.6106,
+    4.4544
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 48369,
+   "bounds_m": [
+    201.851,
+    201.365,
+    1.295
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_3",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_3.fbx",
+   "location_m": [
+    500.007,
+    499.8906,
+    3.9088
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 47886,
+   "bounds_m": [
+    200.973,
+    200.783,
+    2.092
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_4.fbx",
+   "location_m": [
+    500.1963,
+    699.5051,
+    3.2931
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 15733,
+   "bounds_m": [
+    200.552,
+    199.578,
+    1.239
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_5",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_5.fbx",
+   "location_m": [
+    458.3062,
+    916.9026,
+    2.4688
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 2937,
+   "bounds_m": [
+    119.845,
+    169.521,
+    1.056
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_6.fbx",
+   "location_m": [
+    458.6935,
+    1099.4326,
+    2.3835
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 5153,
+   "bounds_m": [
+    121.805,
+    201.367,
+    1.147
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_3_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_3_7.fbx",
+   "location_m": [
+    449.8946,
+    1298.9781,
+    2.5002
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 2094,
+   "bounds_m": [
+    105.196,
+    198.75,
+    0.778
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_4_2",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_4_2.fbx",
+   "location_m": [
+    647.1208,
+    302.5989,
+    3.9646
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 693,
+   "bounds_m": [
+    94.336,
+    22.374,
+    0.543
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_4_3",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_4_3.fbx",
+   "location_m": [
+    699.9254,
+    522.1222,
+    1.5924
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 1579,
+   "bounds_m": [
+    200.742,
+    52.346,
+    2.897
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_4_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_4_4.fbx",
+   "location_m": [
+    699.8849,
+    767.8242,
+    1.7843
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 14667,
+   "bounds_m": [
+    200.879,
+    65.135,
+    3.136
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_4_5",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_4_5.fbx",
+   "location_m": [
+    700.8365,
+    900.173,
+    3.3439
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 36791,
+   "bounds_m": [
+    201.742,
+    201.163,
+    2.443
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_4_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_4_6.fbx",
+   "location_m": [
+    721.8582,
+    1099.843,
+    4.2167
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 32179,
+   "bounds_m": [
+    138.136,
+    201.009,
+    1.017
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_4_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_4_7.fbx",
+   "location_m": [
+    714.606,
+    1300.1331,
+    4.0718
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 44350,
+   "bounds_m": [
+    172.59,
+    201.008,
+    1.931
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_4_8",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_4_8.fbx",
+   "location_m": [
+    713.8083,
+    1402.6436,
+    4.7417
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 327,
+   "bounds_m": [
+    158.131,
+    6.459,
+    1.261
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_5_3",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_5_3.fbx",
+   "location_m": [
+    900.1173,
+    489.5178,
+    0.526
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 1675,
+   "bounds_m": [
+    201.215,
+    112.254,
+    1.357
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_5_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_5_4.fbx",
+   "location_m": [
+    900.249,
+    737.3174,
+    1.406
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 24847,
+   "bounds_m": [
+    201.738,
+    129.459,
+    4.344
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_5_5",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_5_5.fbx",
+   "location_m": [
+    899.1575,
+    900.4863,
+    4.3055
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 9734,
+   "bounds_m": [
+    202.368,
+    202.664,
+    1.583
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_5_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_5_6.fbx",
+   "location_m": [
+    905.7177,
+    1099.2874,
+    4.1528
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 6955,
+   "bounds_m": [
+    188.941,
+    202.408,
+    0.942
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_5_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_5_7.fbx",
+   "location_m": [
+    900.4861,
+    1300.0275,
+    4.1513
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 20248,
+   "bounds_m": [
+    202.599,
+    201.264,
+    1.451
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_5_8",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_5_8.fbx",
+   "location_m": [
+    882.0413,
+    1401.8948,
+    4.5651
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 200,
+   "bounds_m": [
+    155.578,
+    4.961,
+    0.966
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_6_2",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_6_2.fbx",
+   "location_m": [
+    1139.3141,
+    384.0281,
+    0.7839
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 848,
+   "bounds_m": [
+    121.919,
+    35.789,
+    0.439
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_6_3",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_6_3.fbx",
+   "location_m": [
+    1042.7004,
+    417.6452,
+    0.6449
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 623,
+   "bounds_m": [
+    86.994,
+    38.861,
+    0.549
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_6_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_6_4.fbx",
+   "location_m": [
+    1099.6566,
+    736.4451,
+    0.4855
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 8049,
+   "bounds_m": [
+    201.283,
+    130.219,
+    4.502
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_6_5",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_6_5.fbx",
+   "location_m": [
+    1048.7048,
+    848.8778,
+    4.4916
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 731,
+   "bounds_m": [
+    98.656,
+    101.314,
+    0.781
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_6_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_6_6.fbx",
+   "location_m": [
+    1099.8434,
+    1161.5785,
+    3.9107
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 8819,
+   "bounds_m": [
+    200.473,
+    77.677,
+    1.1
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_6_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_6_7.fbx",
+   "location_m": [
+    1099.816,
+    1299.9667,
+    3.6423
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 16730,
+   "bounds_m": [
+    202.92,
+    201.216,
+    1.179
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_6_8",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_6_8.fbx",
+   "location_m": [
+    1022.2458,
+    1399.9944,
+    4.2423
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 2,
+   "bounds_m": [
+    1.8,
+    1.16,
+    0.499
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_7_2",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_7_2.fbx",
+   "location_m": [
+    1247.4121,
+    382.9234,
+    0.4748
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 726,
+   "bounds_m": [
+    95.161,
+    36.871,
+    0.774
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_7_3",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_7_3.fbx",
+   "location_m": [
+    1317.7622,
+    500.0007,
+    0.4582
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 648,
+   "bounds_m": [
+    53.662,
+    201.774,
+    2.026
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_7_4",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_7_4.fbx",
+   "location_m": [
+    1266.8547,
+    642.017,
+    0.495
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 1104,
+   "bounds_m": [
+    134.991,
+    85.219,
+    1.358
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_7_6",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_7_6.fbx",
+   "location_m": [
+    1235.106,
+    1136.155,
+    3.5978
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 6787,
+   "bounds_m": [
+    70.943,
+    128.4,
+    0.515
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_7_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_7_7.fbx",
+   "location_m": [
+    1299.245,
+    1300.29,
+    3.0377
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 12044,
+   "bounds_m": [
+    202.083,
+    201.441,
+    1.275
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_7_8",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_7_8.fbx",
+   "location_m": [
+    1293.6774,
+    1399.7864,
+    3.7361
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 18,
+   "bounds_m": [
+    143.422,
+    2.863,
+    0.313
+   ]
+  },
+  {
+   "name": "SM_Roads_Asphalt_8_7",
+   "source": "RD_Asphalt",
+   "fbx": "meshes/SM_Roads_Asphalt_8_7.fbx",
+   "location_m": [
+    1400.281,
+    1381.9414,
+    4.0495
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_asphalt",
+     "mi": "MI_NM_M_RD_asphalt"
+    }
+   ],
+   "triangles": 3,
+   "bounds_m": [
+    0.493,
+    1.8,
+    0.0
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_0_2",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_0_2.fbx",
+   "location_m": [
+    -0.8282,
+    305.5912,
+    4.4118
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 26,
+   "bounds_m": [
+    2.047,
+    136.563,
+    0.284
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_0_4",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_0_4.fbx",
+   "location_m": [
+    -1.8148,
+    705.6675,
+    4.3679
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 30,
+   "bounds_m": [
+    3.846,
+    7.158,
+    0.064
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_1_1",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_1_1.fbx",
+   "location_m": [
+    157.9452,
+    96.1706,
+    5.1363
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 1904,
+   "bounds_m": [
+    36.891,
+    191.195,
+    0.342
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_1_2",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_1_2.fbx",
+   "location_m": [
+    100.0081,
+    288.9279,
+    4.4118
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 4550,
+   "bounds_m": [
+    200.386,
+    175.402,
+    0.96
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_1_3",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_1_3.fbx",
+   "location_m": [
+    189.2729,
+    579.1792,
+    5.5769
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 292,
+   "bounds_m": [
+    21.733,
+    20.545,
+    0.236
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_1_4",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_1_4.fbx",
+   "location_m": [
+    100.0,
+    658.619,
+    4.3679
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 3822,
+   "bounds_m": [
+    200.465,
+    116.072,
+    0.954
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_2_2",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_2_2.fbx",
+   "location_m": [
+    299.973,
+    300.7282,
+    4.7071
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 5364,
+   "bounds_m": [
+    200.444,
+    198.528,
+    0.99
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_2_3",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_2_3.fbx",
+   "location_m": [
+    300.1024,
+    499.957,
+    2.8793
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 3542,
+   "bounds_m": [
+    200.287,
+    200.223,
+    2.989
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_2_4",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_2_4.fbx",
+   "location_m": [
+    300.0587,
+    607.5663,
+    2.8793
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 2718,
+   "bounds_m": [
+    200.253,
+    15.296,
+    2.438
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_3_0",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_3_0.fbx",
+   "location_m": [
+    444.2,
+    -0.9962,
+    5.7755
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 12,
+   "bounds_m": [
+    6.881,
+    1.981,
+    0.062
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_3_1",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_3_1.fbx",
+   "location_m": [
+    455.3015,
+    100.0986,
+    5.3482
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 4534,
+   "bounds_m": [
+    64.269,
+    200.285,
+    0.644
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_3_2",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_3_2.fbx",
+   "location_m": [
+    470.097,
+    299.9382,
+    5.3164
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 5308,
+   "bounds_m": [
+    140.688,
+    200.37,
+    0.247
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_3_3",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_3_3.fbx",
+   "location_m": [
+    488.27,
+    499.9559,
+    4.1412
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 5198,
+   "bounds_m": [
+    176.052,
+    200.199,
+    1.293
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_3_4",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_3_4.fbx",
+   "location_m": [
+    500.0488,
+    698.2885,
+    3.2983
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    },
+    {
+     "slot": "M_RD_mark_yellow",
+     "mi": "MI_NM_M_RD_mark_yellow"
+    }
+   ],
+   "triangles": 2722,
+   "bounds_m": [
+    200.38,
+    196.706,
+    1.236
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_4_4",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_4_4.fbx",
+   "location_m": [
+    699.4087,
+    768.1141,
+    1.8061
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 1952,
+   "bounds_m": [
+    201.445,
+    64.164,
+    2.596
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_4_5",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_4_5.fbx",
+   "location_m": [
+    640.412,
+    899.3377,
+    3.9383
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 3594,
+   "bounds_m": [
+    63.545,
+    201.77,
+    1.223
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_4_6",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_4_6.fbx",
+   "location_m": [
+    702.1692,
+    1099.8615,
+    4.2698
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 3730,
+   "bounds_m": [
+    97.268,
+    200.244,
+    0.966
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_4_7",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_4_7.fbx",
+   "location_m": [
+    714.6114,
+    1300.0143,
+    4.0869
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 6134,
+   "bounds_m": [
+    171.13,
+    200.246,
+    1.518
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_4_8",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_4_8.fbx",
+   "location_m": [
+    640.0779,
+    1402.4855,
+    5.0238
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 40,
+   "bounds_m": [
+    9.614,
+    5.276,
+    0.103
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_5_4",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_5_4.fbx",
+   "location_m": [
+    900.04,
+    709.194,
+    1.424
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 2012,
+   "bounds_m": [
+    199.925,
+    71.587,
+    2.094
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_5_6",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_5_6.fbx",
+   "location_m": [
+    839.4001,
+    1193.0479,
+    4.1771
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 392,
+   "bounds_m": [
+    50.664,
+    14.035,
+    0.205
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_5_7",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_5_7.fbx",
+   "location_m": [
+    817.8597,
+    1299.9421,
+    4.1693
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 754,
+   "bounds_m": [
+    36.09,
+    200.153,
+    1.434
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_5_8",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_5_8.fbx",
+   "location_m": [
+    808.897,
+    1401.7698,
+    5.4618
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 24,
+   "bounds_m": [
+    7.962,
+    3.931,
+    0.067
+   ]
+  },
+  {
+   "name": "SM_Roads_Markings_6_4",
+   "source": "RD_Markings",
+   "fbx": "meshes/SM_Roads_Markings_6_4.fbx",
+   "location_m": [
+    1025.3805,
+    709.2422,
+    3.4348
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_mark_white",
+     "mi": "MI_NM_M_RD_mark_white"
+    }
+   ],
+   "triangles": 874,
+   "bounds_m": [
+    51.069,
+    74.313,
+    1.031
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_0_2",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_0_2.fbx",
+   "location_m": [
+    -0.844,
+    304.7994,
+    4.0998
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 138,
+   "bounds_m": [
+    2.472,
+    136.308,
+    0.61
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_0_4",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_0_4.fbx",
+   "location_m": [
+    -2.026,
+    706.1532,
+    4.0522
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 200,
+   "bounds_m": [
+    4.767,
+    9.607,
+    0.346
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_1_1",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_1_1.fbx",
+   "location_m": [
+    161.6907,
+    100.2142,
+    4.8207
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 11874,
+   "bounds_m": [
+    45.973,
+    200.1,
+    0.612
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_1_2",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_1_2.fbx",
+   "location_m": [
+    100.024,
+    288.5031,
+    3.9796
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 33720,
+   "bounds_m": [
+    200.929,
+    177.581,
+    1.437
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_1_3",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_1_3.fbx",
+   "location_m": [
+    181.5228,
+    584.1271,
+    4.9489
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 2916,
+   "bounds_m": [
+    37.638,
+    32.443,
+    0.83
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_1_4",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_1_4.fbx",
+   "location_m": [
+    99.805,
+    658.619,
+    3.9551
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 24056,
+   "bounds_m": [
+    200.575,
+    117.645,
+    1.417
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_2_2",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_2_2.fbx",
+   "location_m": [
+    299.8785,
+    300.5395,
+    4.3912
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 31704,
+   "bounds_m": [
+    200.443,
+    199.666,
+    1.266
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_2_3",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_2_3.fbx",
+   "location_m": [
+    300.0945,
+    499.8812,
+    2.5651
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 25190,
+   "bounds_m": [
+    200.729,
+    200.533,
+    3.255
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_2_4",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_2_4.fbx",
+   "location_m": [
+    299.831,
+    607.9758,
+    2.563
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 16834,
+   "bounds_m": [
+    200.068,
+    16.001,
+    2.711
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_3_0",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_3_0.fbx",
+   "location_m": [
+    442.6824,
+    -0.7664,
+    5.4598
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 40,
+   "bounds_m": [
+    11.267,
+    1.386,
+    0.335
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_3_1",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_3_1.fbx",
+   "location_m": [
+    457.4948,
+    99.86,
+    5.0375
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 22848,
+   "bounds_m": [
+    76.247,
+    200.685,
+    0.908
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_3_2",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_3_2.fbx",
+   "location_m": [
+    470.5043,
+    300.1536,
+    4.6925
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 28256,
+   "bounds_m": [
+    141.519,
+    200.565,
+    0.831
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_3_3",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_3_3.fbx",
+   "location_m": [
+    489.661,
+    499.6647,
+    3.6341
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 26584,
+   "bounds_m": [
+    178.413,
+    200.249,
+    1.751
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_3_4",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_3_4.fbx",
+   "location_m": [
+    499.8672,
+    699.986,
+    2.9915
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 13594,
+   "bounds_m": [
+    200.444,
+    200.556,
+    1.502
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_4_4",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_4_4.fbx",
+   "location_m": [
+    700.096,
+    767.7245,
+    1.4858
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 10676,
+   "bounds_m": [
+    200.597,
+    65.079,
+    2.845
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_4_5",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_4_5.fbx",
+   "location_m": [
+    636.4622,
+    900.1367,
+    3.0455
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 24510,
+   "bounds_m": [
+    72.88,
+    200.705,
+    2.064
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_4_6",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_4_6.fbx",
+   "location_m": [
+    702.2352,
+    1099.9673,
+    3.9562
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 27420,
+   "bounds_m": [
+    98.9,
+    200.9,
+    1.231
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_4_7",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_4_7.fbx",
+   "location_m": [
+    714.386,
+    1299.9326,
+    3.7724
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 45316,
+   "bounds_m": [
+    172.152,
+    200.894,
+    1.784
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_4_8",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_4_8.fbx",
+   "location_m": [
+    640.1254,
+    1402.75,
+    4.7054
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 312,
+   "bounds_m": [
+    12.23,
+    6.25,
+    0.389
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_5_4",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_5_4.fbx",
+   "location_m": [
+    900.2037,
+    709.2611,
+    1.1083
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 11724,
+   "bounds_m": [
+    200.5,
+    73.076,
+    2.346
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_5_6",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_5_6.fbx",
+   "location_m": [
+    838.213,
+    1192.7076,
+    3.8599
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 2272,
+   "bounds_m": [
+    54.024,
+    14.958,
+    0.485
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_5_7",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_5_7.fbx",
+   "location_m": [
+    819.3883,
+    1300.085,
+    3.8525
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 4480,
+   "bounds_m": [
+    39.472,
+    200.411,
+    1.7
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_5_8",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_5_8.fbx",
+   "location_m": [
+    808.8738,
+    1401.7024,
+    5.1468
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 112,
+   "bounds_m": [
+    9.462,
+    3.614,
+    0.337
+   ]
+  },
+  {
+   "name": "SM_Roads_Kerbs_6_4",
+   "source": "RD_Kerbs",
+   "fbx": "meshes/SM_Roads_Kerbs_6_4.fbx",
+   "location_m": [
+    1025.6061,
+    709.1335,
+    3.1197
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 6224,
+   "bounds_m": [
+    52.231,
+    75.619,
+    1.287
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_0_2",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_0_2.fbx",
+   "location_m": [
+    -0.993,
+    303.8946,
+    0.0
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_pavers_tactile",
+     "mi": "MI_NM_M_RD_fp_pavers_tactile"
+    }
+   ],
+   "triangles": 682,
+   "bounds_m": [
+    4.014,
+    140.211,
+    4.907
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_0_4",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_0_4.fbx",
+   "location_m": [
+    -1.5261,
+    701.3024,
+    0.0
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 490,
+   "bounds_m": [
+    5.758,
+    5.792,
+    4.631
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_1_1",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_1_1.fbx",
+   "location_m": [
+    168.6837,
+    100.1472,
+    4.4641
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_pavers_tactile",
+     "mi": "MI_NM_M_RD_fp_pavers_tactile"
+    }
+   ],
+   "triangles": 30876,
+   "bounds_m": [
+    62.907,
+    200.25,
+    1.175
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_1_2",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_1_2.fbx",
+   "location_m": [
+    100.0612,
+    288.8443,
+    3.9649
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_pavers_tactile",
+     "mi": "MI_NM_M_RD_fp_pavers_tactile"
+    }
+   ],
+   "triangles": 54090,
+   "bounds_m": [
+    200.224,
+    178.239,
+    1.609
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_1_3",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_1_3.fbx",
+   "location_m": [
+    180.2374,
+    583.2438,
+    4.9325
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 6614,
+   "bounds_m": [
+    39.847,
+    34.039,
+    1.054
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_1_4",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_1_4.fbx",
+   "location_m": [
+    100.005,
+    659.4894,
+    3.9292
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 32070,
+   "bounds_m": [
+    200.181,
+    119.528,
+    1.64
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_2_1",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_2_1.fbx",
+   "location_m": [
+    206.5565,
+    199.1208,
+    4.2832
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_pavers_tactile",
+     "mi": "MI_NM_M_RD_fp_pavers_tactile"
+    }
+   ],
+   "triangles": 476,
+   "bounds_m": [
+    13.369,
+    2.297,
+    1.385
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_2_2",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_2_2.fbx",
+   "location_m": [
+    299.9974,
+    299.9485,
+    4.2831
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_pavers_tactile",
+     "mi": "MI_NM_M_RD_fp_pavers_tactile"
+    }
+   ],
+   "triangles": 51316,
+   "bounds_m": [
+    200.318,
+    200.451,
+    1.584
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_2_3",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_2_3.fbx",
+   "location_m": [
+    299.9761,
+    499.8864,
+    2.4411
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 58196,
+   "bounds_m": [
+    200.291,
+    199.937,
+    3.583
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_2_4",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_2_4.fbx",
+   "location_m": [
+    299.954,
+    614.9218,
+    2.4411
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 16060,
+   "bounds_m": [
+    199.932,
+    6.476,
+    3.054
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_3_0",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_3_0.fbx",
+   "location_m": [
+    451.0807,
+    -0.598,
+    0.0
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_promenade",
+     "mi": "MI_NM_M_RD_fp_promenade"
+    }
+   ],
+   "triangles": 468,
+   "bounds_m": [
+    6.368,
+    3.539,
+    6.094
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_3_1",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_3_1.fbx",
+   "location_m": [
+    454.6678,
+    99.1332,
+    0.0
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_promenade",
+     "mi": "MI_NM_M_RD_fp_promenade"
+    },
+    {
+     "slot": "M_RD_fp_pavers_tactile",
+     "mi": "MI_NM_M_RD_fp_pavers_tactile"
+    }
+   ],
+   "triangles": 42052,
+   "bounds_m": [
+    93.312,
+    202.266,
+    6.232
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_3_2",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_3_2.fbx",
+   "location_m": [
+    472.1174,
+    299.928,
+    4.6012
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    },
+    {
+     "slot": "M_RD_fp_promenade",
+     "mi": "MI_NM_M_RD_fp_promenade"
+    },
+    {
+     "slot": "M_RD_fp_pavers_tactile",
+     "mi": "MI_NM_M_RD_fp_pavers_tactile"
+    }
+   ],
+   "triangles": 44672,
+   "bounds_m": [
+    144.538,
+    200.401,
+    1.151
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_3_3",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_3_3.fbx",
+   "location_m": [
+    491.0815,
+    499.9904,
+    3.4735
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 49856,
+   "bounds_m": [
+    181.968,
+    200.257,
+    2.144
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_3_4",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_3_4.fbx",
+   "location_m": [
+    499.9356,
+    700.0053,
+    2.965
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 16192,
+   "bounds_m": [
+    200.08,
+    200.267,
+    1.746
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_3_5",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_3_5.fbx",
+   "location_m": [
+    598.5317,
+    806.1339,
+    3.0072
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 620,
+   "bounds_m": [
+    3.466,
+    12.532,
+    0.816
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_4_4",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_4_4.fbx",
+   "location_m": [
+    711.4955,
+    766.8475,
+    1.3447
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 25406,
+   "bounds_m": [
+    177.342,
+    66.725,
+    3.195
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_4_5",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_4_5.fbx",
+   "location_m": [
+    637.4491,
+    899.9637,
+    3.1529
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 30290,
+   "bounds_m": [
+    75.412,
+    200.367,
+    2.181
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_4_6",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_4_6.fbx",
+   "location_m": [
+    702.2673,
+    1100.0166,
+    3.929
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 34740,
+   "bounds_m": [
+    103.583,
+    200.39,
+    1.474
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_4_7",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_4_7.fbx",
+   "location_m": [
+    713.5263,
+    1302.8278,
+    0.0
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 82716,
+   "bounds_m": [
+    173.473,
+    206.075,
+    5.772
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_4_8",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_4_8.fbx",
+   "location_m": [
+    642.8861,
+    1402.8949,
+    4.9839
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    }
+   ],
+   "triangles": 70,
+   "bounds_m": [
+    6.202,
+    5.941,
+    0.26
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_5_4",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_5_4.fbx",
+   "location_m": [
+    900.0087,
+    709.2184,
+    0.148
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 30156,
+   "bounds_m": [
+    200.215,
+    76.693,
+    3.519
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_5_6",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_5_6.fbx",
+   "location_m": [
+    835.9503,
+    1192.1183,
+    3.7526
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 5242,
+   "bounds_m": [
+    59.2,
+    16.092,
+    0.791
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_5_7",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_5_7.fbx",
+   "location_m": [
+    821.4722,
+    1299.9241,
+    3.7598
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 6478,
+   "bounds_m": [
+    43.519,
+    200.175,
+    2.012
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_5_8",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_5_8.fbx",
+   "location_m": [
+    804.2339,
+    1401.5173,
+    0.0
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 420,
+   "bounds_m": [
+    5.532,
+    5.59,
+    5.713
+   ]
+  },
+  {
+   "name": "SM_Roads_Footpaths_6_4",
+   "source": "RD_Footpaths",
+   "fbx": "meshes/SM_Roads_Footpaths_6_4.fbx",
+   "location_m": [
+    1026.572,
+    708.589,
+    2.9973
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_fp_pavers",
+     "mi": "MI_NM_M_RD_fp_pavers"
+    },
+    {
+     "slot": "M_RD_edging",
+     "mi": "MI_NM_M_RD_edging"
+    }
+   ],
+   "triangles": 13162,
+   "bounds_m": [
+    53.483,
+    77.906,
+    1.622
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_0_2",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_0_2.fbx",
+   "location_m": [
+    -0.1268,
+    244.8394,
+    4.5642
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 4,
+   "bounds_m": [
+    0.684,
+    0.941,
+    0.029
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_0_4",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_0_4.fbx",
+   "location_m": [
+    -0.0471,
+    710.0756,
+    4.5202
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 2,
+   "bounds_m": [
+    0.687,
+    0.683,
+    0.038
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_1_2",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_1_2.fbx",
+   "location_m": [
+    101.1221,
+    229.4682,
+    4.5642
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 7916,
+   "bounds_m": [
+    202.786,
+    39.928,
+    0.945
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_1_4",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_1_4.fbx",
+   "location_m": [
+    100.0146,
+    659.2719,
+    4.5202
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 3180,
+   "bounds_m": [
+    200.26,
+    104.686,
+    0.967
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_2_2",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_2_2.fbx",
+   "location_m": [
+    299.2621,
+    219.9834,
+    4.868
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 14537,
+   "bounds_m": [
+    201.942,
+    22.674,
+    0.952
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_2_4",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_2_4.fbx",
+   "location_m": [
+    300.0486,
+    605.7701,
+    3.0321
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 3200,
+   "bounds_m": [
+    199.997,
+    6.193,
+    2.431
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_3_1",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_3_1.fbx",
+   "location_m": [
+    454.9099,
+    84.3149,
+    5.6799
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 5508,
+   "bounds_m": [
+    41.644,
+    168.842,
+    0.453
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_3_2",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_3_2.fbx",
+   "location_m": [
+    464.8262,
+    300.6049,
+    5.4694
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 11116,
+   "bounds_m": [
+    130.162,
+    199.34,
+    0.239
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_3_3",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_3_3.fbx",
+   "location_m": [
+    546.4185,
+    490.7827,
+    4.618
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 7364,
+   "bounds_m": [
+    39.175,
+    182.061,
+    0.952
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_3_4",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_3_4.fbx",
+   "location_m": [
+    469.2335,
+    605.2147,
+    4.3385
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 2211,
+   "bounds_m": [
+    138.416,
+    4.938,
+    0.342
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_4_4",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_4_4.fbx",
+   "location_m": [
+    613.0328,
+    796.9659,
+    3.5265
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 242,
+   "bounds_m": [
+    5.267,
+    6.624,
+    0.125
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_4_5",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_4_5.fbx",
+   "location_m": [
+    638.0114,
+    900.0226,
+    3.5942
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 9886,
+   "bounds_m": [
+    53.274,
+    200.471,
+    1.702
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_4_6",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_4_6.fbx",
+   "location_m": [
+    690.6412,
+    1087.6245,
+    4.5157
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 10439,
+   "bounds_m": [
+    59.142,
+    175.742,
+    0.858
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_4_7",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_4_7.fbx",
+   "location_m": [
+    716.9017,
+    1370.0919,
+    5.1513
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 1644,
+   "bounds_m": [
+    166.697,
+    60.15,
+    0.577
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_4_8",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_4_8.fbx",
+   "location_m": [
+    634.5453,
+    1400.1523,
+    5.1729
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 2,
+   "bounds_m": [
+    0.49,
+    0.491,
+    0.031
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_5_7",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_5_7.fbx",
+   "location_m": [
+    807.3165,
+    1387.4172,
+    5.614
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 448,
+   "bounds_m": [
+    15.163,
+    25.311,
+    0.114
+   ]
+  },
+  {
+   "name": "SM_Roads_Medians_5_8",
+   "source": "RD_Medians",
+   "fbx": "meshes/SM_Roads_Medians_5_8.fbx",
+   "location_m": [
+    813.733,
+    1400.0278,
+    5.614
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_median",
+     "mi": "MI_NM_M_RD_median"
+    }
+   ],
+   "triangles": 2,
+   "bounds_m": [
+    0.472,
+    0.457,
+    0.028
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_1_1",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_1_1.fbx",
+   "location_m": [
+    165.0681,
+    102.0613,
+    4.8229
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 672,
+   "bounds_m": [
+    53.73,
+    193.225,
+    0.793
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_1_2",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_1_2.fbx",
+   "location_m": [
+    101.0719,
+    282.7572,
+    4.164
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1792,
+   "bounds_m": [
+    196.713,
+    162.628,
+    1.372
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_1_3",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_1_3.fbx",
+   "location_m": [
+    178.5034,
+    583.7413,
+    5.3482
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 112,
+   "bounds_m": [
+    25.783,
+    17.333,
+    0.541
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_1_4",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_1_4.fbx",
+   "location_m": [
+    92.7489,
+    659.3139,
+    4.159
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1288,
+   "bounds_m": [
+    167.787,
+    106.243,
+    1.354
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_2_2",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_2_2.fbx",
+   "location_m": [
+    301.3004,
+    298.4062,
+    4.9888
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 2122,
+   "bounds_m": [
+    197.85,
+    192.954,
+    0.852
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_2_3",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_2_3.fbx",
+   "location_m": [
+    295.9259,
+    502.6329,
+    2.9205
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1728,
+   "bounds_m": [
+    185.569,
+    194.982,
+    3.088
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_2_4",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_2_4.fbx",
+   "location_m": [
+    297.3769,
+    608.6085,
+    3.9714
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 876,
+   "bounds_m": [
+    189.677,
+    17.162,
+    1.497
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_3_1",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_3_1.fbx",
+   "location_m": [
+    460.582,
+    103.6178,
+    5.0494
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1316,
+   "bounds_m": [
+    74.531,
+    185.69,
+    1.128
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_3_2",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_3_2.fbx",
+   "location_m": [
+    469.5112,
+    294.9744,
+    5.0077
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1602,
+   "bounds_m": [
+    138.705,
+    190.111,
+    0.712
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_3_3",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_3_3.fbx",
+   "location_m": [
+    490.5997,
+    501.1191,
+    3.91
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1730,
+   "bounds_m": [
+    178.068,
+    197.906,
+    1.656
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_3_4",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_3_4.fbx",
+   "location_m": [
+    477.7013,
+    607.9649,
+    3.569
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 706,
+   "bounds_m": [
+    151.197,
+    16.109,
+    1.12
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_3_5",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_3_5.fbx",
+   "location_m": [
+    599.9125,
+    807.2155,
+    3.318
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 10,
+   "bounds_m": [
+    0.292,
+    1.036,
+    0.322
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_4_4",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_4_4.fbx",
+   "location_m": [
+    712.0768,
+    769.2253,
+    1.7092
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 794,
+   "bounds_m": [
+    165.386,
+    61.924,
+    2.765
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_4_5",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_4_5.fbx",
+   "location_m": [
+    636.9599,
+    899.5604,
+    3.318
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1352,
+   "bounds_m": [
+    74.387,
+    199.793,
+    1.991
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_4_6",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_4_6.fbx",
+   "location_m": [
+    703.7687,
+    1102.6654,
+    3.985
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1288,
+   "bounds_m": [
+    97.315,
+    191.732,
+    1.399
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_4_7",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_4_7.fbx",
+   "location_m": [
+    720.7163,
+    1296.6584,
+    3.7759
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 2492,
+   "bounds_m": [
+    157.367,
+    190.301,
+    1.97
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_5_4",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_5_4.fbx",
+   "location_m": [
+    901.4442,
+    709.3154,
+    1.111
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 1036,
+   "bounds_m": [
+    196.213,
+    71.077,
+    2.512
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_5_6",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_5_6.fbx",
+   "location_m": [
+    837.1832,
+    1193.4872,
+    3.8905
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 168,
+   "bounds_m": [
+    34.998,
+    9.084,
+    0.614
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_5_7",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_5_7.fbx",
+   "location_m": [
+    815.0524,
+    1300.0715,
+    3.8965
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 280,
+   "bounds_m": [
+    27.291,
+    193.247,
+    1.84
+   ]
+  },
+  {
+   "name": "SM_Roads_Drainage_6_4",
+   "source": "RD_Drainage",
+   "fbx": "meshes/SM_Roads_Drainage_6_4.fbx",
+   "location_m": [
+    1030.532,
+    704.3766,
+    3.3159
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "none",
+   "slots": [
+    {
+     "slot": "M_RD_kerb_black",
+     "mi": "MI_NM_M_RD_kerb_black"
+    }
+   ],
+   "triangles": 392,
+   "bounds_m": [
+    40.966,
+    68.222,
+    1.261
+   ]
+  },
+  {
+   "name": "SM_Structures_RoadBridges_1_1",
+   "source": "RD_Bridges",
+   "fbx": "meshes/SM_Structures_RoadBridges_1_1.fbx",
+   "location_m": [
+    194.1614,
+    199.0791,
+    4.1622
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_parapet",
+     "mi": "MI_NM_M_RD_parapet"
+    }
+   ],
+   "triangles": 264,
+   "bounds_m": [
+    11.53,
+    3.772,
+    2.414
+   ]
+  },
+  {
+   "name": "SM_Structures_RoadBridges_1_2",
+   "source": "RD_Bridges",
+   "fbx": "meshes/SM_Structures_RoadBridges_1_2.fbx",
+   "location_m": [
+    194.212,
+    212.2494,
+    3.9933
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_parapet",
+     "mi": "MI_NM_M_RD_parapet"
+    }
+   ],
+   "triangles": 487,
+   "bounds_m": [
+    14.574,
+    30.113,
+    2.583
+   ]
+  },
+  {
+   "name": "SM_Structures_RoadBridges_2_1",
+   "source": "RD_Bridges",
+   "fbx": "meshes/SM_Structures_RoadBridges_2_1.fbx",
+   "location_m": [
+    206.8989,
+    199.5979,
+    3.9871
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_parapet",
+     "mi": "MI_NM_M_RD_parapet"
+    }
+   ],
+   "triangles": 266,
+   "bounds_m": [
+    14.471,
+    3.724,
+    2.62
+   ]
+  },
+  {
+   "name": "SM_Structures_RoadBridges_2_2",
+   "source": "RD_Bridges",
+   "fbx": "meshes/SM_Structures_RoadBridges_2_2.fbx",
+   "location_m": [
+    209.4289,
+    213.3612,
+    3.9871
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_parapet",
+     "mi": "MI_NM_M_RD_parapet"
+    }
+   ],
+   "triangles": 749,
+   "bounds_m": [
+    20.968,
+    30.913,
+    2.665
+   ]
+  },
+  {
+   "name": "SM_Structures_RoadBridges_2_3",
+   "source": "RD_Bridges",
+   "fbx": "meshes/SM_Structures_RoadBridges_2_3.fbx",
+   "location_m": [
+    380.358,
+    598.4425,
+    2.142
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_parapet",
+     "mi": "MI_NM_M_RD_parapet"
+    }
+   ],
+   "triangles": 476,
+   "bounds_m": [
+    17.136,
+    10.578,
+    3.384
+   ]
+  },
+  {
+   "name": "SM_Structures_RoadBridges_2_4",
+   "source": "RD_Bridges",
+   "fbx": "meshes/SM_Structures_RoadBridges_2_4.fbx",
+   "location_m": [
+    380.358,
+    603.6871,
+    2.142
+   ],
+   "rotation_deg": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "collision": "complex",
+   "slots": [
+    {
+     "slot": "M_RD_parapet",
+     "mi": "MI_NM_M_RD_parapet"
+    }
+   ],
+   "triangles": 570,
+   "bounds_m": [
+    17.136,
+    21.067,
+    3.384
+   ]
+  }
+ ],
+ "props": [],
+ "probes": [
+  {
+   "xy": [
+    615.68,
+    778.21
+   ],
+   "hits": {}
+  }
+ ],
+ "fallbacks": [],
+ "lights": []
+}

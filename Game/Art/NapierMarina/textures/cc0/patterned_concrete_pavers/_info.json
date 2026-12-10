@@ -1,0 +1,66 @@
+{
+ "source": "https://polyhaven.com/a/patterned_concrete_pavers",
+ "licence": "CC0",
+ "info": {
+  "date_published": 1689811200,
+  "name": "Patterned Concrete Pavers",
+  "categories": [
+   "man made",
+   "outdoor",
+   "concrete",
+   "plaster-concrete"
+  ],
+  "type": 1,
+  "staging": null,
+  "tags": [
+   "interlocking",
+   "pavement",
+   "pavers",
+   "city",
+   "concrete",
+   "sidewalk",
+   "cement",
+   "paving",
+   "cemented floor",
+   "pavement patterned",
+   "floor",
+   "urban",
+   "outdoor",
+   "synthetic",
+   "stamped concrete",
+   "walkway",
+   "pattern"
+  ],
+  "authors": {
+   "Amal Kumar": "All"
+  },
+  "info": null,
+  "dimensions": [
+   1799.9999523162842,
+   1799.9999523162842
+  ],
+  "max_resolution": [
+   16384,
+   16384
+  ],
+  "sponsors": [
+   "7934315"
+  ],
+  "files_hash": "286393379d79d1a8d9ad0cb5c488aa1fb6d76af2",
+  "description": "Free 16K texture: interlocking concrete pavers with a weathered, slightly rough surface, shallow grout lines and subtle dirt and wear.",
+  "category_id": "ce26ba57-ef4b-54d4-a954-9a85bb053b9e",
+  "category": "Brick & Block/Concrete Block & Paver/Interlocking Pavers",
+  "attributes": {
+   "surface_use": "paving",
+   "condition": [
+    "weathered",
+    "worn"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "290b95f1",
+  "download_count": 13428,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/patterned_concrete_pavers.png?width=256&height=256&format=webp&v=290b95f1"
+ }
+}

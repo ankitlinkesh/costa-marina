@@ -1,0 +1,57 @@
+{
+ "info": {
+  "type": 2,
+  "name": "Plastic Crate 03",
+  "categories": [
+   "collection: project_lighthouse",
+   "containers",
+   "industrial"
+  ],
+  "category": "Containers & Storage/Boxes & Crates/Plastic Crates",
+  "tags": [
+   "plastic",
+   "crate",
+   "stackable",
+   "crate",
+   "aged",
+   "sun damaged",
+   "storage",
+   "distressed",
+   "rectangular bin"
+  ],
+  "description": "Free 8K model of a weathered red plastic crate with lattice sides, ribbed frame, open handles, and realistic scuffs, grime, and edge wear.",
+  "authors": {
+   "Pacific Penguin": "All"
+  },
+  "donated": true,
+  "category_id": "6499c84b-386d-52a5-9bab-6e181db53769",
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 21740,
+  "files_hash": "de0df102c2dfdda10d8a569c40579824212f0fec",
+  "texel_density": 5649.514935115893,
+  "dimensions": [
+   481.1011254787445,
+   264.971524477005,
+   265.92550610776743
+  ],
+  "date_published": 1783036800,
+  "staging": null,
+  "collections": [
+   "project_lighthouse"
+  ],
+  "attributes": {
+   "material": [
+    "plastic"
+   ],
+   "condition": [
+    "worn"
+   ]
+  },
+  "img_version": "ae86e3d5",
+  "download_count": 2172,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/plastic_crate_03.png?width=256&height=256&format=webp&v=ae86e3d5"
+ }
+}

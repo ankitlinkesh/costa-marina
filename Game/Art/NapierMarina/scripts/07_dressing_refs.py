@@ -1,0 +1,103 @@
+"""Fetch open reference photos (Wikimedia Commons) for element 7 (dressing) into reference/07_dressing/.
+
+Reference only: never used as textures. Writes SOURCES.md with URL, author and licence of each file.
+Run: C:/AI/Miniforge3/envs/projecta-geo/python.exe 07_dressing_refs.py
+"""
+import json
+import os
+import re
+import urllib.parse
+import urllib.request
+import urllib.error
+import time
+
+OUT = os.path.join(os.path.dirname(__file__), "..", "reference", "07_dressing")
+os.makedirs(OUT, exist_ok=True)
+UA = {"User-Agent": "ProjectA-reference-fetch/1.0 (reference photo collection)"}
+API = "https://commons.wikimedia.org/w/api.php"
+QUERIES = [
+    ("trees", "coconut trees Chennai", 4),
+    ("trees", "Chennai street trees", 4),
+    ("trees", "rain tree Samanea saman India", 3),
+    ("trees", "neem tree Tamil Nadu", 3),
+    ("trees", "Bougainvillea Chennai", 3),
+    ("trees", "Polyalthia longifolia street", 2),
+    ("furn", "Chennai street light", 4),
+    ("furn", "Chennai bus stop", 4),
+    ("furn", "Chennai electric pole wires", 4),
+    ("furn", "Chennai footpath", 4),
+    ("furn", "Marina beach road Chennai", 4),
+    ("clutter", "Chennai auto rickshaw street", 4),
+    ("clutter", "Chennai two wheeler parking", 3),
+    ("clutter", "Chennai push cart vendor", 3),
+    ("clutter", "Chennai tea shop", 3),
+]
+OK_LIC = re.compile(r"^(cc0|cc-by|cc-by-sa|public domain|pd)", re.I)
+
+
+def get(params):
+    url = API + "?" + urllib.parse.urlencode(params)
+    for i in range(6):
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return json.load(r)
+        except Exception as e:  # flaky network: retry
+            print("retry", i, e, flush=True)
+            time.sleep(5 + 10 * i)
+    return {}
+
+
+def fetch(url):
+    for i in range(5):
+        time.sleep(3 + 10 * i)
+        try:
+            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=60) as r:
+                return r.read()
+        except urllib.error.HTTPError as e:
+            if e.code != 429:
+                return None
+        except Exception as e:  # timeouts: retry
+            print("fetch retry", i, e, flush=True)
+    return None
+
+
+def strip(html):
+    return re.sub(r"<[^>]+>", "", html or "").strip()
+
+
+rows, seen = [], set()
+for tag, q, n in QUERIES:
+    res = get({"action": "query", "format": "json", "generator": "search", "gsrsearch": "filetype:bitmap " + q,
+               "gsrnamespace": 6, "gsrlimit": 12, "prop": "imageinfo", "iiprop": "url|extmetadata|size",
+               "iiurlwidth": 1280})
+    pages = sorted(res.get("query", {}).get("pages", {}).values(), key=lambda p: p.get("index", 99))
+    got = 0
+    for p in pages:
+        if got >= n or p["title"] in seen:
+            continue
+        ii = p["imageinfo"][0]
+        md = ii.get("extmetadata", {})
+        lic = strip(md.get("LicenseShortName", {}).get("value"))
+        if not OK_LIC.match(lic.lower().replace(" ", "-").replace("cc-by-sa", "cc-by-sa")) and "CC" not in lic and "Public domain" not in lic:
+            continue
+        if ii.get("width", 0) < 800:
+            continue
+        seen.add(p["title"])
+        name = f"{tag}_{len(rows) + 1:02d}" + os.path.splitext(urllib.parse.urlparse(ii["thumburl"]).path)[1].lower()
+        data = fetch(ii["thumburl"])
+        if data is None:
+            continue
+        open(os.path.join(OUT, name), "wb").write(data)
+        rows.append((name, p["title"], ii["descriptionurl"], strip(md.get("Artist", {}).get("value")), lic,
+                     strip(md.get("ImageDescription", {}).get("value"))[:160]))
+        got += 1
+
+with open(os.path.join(OUT, "SOURCES.md"), "w", encoding="utf-8") as f:
+    f.write("# Element 7 (trees, street furniture, clutter, lighting) references\n\nWikimedia Commons photos, downloaded as 1280 px previews. Reference only "
+            "(looked at, never traced, projected or used as textures).\n\n| File | Commons page | Author | Licence | Description |\n|---|---|---|---|---|\n")
+    for r in rows:
+        f.write("| {} | [{}]({}) | {} | {} | {} |\n".format(r[0], r[1].replace("|", "/"), r[2], r[3].replace("|", "/"), r[4],
+                                                     r[5].replace("|", "/").replace("\n", " ")))
+print(len(rows), "files")
+for r in rows:
+    print(r[0], r[1], r[4])

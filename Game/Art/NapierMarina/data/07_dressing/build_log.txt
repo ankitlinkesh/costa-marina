@@ -1,0 +1,92 @@
+[   19.0s] linked elements 1-6
+[   21.8s] surface BVH ready
+[   57.8s] ready-made sources 61
+[   57.9s] designed sources ready
+[  370.2s] instances 79198 {'nettle': 14811, 'grass': 32589, 'tree_gulmohar': 1114, 'bicycle': 38, 'lamp_main': 168, 'weed': 18922, 'scooter': 121, 'bananas_crate': 51, 'chair': 41, 'cardboard': 44, 'barrel': 46, 'plastic_crate': 37, 'cement_bag': 47, 'crate': 47, 'trashbag': 35, 'epole': 92, 'tree_neem': 2639, 'tree_rain': 1284, 'roadsign': 9, 'lamp_median': 54, 'shrub': 4177, 'palm_b': 1080, 'bougainvillea': 214, 'bench': 10, 'bin': 5, 'bollard': 18, 'bus_shelter': 2, 'palm_a': 1503}
+[  370.3s] cable spans 324
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\07_dressing_build.py:593: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  wn.use_nodes = True
+06:20.688  blend.writefile  | WARNING Found an ID 'OBBack_Tire' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBBacktire_Profile' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBbananas_c' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBBig_Gear' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBBrake' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBBrake_Handle' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBcement_bag' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBChain' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.688  blend.writefile  | WARNING Found an ID 'OBChain_CUrve' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBFork' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBFrame' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBFront_Tire' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBFronttire_Profile' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBGripe_Tape' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBHandle_Bars' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBPedal_left' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBPedal_right' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBplastic_crate_01' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBSeat' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBSmall_Gear' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBSteer_Empty' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.703  blend.writefile  | WARNING Found an ID 'OBVintage Bicycle' flagged as copy/paste clipboard data while writing a regular blendfile, clearing the flag
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/BaseBark_diffuse.png' cannot be made relative for Image 'BaseBark_diffuse.png'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/BaseBark_diffuse_AO.png' cannot be made relative for Image 'BaseBark_diffuse_AO.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/BaseBark_diffuse_Gloss.png' cannot be made relative for Image 'BaseBark_diffuse_Gloss.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/BaseBark_diffuse_Height.png' cannot be made relative for Image 'BaseBark_diffuse_Height.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/BaseBark_diffuse_Normal.png' cannot be made relative for Image 'BaseBark_diffuse_Normal.png.001'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_AO.png' cannot be made relative for Image 'Front_01_AO.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_Gloss.png' cannot be made relative for Image 'Front_01_Gloss.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_Normal.png' cannot be made relative for Image 'Front_01_Normal.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_Normal.png' cannot be made relative for Image 'Front_01_Normal.png.001'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_Opacity.png' cannot be made relative for Image 'Front_01_Opacity.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_Opacity.png' cannot be made relative for Image 'Front_01_Opacity.png.001'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_SubsurfaceAmount.png' cannot be made relative for Image 'Front_01_SubsurfaceAmount.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_SubsurfaceColor.png' cannot be made relative for Image 'Front_01_SubsurfaceColor.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_v2.png' cannot be made relative for Image 'Front_01_v2.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_v3.png' cannot be made relative for Image 'Front_01_v3.png'
+06:20.719  reports          | WARNING Path 'D:/Bipro(work)/Assets (By Bipro)/01 Vegetation/Trees/Tree 01/Front_01_v4.png' cannot be made relative for Image 'Front_01_v4.png'
+06:20.719  reports          | WARNING Path 'D:/Bilder/Digital Fotografie/2025/Dezember/outro_lightroom_3-198.jpg' cannot be made relative for Image 'outro_lightroom_3-198.jpg'
+06:20.719  reports          | WARNING Path 'D:/Bilder/Blender/Rad/Texturen/Reifen_3.png' cannot be made relative for Image 'Reifen_3.png.001'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_MetalMesh01_BC.png' cannot be made relative for Image 'T_MetalMesh01_BC.png.001'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_MetalMesh01_MT.png' cannot be made relative for Image 'T_MetalMesh01_MT.png.001'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_MetalMesh01_N.png' cannot be made relative for Image 'T_MetalMesh01_N.png.001'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_MetalMesh01_R.png' cannot be made relative for Image 'T_MetalMesh01_R.png.001'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_01_BC.jpg' cannot be made relative for Image 'T_PalmTree_Bark_01_BC.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_01_NM.jpg' cannot be made relative for Image 'T_PalmTree_Bark_01_NM.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_01_OC.jpg' cannot be made relative for Image 'T_PalmTree_Bark_01_OC.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_01_RH.jpg' cannot be made relative for Image 'T_PalmTree_Bark_01_RH.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_02_BC.jpg' cannot be made relative for Image 'T_PalmTree_Bark_02_BC.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_02_NM.jpg' cannot be made relative for Image 'T_PalmTree_Bark_02_NM.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_02_OC.jpg' cannot be made relative for Image 'T_PalmTree_Bark_02_OC.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Bark_02_RH.jpg' cannot be made relative for Image 'T_PalmTree_Bark_02_RH.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Leaf_01_BC.jpg' cannot be made relative for Image 'T_PalmTree_Leaf_01_BC.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Leaf_01_NM.jpg' cannot be made relative for Image 'T_PalmTree_Leaf_01_NM.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Leaf_01_OC.jpg' cannot be made relative for Image 'T_PalmTree_Leaf_01_OC.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Leaf_01_OP.jpg' cannot be made relative for Image 'T_PalmTree_Leaf_01_OP.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Leaf_01_SS.jpg' cannot be made relative for Image 'T_PalmTree_Leaf_01_SS.jpg'
+06:20.719  reports          | WARNING Path 'Z:\Projects\Remaster\Foliage\PC_Foliage\Foliage\Trees\MWPalmTree\Export\T_PalmTree_Leaf_02_BC.jpg' cannot be made relative for Image 'T_PalmTree_Leaf_02_BC.jpg'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticEggshell01Grey_BC.png' cannot be made relative for Image 'T_PlasticEggshell01Grey_BC.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticEggshell01Grey_MT.png' cannot be made relative for Image 'T_PlasticEggshell01Grey_MT.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticEggshell01Grey_N.png' cannot be made relative for Image 'T_PlasticEggshell01Grey_N.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticEggshell01Grey_R.png' cannot be made relative for Image 'T_PlasticEggshell01Grey_R.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticGlossy01Black_BC.png' cannot be made relative for Image 'T_PlasticGlossy01Black_BC.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticGlossy01Black_MT.png' cannot be made relative for Image 'T_PlasticGlossy01Black_MT.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticGlossy01Black_N.png' cannot be made relative for Image 'T_PlasticGlossy01Black_N.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticGlossy01Black_R.png' cannot be made relative for Image 'T_PlasticGlossy01Black_R.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticMatte01Yellow_BC.png' cannot be made relative for Image 'T_PlasticMatte01Yellow_BC.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticMatte01Yellow_MT.png' cannot be made relative for Image 'T_PlasticMatte01Yellow_MT.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticMatte01Yellow_N.png' cannot be made relative for Image 'T_PlasticMatte01Yellow_N.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_PlasticMatte01Yellow_R.png' cannot be made relative for Image 'T_PlasticMatte01Yellow_R.png'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_UrbanAdvertising03_BC.png' cannot be made relative for Image 'T_UrbanAdvertising03_BC.png.001'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_UrbanAdvertising03_MT.png' cannot be made relative for Image 'T_UrbanAdvertising03_MT.png.001'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_UrbanAdvertising03_N.png' cannot be made relative for Image 'T_UrbanAdvertising03_N.png.001'
+06:20.719  reports          | WARNING Path 'D:/CREATION/BlenderKit/BusShelter15/BusShelter15_V2/T_UrbanAdvertising03_R.png' cannot be made relative for Image 'T_UrbanAdvertising03_R.png.001'
+06:20.719  reports          | WARNING Path 'D:\Users\rooge\OneDrive\Desktop\my blend\blend file\assets\materials\tree-bark_3e1cb6c8-75ad-4d07-9721-67249aeb969e\textures_2k\tree_bark_39_color.jpg' cannot be made relative for Image 'tree_bark_39_color.jpg'
+06:20.719  reports          | WARNING Path 'D:\Users\rooge\OneDrive\Desktop\my blend\blend file\assets\materials\tree-bark_3e1cb6c8-75ad-4d07-9721-67249aeb969e\textures_2k\tree_bark_39_height.jpg' cannot be made relative for Image 'tree_bark_39_height.jpg'
+06:20.719  reports          | WARNING Path 'D:\Users\rooge\OneDrive\Desktop\my blend\blend file\assets\materials\tree-bark_3e1cb6c8-75ad-4d07-9721-67249aeb969e\textures_2k\tree_bark_39_normal.jpg' cannot be made relative for Image 'tree_bark_39_normal.jpg'
+06:20.719  reports          | WARNING Path 'D:\Users\rooge\OneDrive\Desktop\my blend\blend file\assets\materials\tree-bark_3e1cb6c8-75ad-4d07-9721-67249aeb969e\textures_2k\tree_bark_39_roughness.jpg' cannot be made relative for Image 'tree_bark_39_roughness.jpg'
+Info: Found IDs flagged as copy/paste clipboard data while writing a regular blendfile, the flag has been cleared in these IDs
+Info: Saved as "07_dressing.blend"
+[  381.2s] saved C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\07_dressing.blend
+
+Blender quit

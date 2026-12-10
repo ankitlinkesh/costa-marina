@@ -1,0 +1,27 @@
+ℹ️  blendkit: Verbose is enabled [10:32:24.149, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [10:32:24.150, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [10:32:24.151, client_lib.py:163]
+BlenderMCP addon registered
+Created history step e932367a-fd0e-4765-a54e-bbb040e4767f
+ℹ️  blendkit: Created new search history step [10:32:24.158, search.py:2799]
+ℹ️  blendkit: No temporarily enabled addons to clean up [10:32:24.158, download.py:465]
+ℹ️  blendkit: Blendkit-Client v1.13.13 starting on http://127.0.0.1:62485 [10:32:24.199, client_lib.py:939]
+ℹ️  blendkit: Blendkit-Client is running on port 62485! [10:32:24.259, timer.py:285]
+CLIENT_RUNNING True
+ℹ️  blendkit: Bookmarks loaded [10:32:26.135, ratings_utils.py:95]
+DOWNLOADED Palm Tree Medium Dense cc_zero
+DOWNLOADED Bent Coconut Palm Tree royalty_free
+DOWNLOADED Scooter royalty_free
+DOWNLOADED Vintage Bicycle royalty_free
+DOWNLOADED Bus Shelter royalty_free
+DOWNLOADED Concrete Bollard (Photoscanned) cc_zero
+DOWNLOADED Concrete Bench royalty_free
+DOWNLOADED Forest Tree royalty_free
+DOWNLOADED Tree royalty_free
+done
+ℹ️  blendkit: Unregistering Blendkit add-on [10:33:03.808, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [10:33:03.809, download.py:465]
+BlenderMCP addon unregistered
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

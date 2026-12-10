@@ -1,0 +1,64 @@
+00:00.313  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend"
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+[    0.9s] collections {'BR_Deck': 104, 'BR_Structure': 132, 'BR_Arches': 24, 'BR_Railings': 563, 'BR_Lights': 206} objects with GN instances: 0
+[    0.9s] BR_Deck 104 parts 66804 polys
+[    1.0s] BR_Structure 132 parts 7296 polys
+[    1.0s] BR_Arches 24 parts 58560 polys
+[    1.1s] BR_Railings 250 parts 197744 polys
+[    1.2s] BR_Lights 206 parts 12568 polys
+[    1.9s] probe 615.68 778.21 {'BR_Deck': [{'z': 3.343, 'material': 'M_BR_Asphalt'}, {'z': 3.285, 'material': 'M_BR_Concrete'}, {'z': 1.615, 'material': 'M_BR_Concrete'}]}
+00:03.204  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[    2.9s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:609: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  smap = {m.name: mi_for(m, any(h in m.name.lower() for h in HORIZ_HINT) or hshare > 0.5) for m in mats if m and m.use_nodes}
+[    3.0s] swatch cached M_BR_PaintedConcrete
+[    3.0s] swatch cached M_BR_Concrete
+[    3.0s] swatch cached M_BR_KerbPaint
+[    3.0s] swatch cached M_BR_Footpath
+[    3.0s] swatch cached M_BR_MedianSoil
+[    3.0s] swatch cached M_BR_Asphalt
+[    3.1s] swatch cached M_BR_SteelJoint
+[    3.1s] swatch cached M_BR_CastIron
+[    3.1s] SM_Structures_Deck_3_4 flipped 4031 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Deck_3_4.fbx'
+export finished in 0.0695 sec.
+[    3.3s] SM_Structures_Deck_4_4 flipped 1536 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Deck_4_4.fbx'
+export finished in 0.0295 sec.
+[    3.3s] BR_Deck -> 2 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Structure_3_4.fbx'
+export finished in 0.0114 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Structure_4_4.fbx'
+export finished in 0.0070 sec.
+[    3.3s] BR_Structure -> 2 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Arches_3_4.fbx'
+export finished in 0.0371 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Arches_4_4.fbx'
+export finished in 0.0179 sec.
+[    3.5s] BR_Arches -> 2 tiles
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Railings_3_4.fbx'
+export finished in 0.1911 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Railings_4_4.fbx'
+export finished in 0.0757 sec.
+[    4.2s] BR_Railings -> 2 tiles
+[    4.2s] swatch cached M_BR_PolePaint
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Lights_3_4.fbx'
+export finished in 0.0153 sec.
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/02_napier_bridge\\meshes/SM_Structures_Lights_4_4.fbx'
+export finished in 0.0078 sec.
+[    4.2s] BR_Lights -> 2 tiles
+[    4.2s] SELFCHECK meshes=10 per_collection={'BR_Deck': 2, 'BR_Structure': 2, 'BR_Arches': 2, 'BR_Railings': 2, 'BR_Lights': 2} materials=15 bakes=0 tris=699120 fallbacks=0 missing=[]
+EXPORT_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

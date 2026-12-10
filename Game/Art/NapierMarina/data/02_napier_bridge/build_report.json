@@ -1,0 +1,47 @@
+{
+ "approach_S_terrain_clamped_points": 0,
+ "approach_N_terrain_clamped_points": 0,
+ "abutment_shelf_z": [
+  2.0113849444812915,
+  1.8459134425547252
+ ],
+ "weed_tufts": 313,
+ "ramp_end_asphalt_minus_ground_m": [
+  0.012,
+  0.012
+ ],
+ "approach_road_minus_ground_m": [
+  0.01,
+  2.949
+ ],
+ "profile": {
+  "zS": 3.357,
+  "zN": 3.281,
+  "crown": 4.919,
+  "deck_at_abutments": [
+   3.598,
+   3.432
+  ],
+  "max_grade_pct": 2.91
+ },
+ "joints_s": [
+  -66.9,
+  -43.767,
+  -20.633,
+  2.5,
+  25.633,
+  48.767,
+  71.9
+ ],
+ "span_m": 23.133,
+ "girder_soffit_z_range": [
+  2.051,
+  3.537
+ ],
+ "bridge_triangles_rendered_incl_instances": 738560,
+ "objects": 1044,
+ "sun_11h_IST": {
+  "azimuth": 157.5,
+  "elevation": 53.7
+ }
+}

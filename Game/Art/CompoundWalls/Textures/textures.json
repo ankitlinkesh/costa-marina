@@ -1,0 +1,97 @@
+{
+ "plaster": {
+  "size_m": [
+   3.84,
+   2.56
+  ],
+  "px": [
+   2048,
+   1024
+  ],
+  "bc": {
+   "cream": "T_CW_Plaster_Cream_BC.png",
+   "paleyellow": "T_CW_Plaster_Paleyellow_BC.png",
+   "lightgreen": "T_CW_Plaster_Lightgreen_BC.png",
+   "skyblue": "T_CW_Plaster_Skyblue_BC.png",
+   "terracotta": "T_CW_Plaster_Terracotta_BC.png",
+   "limewash": "T_CW_Plaster_Limewash_BC.png"
+  },
+  "n": "T_CW_Plaster_N.png",
+  "orm": "T_CW_Plaster_ORM.png"
+ },
+ "brick": {
+  "size_m": [
+   3.84,
+   2.56
+  ],
+  "px": [
+   2048,
+   1024
+  ],
+  "bc": {
+   "brick": "T_CW_Brick_BC.png"
+  },
+  "n": "T_CW_Brick_N.png",
+  "orm": "T_CW_Brick_ORM.png"
+ },
+ "block": {
+  "size_m": [
+   4.0,
+   2.56
+  ],
+  "px": [
+   2048,
+   1024
+  ],
+  "bc": {
+   "block": "T_CW_Block_BC.png"
+  },
+  "n": "T_CW_Block_N.png",
+  "orm": "T_CW_Block_ORM.png"
+ },
+ "metal": {
+  "size_m": [
+   1.0,
+   2.0
+  ],
+  "px": [
+   512,
+   1024
+  ],
+  "bc": {
+   "green": "T_CW_Metal_Green_BC.png",
+   "black": "T_CW_Metal_Black_BC.png",
+   "maroon": "T_CW_Metal_Maroon_BC.png",
+   "silver": "T_CW_Metal_Silver_BC.png"
+  },
+  "n": "T_CW_Metal_N.png",
+  "orm": "T_CW_Metal_ORM.png"
+ },
+ "kolam": {
+  "size_m": [
+   1.8,
+   1.8
+  ],
+  "px": [
+   1024,
+   1024
+  ],
+  "bc": {
+   "kolam": "T_CW_Kolam_BC.png"
+  }
+ },
+ "palette": {
+  "size_m": [
+   1,
+   1
+  ],
+  "px": [
+   64,
+   64
+  ],
+  "bc": {
+   "palette": "T_CW_Palette_BC.png"
+  },
+  "orm": "T_CW_Palette_ORM.png"
+ }
+}

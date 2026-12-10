@@ -1,0 +1,47 @@
+{
+ "info": {
+  "type": 1,
+  "tags": [
+   "red",
+   "large",
+   "rough"
+  ],
+  "date_published": 1556939354,
+  "name": "Large Red Bricks",
+  "old_id": 201,
+  "categories": [
+   "brick",
+   "wall",
+   "man made",
+   "outdoor",
+   "indoor",
+   "clean"
+  ],
+  "authors": {
+   "Rob Tuytel": "All"
+  },
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "49976d482481c4ce8d25705e5801c7b7fe118721",
+  "description": "Free 8K texture: large red brick material with rough, chiseled faces, deep mortar joints and warm color variation; clean, well-preserved surface.",
+  "category_id": "9ef0955b-87fa-5826-aa87-98b047ad9143",
+  "category": "Brick & Block/Clay Brick/Running-Bond",
+  "attributes": {
+   "surface_use": "wall",
+   "origin": "man_made",
+   "setting": "either",
+   "condition": [
+    "weathered"
+   ]
+  },
+  "img_version": "60d8f148",
+  "download_count": 68620,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/large_red_bricks.png?width=256&height=256&format=webp&v=60d8f148"
+ }
+}

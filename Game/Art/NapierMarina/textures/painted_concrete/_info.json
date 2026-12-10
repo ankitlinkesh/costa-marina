@@ -1,0 +1,63 @@
+{
+ "info": {
+  "name": "Painted Concrete",
+  "categories": [
+   "floor",
+   "indoor",
+   "plaster-concrete",
+   "concrete"
+  ],
+  "type": 1,
+  "tags": [
+   "weathered",
+   "worn",
+   "dirty",
+   "damaged",
+   "chipped",
+   "cracked",
+   "stained",
+   "painted",
+   "ground",
+   "scratched",
+   "flat",
+   "floor",
+   "concrete",
+   "paint",
+   "green"
+  ],
+  "info": null,
+  "authors": {
+   "Dario Barresi": "Processing",
+   "Dimitrios Savva": "Photography"
+  },
+  "dimensions": [
+   2000,
+   2000
+  ],
+  "date_published": 1662422400,
+  "staging": null,
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "06bad4a77cd9cf78589919d9a7cc0d083f1065c0",
+  "description": "Free 8K texture of weathered green painted concrete with chipped paint, stains, cracks and scratches revealing worn, bare concrete beneath.",
+  "category_id": "3dbd0e49-fa4a-5494-ab0a-08e11ce9bb29",
+  "category": "Concrete/Cast Walls & Floors/Painted Concrete",
+  "attributes": {
+   "surface_use": "floor",
+   "condition": [
+    "weathered",
+    "painted",
+    "damaged",
+    "cracked",
+    "worn"
+   ],
+   "origin": "man_made",
+   "setting": "indoor"
+  },
+  "img_version": "7963b8ef",
+  "download_count": 77833,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/painted_concrete.png?width=256&height=256&format=webp&v=7963b8ef"
+ }
+}

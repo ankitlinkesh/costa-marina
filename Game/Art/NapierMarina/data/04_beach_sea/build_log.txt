@@ -1,0 +1,48 @@
+[    1.1s] linked elements 1-3
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:104: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  _hz.use_nodes = True
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:240: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+[    1.7s] sea material
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:381: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:444: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:509: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+[    2.7s] ground materials
+[    2.7s] terrain + inland water objects
+[    3.5s] sea near quads 610396
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:798: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  M_FARLAND.use_nodes = True
+[    3.5s] sea far + export
+[    5.3s] swash quads 177094
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:906: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:855: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:881: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+[    5.6s] hyacinth + debris instancers
+[    5.8s] wrack items
+[    6.8s] promenade edge points 422 [[454.45000000000215, 1.0, 6.096090316772461], [454.55000000000217, 1.5, 6.097519874572754]] [[504.0000000000134, 211.0, 5.6627912521362305], [504.10000000001344, 211.5, 5.658319473266602]]
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:1138: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:1162: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+[    7.3s] sand on the element-3 beach lanes
+[    7.3s] promenade edge built
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:1420: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+[    8.3s] tyre tracks
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:1550: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+[    8.3s] boats
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\04_beach_sea_build.py:1610: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+[    8.6s] sun {'azimuth': 157.5, 'elevation': 53.7} energy 4.4
+Info: Saved as "04_beach_sea.blend"
+[   10.3s] saved C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

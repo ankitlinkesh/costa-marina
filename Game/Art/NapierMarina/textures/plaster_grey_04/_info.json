@@ -1,0 +1,51 @@
+{
+ "info": {
+  "scale": "1.5M x 1.5M",
+  "type": 1,
+  "tags": [
+   "rough",
+   "even",
+   "plastered"
+  ],
+  "date_published": 1565325187,
+  "name": "Plaster Grey 04",
+  "old_id": 217,
+  "categories": [
+   "plaster-concrete",
+   "wall",
+   "man made",
+   "clean",
+   "outdoor",
+   "indoor"
+  ],
+  "authors": {
+   "Rob Tuytel": "All"
+  },
+  "dimensions": [
+   1500,
+   1500
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "48abfab22b2a678210fada496f7218c5333e7681",
+  "description": "Free 8K texture of even grey plaster with a rough, subtly mottled surface and faint weathering, clean man-made wall material.",
+  "sponsors": [
+   "101447488"
+  ],
+  "category_id": "ebaa964c-b45c-52e2-bd50-892d64616d87",
+  "category": "Concrete/Plaster & Stucco/Bare Plaster",
+  "attributes": {
+   "surface_use": "wall",
+   "condition": [
+    "weathered"
+   ],
+   "origin": "man_made",
+   "setting": "either"
+  },
+  "img_version": "e92c43aa",
+  "download_count": 121184,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/plaster_grey_04.png?width=256&height=256&format=webp&v=e92c43aa"
+ }
+}

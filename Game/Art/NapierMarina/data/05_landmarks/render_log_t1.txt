@@ -1,0 +1,29 @@
+ℹ️  blendkit: Verbose is enabled [19:09:46.552, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [19:09:46.553, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [19:09:46.555, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 6ae4c739-67d7-47f6-ba66-d3cf0a4ad6ec
+ℹ️  blendkit: Created new search history step [19:09:46.562, search.py:2799]
+ℹ️  blendkit: No temporarily enabled addons to clean up [19:09:46.562, download.py:465]
+00:00.656  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\05_landmarks.blend"
+00:00.703  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.719  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:00.860  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend', '//04_beach_sea.blend', parent '<direct>'
+00:00.891  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\07_dressing.blend', '//07_dressing.blend', parent '<direct>'
+00:01.219  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+ℹ️  blendkit: No temporarily enabled addons to clean up [19:09:49.391, download.py:465]
+CYCLES DEVICE: CPU
+excluded E4_Sea
+00:05.735  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+00:30.360  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\05_landmarks\_tests\t1_CAM_wm_c_front_eye.png'
+2026-12-02 19:10 t1 CAM_wm_c_front_eye 960x540 samples=32 device=[CPU] 26s
+00:32.031  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+01:12.610  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\05_landmarks\_tests\t1_CAM_wm_a_overview.png'
+2026-12-02 19:10 t1 CAM_wm_a_overview 960x540 samples=32 device=[CPU] 42s
+done
+ℹ️  blendkit: Unregistering Blendkit add-on [19:10:58.523, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [19:10:58.523, download.py:465]
+BlenderMCP addon unregistered
+
+Blender quit

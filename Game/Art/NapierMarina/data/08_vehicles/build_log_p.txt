@@ -1,0 +1,44 @@
+[    0.0s] == taxi_escape taxi_09d1627e-e4f2-474a-a159-504fbe1be56e.blend
+[    0.9s]   delete object Plane.083
+[    0.9s]   deleted faces (logos / liveries / roof gear): 180
+[    1.3s]   zone-deleted faces (badges): 1869
+[    1.3s]   delete roof object Cube.005
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\08_vehicles_build.py:211: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\08_vehicles_build.py:318: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+[    1.4s]   paint slots replaced: 36
+[    1.5s]   trim faces: 1608
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\08_vehicles_build.py:340: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  m.use_nodes = True
+[    1.5s]   plates: 1640 source faces removed, made [(1, 2, 0.322, 0.161), (-1, 2, 0.322, 0.161)]
+[    2.4s]   -> {'source': 'blendkit\\models\\taxi_df0873dc-915c-4558-b222-11ee02f3ae3a\\taxi_09d1627e-e4f2-474a-a159-504fbe1be56e.blend', 'class': 'taxi (compact SUV cab)', 'scale_applied': 1.0095, 'size_m': [4.443, 2.038, 1.671], 'tris': 290417, 'objects': 89, 'textures': 10, 'texture_max': 4096, 'wheel_objects': 6, 'wheel_names': ['Circle.009', 'Circle.005', 'Circle.004', 'Circle.003', 'Circle.002', 'Circle.001'], 'plates': [(1, 2, 0.322, 0.161), (-1, 2, 0.322, 0.161)], 'faces_deleted_brand_livery': 180, 'brand_likeness': 'Ford Escape', 'non_principled_left': []}
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover' - nodes["Disney Material"].inputs[0].default_value[2]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[2]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'Car Paint.002' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[2]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.328  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers' - nodes["Disney Material"].inputs[0].default_value[2]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[2]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.001' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[2]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'rim cover.002' - nodes["Disney Material"].inputs[0].default_value[2]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'White Paint.001' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[0]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[1]
+00:24.344  anim.driver      | WARNING Invalid driver on NodeTree 'Calipers.001' - nodes["Disney Material"].inputs[0].default_value[2]
+Info: Saved as "08_vehicles.blend.tmp.blend"
+[   24.9s] saved C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\08_vehicles.blend
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

@@ -1,0 +1,261 @@
+{
+ "plaster": {
+  "size_m": [
+   2.56,
+   2.56
+  ],
+  "px": [
+   1024,
+   1024
+  ],
+  "bc": {
+   "cream": "T_BP_Plaster_Cream_BC.png",
+   "paleyellow": "T_BP_Plaster_Paleyellow_BC.png",
+   "lightgreen": "T_BP_Plaster_Lightgreen_BC.png",
+   "skyblue": "T_BP_Plaster_Skyblue_BC.png",
+   "terracotta": "T_BP_Plaster_Terracotta_BC.png",
+   "peach": "T_BP_Plaster_Peach_BC.png",
+   "lilac": "T_BP_Plaster_Lilac_BC.png",
+   "limewash": "T_BP_Plaster_Limewash_BC.png",
+   "white": "T_BP_Plaster_White_BC.png",
+   "cement": "T_BP_Plaster_Cement_BC.png"
+  },
+  "n": "T_BP_Plaster_N.png",
+  "orm": "T_BP_Plaster_ORM.png"
+ },
+ "metal": {
+  "size_m": [
+   1.0,
+   1.0
+  ],
+  "px": [
+   512,
+   512
+  ],
+  "bc": {
+   "black": "T_BP_Metal_Black_BC.png",
+   "green": "T_BP_Metal_Green_BC.png",
+   "maroon": "T_BP_Metal_Maroon_BC.png",
+   "slate": "T_BP_Metal_Slate_BC.png",
+   "aluminium": "T_BP_Metal_Aluminium_BC.png"
+  },
+  "n": "T_BP_Metal_N.png",
+  "orm": "T_BP_Metal_ORM.png"
+ },
+ "shutter": {
+  "size_m": [
+   1.0,
+   1.0
+  ],
+  "px": [
+   512,
+   512
+  ],
+  "bc": {
+   "galvanised": "T_BP_Shutter_Galvanised_BC.png",
+   "slate": "T_BP_Shutter_Slate_BC.png",
+   "green": "T_BP_Shutter_Green_BC.png",
+   "grey": "T_BP_Shutter_Grey_BC.png"
+  },
+  "n": "T_BP_Shutter_N.png",
+  "orm": "T_BP_Shutter_ORM.png"
+ },
+ "signs": {
+  "size_m": [
+   0,
+   0
+  ],
+  "px": [
+   2048,
+   2048
+  ],
+  "bc": {
+   "signs": "T_BP_Signs_BC.png"
+  },
+  "regions_px": {
+   "flex_a": [
+    0,
+    0,
+    1024,
+    320
+   ],
+   "flex_b": [
+    1024,
+    0,
+    1024,
+    320
+   ],
+   "flex_c": [
+    0,
+    320,
+    1024,
+    320
+   ],
+   "flex_d": [
+    1024,
+    320,
+    1024,
+    320
+   ],
+   "paint_a": [
+    0,
+    640,
+    1024,
+    320
+   ],
+   "paint_b": [
+    1024,
+    640,
+    1024,
+    320
+   ],
+   "paint_c": [
+    0,
+    960,
+    1024,
+    320
+   ],
+   "paint_d": [
+    1024,
+    960,
+    1024,
+    320
+   ]
+  },
+  "n": "T_BP_Signs_N.png",
+  "orm": "T_BP_Signs_ORM.png"
+ },
+ "props": {
+  "size_m": [
+   0,
+   0
+  ],
+  "px": [
+   2048,
+   2048
+  ],
+  "bc": {
+   "props": "T_BP_Props_BC.png"
+  },
+  "regions_px": {
+   "shelves": [
+    0,
+    0,
+    1024,
+    768
+   ],
+   "packets": [
+    1024,
+    0,
+    256,
+    768
+   ],
+   "door_wood": [
+    1280,
+    0,
+    256,
+    512
+   ],
+   "door_steel": [
+    1536,
+    0,
+    256,
+    512
+   ],
+   "glass": [
+    1792,
+    0,
+    256,
+    256
+   ],
+   "curtain": [
+    1792,
+    256,
+    256,
+    256
+   ],
+   "ac_front": [
+    0,
+    768,
+    512,
+    352
+   ],
+   "ac_side": [
+    512,
+    768,
+    192,
+    352
+   ],
+   "meter": [
+    704,
+    768,
+    320,
+    352
+   ],
+   "tank": [
+    1024,
+    768,
+    512,
+    512
+   ],
+   "cloth_saree": [
+    1536,
+    512,
+    256,
+    512
+   ],
+   "cloth_lungi": [
+    1792,
+    512,
+    256,
+    512
+   ],
+   "cloth_shirt": [
+    1536,
+    1024,
+    256,
+    256
+   ],
+   "cloth_towel": [
+    1792,
+    1024,
+    256,
+    256
+   ],
+   "dish": [
+    1024,
+    1280,
+    256,
+    256
+   ],
+   "dark_interior": [
+    0,
+    1120,
+    512,
+    256
+   ],
+   "jali": [
+    512,
+    1120,
+    256,
+    256
+   ]
+  },
+  "n": "T_BP_Props_N.png",
+  "orm": "T_BP_Props_ORM.png"
+ },
+ "palette": {
+  "size_m": [
+   1,
+   1
+  ],
+  "px": [
+   64,
+   64
+  ],
+  "bc": {
+   "palette": "T_BP_Palette_BC.png"
+  },
+  "orm": "T_BP_Palette_ORM.png"
+ }
+}

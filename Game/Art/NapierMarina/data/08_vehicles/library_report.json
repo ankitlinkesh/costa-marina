@@ -1,0 +1,551 @@
+{
+ "nexon": {
+  "source": "blendkit\\models\\tata-nexon_9cb4ab76-c25c-44d1-be88-ad8f3cd56c20\\tata-nexon_541b57c8-606c-4e06-9891-bd372ad2f4ca.blend",
+  "class": "compact SUV",
+  "scale_applied": 1.0077,
+  "size_m": [
+   3.994,
+   1.985,
+   1.628
+  ],
+  "tris": 2991654,
+  "objects": 11,
+  "textures": 2,
+  "texture_max": 4000,
+  "wheel_objects": 8,
+  "wheel_names": [
+   "wheelbrake.Ft.R",
+   "wheelbrake.Ft.L",
+   "wheelbrake.Bk.R",
+   "wheelbrake.Bk.L",
+   "wheel.Ft.R",
+   "wheel.Ft.L",
+   "wheel.Bk.R",
+   "wheel.Bk.L"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.493,
+    0.114
+   ],
+   [
+    -1,
+    1,
+    0.349,
+    0.081
+   ]
+  ],
+  "faces_deleted_brand_livery": 3364,
+  "brand_likeness": "Tata Nexon",
+  "non_principled_left": []
+ },
+ "veloster": {
+  "source": "blendkit\\models\\hyundai-veloster_1191ea28-f659-4766-aa80-0b454d8dc382\\hyundai-veloster-sport-car_8a855e08-f851-46d4-af05-3155e5cd4905.blend",
+  "class": "hatchback",
+  "scale_applied": 1.0662,
+  "size_m": [
+   4.22,
+   1.975,
+   1.389
+  ],
+  "tris": 316268,
+  "objects": 47,
+  "textures": 12,
+  "texture_max": 2240,
+  "wheel_objects": 0,
+  "wheel_names": [],
+  "plates": [
+   [
+    1,
+    1,
+    0.32,
+    0.074
+   ],
+   [
+    -1,
+    1,
+    0.32,
+    0.074
+   ]
+  ],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": "Hyundai Veloster",
+  "non_principled_left": []
+ },
+ "camry": {
+  "source": "blendkit\\models\\nypd-toyota-camr_ada83a4f-e0dd-4442-a35e-fc813c5a2feb\\nypd-toyota-camry_853fde56-41c2-41f5-82e4-f0fc27bcc72a.blend",
+  "class": "sedan",
+  "scale_applied": 0.9307,
+  "size_m": [
+   4.853,
+   2.068,
+   1.503
+  ],
+  "tris": 1115786,
+  "objects": 59,
+  "textures": 5,
+  "texture_max": 1024,
+  "wheel_objects": 8,
+  "wheel_names": [
+   "wheel_disc.003",
+   "wheel_disc.002",
+   "wheel_disc.001",
+   "wheel_disc",
+   "tire.003",
+   "tire.002",
+   "tire.001",
+   "tire"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.34,
+    0.17
+   ],
+   [
+    -1,
+    2,
+    0.34,
+    0.17
+   ]
+  ],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": "Toyota Camry",
+  "non_principled_left": []
+ },
+ "taxi_escape": {
+  "source": "blendkit\\models\\taxi_df0873dc-915c-4558-b222-11ee02f3ae3a\\taxi_09d1627e-e4f2-474a-a159-504fbe1be56e.blend",
+  "class": "taxi (compact SUV cab)",
+  "scale_applied": 1.0095,
+  "size_m": [
+   4.443,
+   2.038,
+   1.671
+  ],
+  "tris": 290417,
+  "objects": 89,
+  "textures": 10,
+  "texture_max": 4096,
+  "wheel_objects": 6,
+  "wheel_names": [
+   "Circle.009",
+   "Circle.005",
+   "Circle.004",
+   "Circle.003",
+   "Circle.002",
+   "Circle.001"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.322,
+    0.161
+   ],
+   [
+    -1,
+    2,
+    0.322,
+    0.161
+   ]
+  ],
+  "faces_deleted_brand_livery": 180,
+  "brand_likeness": "Ford Escape",
+  "non_principled_left": []
+ },
+ "landcruiser": {
+  "source": "blendkit\\models\\toyota-land-crui_d0acb569-d94c-480e-bf53-e254fa786d2b\\toyota-land-cruiser-200_9694f176-7816-447b-8954-17ad599dd786.blend",
+  "class": "SUV",
+  "scale_applied": 1.0042,
+  "size_m": [
+   4.95,
+   2.266,
+   1.864
+  ],
+  "tris": 1312614,
+  "objects": 148,
+  "textures": 20,
+  "texture_max": 2048,
+  "wheel_objects": 11,
+  "wheel_names": [
+   "Circle.011",
+   "Circle.010",
+   "Circle.008",
+   "Circle.007",
+   "Circle.006",
+   "Circle.005",
+   "Circle.004",
+   "Circle.003"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ],
+   [
+    -1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ]
+  ],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": "Toyota Land Cruiser 200",
+  "non_principled_left": []
+ },
+ "volvo_s90": {
+  "source": "blendkit\\models\\volvo-s90_088b3f09-9fd8-46a6-8cb3-de0828248e9e\\volvo-s90_d21f4514-fe98-4413-9263-4ec338776469.blend",
+  "class": "sedan",
+  "scale_applied": 0.992,
+  "size_m": [
+   4.96,
+   1.995,
+   1.422
+  ],
+  "tris": 1541044,
+  "objects": 137,
+  "textures": 82,
+  "texture_max": 4096,
+  "wheel_objects": 22,
+  "wheel_names": [
+   "Wheelhub RR",
+   "Wheelhub RL",
+   "Wheelhub FR",
+   "Wheelhub FL",
+   "Tire RR",
+   "Tire RL",
+   "Tire FR",
+   "Tire FL"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ],
+   [
+    -1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ]
+  ],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": "Volvo S90",
+  "non_principled_left": []
+ },
+ "sedan_generic": {
+  "source": "blendkit\\models\\generic-sport-se_174f4548-4b18-43b3-adf3-367cd146d913\\generic-sport-sedan-2022-pl_8ad41730-8f3d-4581-88ab-b2627d640663.blend",
+  "class": "sedan",
+  "scale_applied": 0.8965,
+  "size_m": [
+   4.75,
+   2.057,
+   1.482
+  ],
+  "tris": 2835382,
+  "objects": 466,
+  "textures": 38,
+  "texture_max": 4096,
+  "wheel_objects": 8,
+  "wheel_names": [
+   "rim.008",
+   "rim.007",
+   "rim.006",
+   "rim.005",
+   "rim.004",
+   "rim.003",
+   "rim.002",
+   "rim.001"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.286,
+    0.143
+   ],
+   [
+    -1,
+    2,
+    0.313,
+    0.157
+   ]
+  ],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": null,
+  "non_principled_left": []
+ },
+ "q3": {
+  "source": "blendkit\\models\\2020-audi-q3-spo_84e85e41-a719-4830-93fc-00e5e8d0262d\\2020-audi-q3-sportback_80be00c4-dc0e-4d90-bab0-1dbaee3e143f.blend",
+  "class": "SUV",
+  "scale_applied": 1.0132,
+  "size_m": [
+   4.5,
+   2.068,
+   1.567
+  ],
+  "tris": 511058,
+  "objects": 24,
+  "textures": 2,
+  "texture_max": 2048,
+  "wheel_objects": 2,
+  "wheel_names": [
+   "Circle.010",
+   "Circle.007"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.52,
+    0.12
+   ],
+   [
+    -1,
+    1,
+    0.427,
+    0.099
+   ]
+  ],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": "Audi Q3 Sportback",
+  "non_principled_left": []
+ },
+ "pickup": {
+  "source": "blendkit\\models\\jotun-midsize-pi_0d40b8ff-5c74-4b1f-9723-2d680b8d0341\\jotun-midsize-pickup-truck-pl_35f28a8a-f607-4c11-b53a-8f62df340126.blend",
+  "class": "pickup / goods carrier",
+  "scale_applied": 0.9789,
+  "size_m": [
+   5.3,
+   2.232,
+   1.853
+  ],
+  "tris": 2684897,
+  "objects": 380,
+  "textures": 82,
+  "texture_max": 4096,
+  "wheel_objects": 13,
+  "wheel_names": [
+   "Tire.003",
+   "Tire.002",
+   "Tire.001",
+   "Tire",
+   "Circle.008",
+   "Circle.007",
+   "Circle.006",
+   "Circle.005"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.294,
+    0.147
+   ],
+   [
+    -1,
+    2,
+    0.294,
+    0.147
+   ]
+  ],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": null,
+  "non_principled_left": []
+ },
+ "jeep": {
+  "source": "blendkit\\models\\military-jeep_ed105ef9-1225-4f24-bd71-9947197e2a8d\\military-jeep_793ebd32-111d-442d-ae4c-6dd44c2a193f.blend",
+  "class": "classic jeep",
+  "scale_applied": 0.8757,
+  "size_m": [
+   3.85,
+   1.947,
+   1.897
+  ],
+  "tris": 933543,
+  "objects": 203,
+  "textures": 42,
+  "texture_max": 4096,
+  "wheel_objects": 50,
+  "wheel_names": [
+   "wheel_center.005",
+   "wheel_center.004",
+   "wheel_center.003",
+   "wheel_center.002",
+   "wheel_center.001",
+   "tire_body.005",
+   "tire_body.004",
+   "tire_body.003"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ],
+   [
+    -1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ]
+  ],
+  "faces_deleted_brand_livery": 13517,
+  "brand_likeness": "Willys MB likeness",
+  "non_principled_left": []
+ },
+ "hatch_old": {
+  "source": "blendkit\\models\\renault-5_47828c79-8a32-4a65-871a-d982e1c427fd\\renault-5_81938925-c2c9-4ca5-8abc-04e0751057cf.blend",
+  "class": "old hatchback",
+  "scale_applied": 0.8411,
+  "size_m": [
+   3.52,
+   1.672,
+   1.728
+  ],
+  "tris": 1581609,
+  "objects": 237,
+  "textures": 2,
+  "texture_max": 2000,
+  "wheel_objects": 14,
+  "wheel_names": [
+   "Circle.016",
+   "Circle.014",
+   "Circle.012",
+   "Circle.011",
+   "Circle.010",
+   "Circle.009",
+   "Circle.008",
+   "Circle.007"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.376,
+    0.087
+   ],
+   [
+    -1,
+    1,
+    0.339,
+    0.078
+   ]
+  ],
+  "faces_deleted_brand_livery": 990,
+  "brand_likeness": "Renault 5",
+  "non_principled_left": []
+ },
+ "covered_car": {
+  "source": "assets\\polyhaven\\covered_car\\covered_car_4k.blend",
+  "class": "parked car under cover",
+  "scale_applied": 1.0,
+  "size_m": [
+   4.38,
+   1.789,
+   1.411
+  ],
+  "tris": 12592,
+  "objects": 5,
+  "textures": 4,
+  "texture_max": 4096,
+  "wheel_objects": 4,
+  "wheel_names": [
+   "covered_car_wheel_01",
+   "covered_car_wheel_02",
+   "covered_car_wheel_03",
+   "covered_car_wheel_04"
+  ],
+  "plates": [],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": null,
+  "non_principled_left": []
+ },
+ "moto_gd110": {
+  "source": "blendkit\\models\\suzuki-gd-110_6b631bd7-459d-466e-afc2-537607af2917\\suzuki-gd-110_3cbd9fbd-281c-4628-b4f6-e9aad94176a9.blend",
+  "class": "motorcycle (commuter)",
+  "scale_applied": 0.7771,
+  "size_m": [
+   1.98,
+   0.709,
+   1.139
+  ],
+  "tris": 27080,
+  "objects": 1,
+  "textures": 4,
+  "texture_max": 4096,
+  "wheel_objects": 0,
+  "wheel_names": [],
+  "plates": [],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": "Suzuki GD 110 (photoscan, tank lettering in the texture)",
+  "non_principled_left": []
+ },
+ "moto_classic": {
+  "source": "blendkit\\models\\motor-bike_e1bddb9f-78d4-4c3e-b427-3c04ba47dcf2\\motor-bike_aa64ed73-6720-429b-b979-096b062edbc1.blend",
+  "class": "motorcycle (classic commuter)",
+  "scale_applied": 0.8221,
+  "size_m": [
+   2.0,
+   0.846,
+   1.077
+  ],
+  "tris": 699204,
+  "objects": 103,
+  "textures": 19,
+  "texture_max": 4096,
+  "wheel_objects": 3,
+  "wheel_names": [
+   "Circle.005",
+   "Circle.001",
+   "Circle"
+  ],
+  "plates": [],
+  "faces_deleted_brand_livery": 0,
+  "brand_likeness": null,
+  "non_principled_left": []
+ },
+ "scooter_vespa": {
+  "source": "blendkit\\models\\piaggio-vespa-12_73ac8bf6-c4bf-4314-acd5-dc448b769c79\\piaggio-vespa-125-gtr-1974-scooter_cdc833c9-8125-48c0-8239-6e23b3099b1f.blend",
+  "class": "scooter (classic)",
+  "scale_applied": 1.014,
+  "size_m": [
+   1.77,
+   0.823,
+   1.068
+  ],
+  "tris": 934089,
+  "objects": 75,
+  "textures": 10,
+  "texture_max": 2048,
+  "wheel_objects": 8,
+  "wheel_names": [
+   "wheel_front_disc.001",
+   "wheel_front_disc",
+   "wheel_front_cap.004",
+   "wheel_front_cap.002",
+   "tire.002",
+   "tire",
+   "front_wheel_caps.001",
+   "front_wheel_caps"
+  ],
+  "plates": [],
+  "faces_deleted_brand_livery": 64,
+  "brand_likeness": "Vespa 125 GTR",
+  "non_principled_left": []
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "info": {
+  "donated": true,
+  "name": "Metal Trash Can",
+  "type": 2,
+  "authors": {
+   "GurJas Studios": "All"
+  },
+  "info": null,
+  "date_published": 1695772800,
+  "staging": null,
+  "categories": [
+   "industrial",
+   "containers",
+   "collection: hidden_alley"
+  ],
+  "tags": [
+   "bin",
+   "rubbish",
+   "garbage",
+   "disposal",
+   "litter",
+   "dumpster",
+   "outdoor trash can",
+   " urban",
+   "utility"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 13960,
+  "texel_density": 3549.006764417269,
+  "dimensions": [
+   1846.9352722167969,
+   556.2898814678192,
+   906.1697272554738
+  ],
+  "files_hash": "3ecbee3adbcc53b4af3c8f010e76e10c5b7558a2",
+  "description": "Free 8K model of a weathered metal trash can with removable lid, ribbed cylindrical body, dents, heavy rust, grime and realistic industrial wear.",
+  "category_id": "9fa7d8d0-1c7b-567d-a382-9dac692c8bbd",
+  "category": "Containers & Storage/Cans, Tins & Bottles/Trash Cans",
+  "collections": [
+   "hidden_alley"
+  ],
+  "attributes": {
+   "condition": [
+    "rusted"
+   ],
+   "material": [
+    "metal"
+   ]
+  },
+  "img_version": "8a394a6d",
+  "download_count": 28013,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/metal_trash_can.png?width=256&height=256&format=webp&v=8a394a6d"
+ }
+}

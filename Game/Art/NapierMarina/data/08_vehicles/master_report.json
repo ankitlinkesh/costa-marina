@@ -1,0 +1,37 @@
+{
+ "counts": {
+  "traffic": {
+   "nexon": 77,
+   "volvo_s90": 26,
+   "sedan_generic": 48,
+   "veloster": 85,
+   "taxi_escape": 43,
+   "pickup": 38,
+   "jeep": 16,
+   "landcruiser": 36,
+   "q3": 34,
+   "hatch_old": 13,
+   "camry": 40
+  },
+  "parked_2w": {
+   "scooter_vespa": 62,
+   "moto_gd110": 61,
+   "moto_classic": 57
+  },
+  "parked": {
+   "q3": 9,
+   "taxi_escape": 12,
+   "camry": 13,
+   "covered_car": 6,
+   "volvo_s90": 6,
+   "nexon": 24,
+   "veloster": 13,
+   "sedan_generic": 21,
+   "landcruiser": 3,
+   "pickup": 9,
+   "hatch_old": 2
+  }
+ },
+ "total": 754,
+ "traffic_tries": 464
+}

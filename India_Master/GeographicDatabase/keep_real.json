@@ -1,0 +1,183 @@
+{
+  "version": 1,
+  "world": "chn_mah_proto",
+  "note": "Project direction (2026-11-10): real skeleton, designed look. Everything matched by these rules stays at its real OSM position and extent. Tier 1 = exact real geometry and look. Tier 2 = real position/footprint, free to restyle. Everything outside the zones is designed (labelled as designed in the docs). Positions always come from the OSM data, never from this file; names and kinds only select features.",
+  "buffers_m": {
+    "main_road_extra": 60,
+    "rail": 80,
+    "station": 250,
+    "halt": 150,
+    "water": 30,
+    "waterway": 40,
+    "coast_strip": 300,
+    "containing_polygon": 100
+  },
+  "max_containing_polygon_km2": 6.0,
+  "road_classes": [
+    "national_highway",
+    "state_highway",
+    "expressway"
+  ],
+  "tier1": {
+    "poi_kinds": [
+      {
+        "kind": "aeroway:aerodrome",
+        "radius_m": 2600,
+        "approximate": true,
+        "why": "no airport footprint polygon in the extract: disc around the aerodrome point"
+      },
+      {
+        "kind_prefix": "aeroway:",
+        "radius_m": 450
+      },
+      {
+        "kind": "railway:station",
+        "radius_m": "station"
+      },
+      {
+        "kind": "railway:halt",
+        "radius_m": "halt"
+      },
+      {
+        "kind": "man_made:lighthouse",
+        "radius_m": 220
+      },
+      {
+        "kind": "historic:archaeological_site",
+        "radius_m": 1500
+      },
+      {
+        "kind": "historic:heritage",
+        "radius_m": 260
+      },
+      {
+        "kind": "historic:castle",
+        "radius_m": 300,
+        "polygon": "containing"
+      },
+      {
+        "kind": "historic:monument",
+        "radius_m": 200
+      },
+      {
+        "kind": "historic:memorial",
+        "radius_m": 200
+      },
+      {
+        "kind": "tourism:attraction",
+        "radius_m": 250,
+        "polygon": "containing"
+      },
+      {
+        "kind": "tourism:museum",
+        "radius_m": 250,
+        "polygon": "containing"
+      },
+      {
+        "kind": "natural:beach",
+        "radius_m": 700,
+        "polygon": "containing"
+      },
+      {
+        "kind": "leisure:stadium",
+        "radius_m": 350,
+        "polygon": "containing"
+      }
+    ],
+    "named_pois": [
+      "Kapaleeshwarar",
+      "Parthasarathy",
+      "Vadapalani",
+      "Ashtalakshmi",
+      "Sthalasayana",
+      "Shore Temple",
+      "St George's Cathedral",
+      "St. George",
+      "St. Thomas",
+      "Santhome",
+      "Valluvar Kottam",
+      "Chepauk Palace",
+      "Amir Mahal",
+      "Clock Court",
+      "Ripon",
+      "Government Museum",
+      "Marina",
+      "Elliot",
+      "Covelong",
+      "Kovalam",
+      "Mahabalipuram",
+      "Mamallapuram",
+      "Ratha",
+      "Crocodile",
+      "Muttukadu",
+      "Guindy",
+      "Vandalur",
+      "Semmozhi",
+      "Trade Center",
+      "Periyar Science",
+      "Zoo Park",
+      "Vandalur Zoo",
+      "Fort St. George",
+      "Chennai Fort",
+      "Cathedral Basilica",
+      "Government Museum",
+      "Railway Station"
+    ],
+    "named_landcover": [
+      "Chennai Port",
+      "Kasimedu Fishing Harbour",
+      "Pallikaranai Marsh",
+      "Tamil Nadu State Legislature",
+      "Tambaram Air Force Station",
+      "Elliots Beach",
+      "Guindy National Park",
+      "Deer and Gaur Safari",
+      "Lion Safari",
+      "Marina",
+      "Kovalam Beach",
+      "MA Chidambaram Stadium",
+      "Mahabalipuram",
+      "Mamallapuram",
+      "Marundeeswarar Complex",
+      "Fort St. George",
+      "Zoo"
+    ]
+  },
+  "tier2": {
+    "poi_kinds": [
+      {
+        "kind": "amenity:university",
+        "radius_m": 700,
+        "polygon": "containing"
+      },
+      {
+        "kind": "amenity:townhall",
+        "radius_m": 200
+      },
+      {
+        "kind": "amenity:courthouse",
+        "radius_m": 200
+      }
+    ],
+    "named_pois": [
+      "Anna University",
+      "University of Madras",
+      "Terminus",
+      "Mofussil",
+      "Koyambedu",
+      "Kilambakkam",
+      "MTC Bus Stand",
+      "Egmore",
+      "Indian Institute of Technology",
+      "CMBT",
+      "Chennai Central"
+    ],
+    "named_landcover": [
+      "Heavy Vehicles Factory",
+      "Officers Training Academy",
+      "Ashok Leyland",
+      "Anna University",
+      "University of Madras"
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "note": "Every source dataset the pipeline reads. Paths are relative to Data/Source. sha256 is filled by `python -m projecta_geo register-sources` and verified on every later run; a mismatch stops the pipeline. Licences are summarised in Documentation/DATA_SOURCES_AND_LICENSING.md.",
+  "datasets": {
+    "geofabrik_southern_zone": {
+      "kind": "osm_pbf",
+      "path": "osm/geofabrik_southern_zone/southern-zone-2026-11-01.osm.pbf",
+      "url": "https://download.geofabrik.de/asia/india/southern-zone-latest.osm.pbf",
+      "snapshot": "2026-11-01T21:21:36Z (Geofabrik replication sequence 1846)",
+      "md5_published": "8ac90d77a08950c34891773b75717188",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors",
+      "sha256": "4609089c191547790bbd869b263f4e0e9987bc77c93848153e38e5e6a1cc2c04"
+    },
+    "Copernicus_DSM_COG_10_N12_00_E080_00_DEM": {
+      "kind": "dem",
+      "path": "dem/copernicus_glo30/Copernicus_DSM_COG_10_N12_00_E080_00_DEM.tif",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N12_00_E080_00_DEM/Copernicus_DSM_COG_10_N12_00_E080_00_DEM.tif",
+      "snapshot": "GLO-30 public release, object last modified 2022-05-09",
+      "licence": "Copernicus DEM GLO-30 licence (free use incl. commercial, attribution required)",
+      "attribution": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "sha256": "1a01ef3e05aa76aa4d47908cf2d29d300859b6b1777bf8a9222ac052f9bd3111"
+    },
+    "Copernicus_DSM_COG_10_N13_00_E080_00_DEM": {
+      "kind": "dem",
+      "path": "dem/copernicus_glo30/Copernicus_DSM_COG_10_N13_00_E080_00_DEM.tif",
+      "url": "https://copernicus-dem-30m.s3.amazonaws.com/Copernicus_DSM_COG_10_N13_00_E080_00_DEM/Copernicus_DSM_COG_10_N13_00_E080_00_DEM.tif",
+      "snapshot": "GLO-30 public release, object last modified 2022-05-09",
+      "licence": "Copernicus DEM GLO-30 licence (free use incl. commercial, attribution required)",
+      "attribution": "Produced using Copernicus WorldDEM-30 © DLR e.V. 2010-2014 and © Airbus Defence and Space GmbH 2014-2018 provided under COPERNICUS by the European Union and ESA; all rights reserved",
+      "sha256": "93a01adb7be880f39fb500487d89e2b089bdac3772fdfff4e4ef055e04111e2d"
+    },
+    "overture_buildings_chn_mah": {
+      "kind": "overture_buildings",
+      "path": "overture/chn_mah_proto_buildings_2026-11-18.0.parquet",
+      "url": "s3://overturemaps-us-west-2/release/2026-11-18.0/theme=buildings/type=building (anonymous; bbox of chn_mah_proto's extract box)",
+      "snapshot": "Overture release 2026-11-18.0",
+      "licence": "ODbL-1.0",
+      "attribution": "© OpenStreetMap contributors, Overture Maps Foundation (incl. Microsoft ML Buildings, Google Open Buildings, Esri Community Maps)",
+      "sha256": "de6cf3236ed9056f7a0210541abbd885348e58bc0a66fc3e73dabd2a4347cf4b"
+    }
+  }
+}

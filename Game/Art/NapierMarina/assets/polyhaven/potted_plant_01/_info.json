@@ -1,0 +1,53 @@
+{
+ "info": {
+  "date_published": 1626872095,
+  "name": "Potted Plant 01",
+  "categories": [
+   "decorative",
+   "plants",
+   "potted plants",
+   "nature"
+  ],
+  "type": 2,
+  "staging": null,
+  "authors": {
+   "Rico Cilliers": "All"
+  },
+  "tags": [
+   "potplant",
+   "plant",
+   "terracotta",
+   "pot",
+   "vase",
+   "medium",
+   "leaf",
+   "green"
+  ],
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "polycount": 96030,
+  "texel_density": 15606.764063682307,
+  "dimensions": [
+   588.9185070991516,
+   636.6117596626282,
+   1350.7787585258484
+  ],
+  "files_hash": "9fa70d49cb125b1b74e3aeddef22253ba2db060b",
+  "description": "Free 8K model of a medium potted plant with lush scalloped green leaves in a weathered terracotta pedestal pot, detailed trunk and gravel-filled soil.",
+  "category_id": "3dde8a0d-8ee9-5e81-85c4-3251ec4a5d88",
+  "category": "Nature/Plants/Potted Plants",
+  "attributes": {
+   "condition": [
+    "weathered"
+   ],
+   "material": [
+    "ceramic"
+   ]
+  },
+  "img_version": "217a8182",
+  "download_count": 64677,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/potted_plant_01.png?width=256&height=256&format=webp&v=217a8182"
+ }
+}

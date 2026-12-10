@@ -1,0 +1,746 @@
+00:00.344  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend"
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+Info: Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+[    1.7s] collections {'RD_Asphalt': 74, 'RD_Markings': 23, 'RD_Kerbs': 135, 'RD_Footpaths': 95, 'RD_Medians': 10, 'RD_Drainage': 30, 'RD_Bridges': 2} objects with GN instances: 165
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:192: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  if m is None or not m.use_nodes:
+[    1.8s] RD_Asphalt 74 parts 392714 polys
+[    1.9s] RD_Markings 23 parts 29764 polys
+C:\Users\Ankit Linkesh\projects\Project A\Tools\blender\blender-5.3.0-windows-x64\5.3\python\Lib\site-packages\numpy\linalg\_linalg.py:2431: RuntimeWarning: invalid value encountered in det
+  r = _umath_linalg.det(a, signature=signature)
+[    1.9s] RD_Kerbs 13263 parts 132630 polys
+[    2.1s] RD_Footpaths 95 parts 316705 polys
+[    2.1s] RD_Medians 10 parts 42039 polys
+[    2.2s] RD_Drainage 777 parts 7770 polys
+[    2.2s] RD_Bridges 2 parts 1384 polys
+[    3.9s] probe 615.68 778.21 {}
+00:05.297  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+[    5.0s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\scripts\slice_export.py:779: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  for m in mats if m and m.use_nodes}
+[    5.0s] swatch cached M_RD_asphalt
+[    5.0s] SM_Roads_Asphalt_0_2 flipped 79 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_0_2.fbx'
+export finished in 0.0040 sec.
+[    5.1s] SM_Roads_Asphalt_0_4 flipped 81 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_0_4.fbx'
+export finished in 0.0038 sec.
+[    5.1s] SM_Roads_Asphalt_0_5 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_0_5.fbx'
+export finished in 0.0027 sec.
+[    5.1s] SM_Roads_Asphalt_0_6 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_0_6.fbx'
+export finished in 0.0039 sec.
+[    5.1s] SM_Roads_Asphalt_0_7 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_0_7.fbx'
+export finished in 0.0034 sec.
+[    5.1s] SM_Roads_Asphalt_1_1 flipped 5612 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_1.fbx'
+export finished in 0.0089 sec.
+[    5.2s] SM_Roads_Asphalt_1_2 flipped 15405 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_2.fbx'
+export finished in 0.0154 sec.
+[    5.2s] SM_Roads_Asphalt_1_3 flipped 726 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_3.fbx'
+export finished in 0.0043 sec.
+[    5.3s] SM_Roads_Asphalt_1_4 flipped 11254 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_4.fbx'
+export finished in 0.0115 sec.
+[    5.3s] SM_Roads_Asphalt_1_5 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_5.fbx'
+export finished in 0.0052 sec.
+[    5.3s] SM_Roads_Asphalt_1_6 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_6.fbx'
+export finished in 0.0061 sec.
+[    5.3s] SM_Roads_Asphalt_1_7 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_7.fbx'
+export finished in 0.0051 sec.
+[    5.3s] SM_Roads_Asphalt_1_8 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_1_8.fbx'
+export finished in 0.0035 sec.
+[    5.3s] SM_Roads_Asphalt_2_0 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_0.fbx'
+export finished in 0.0034 sec.
+[    5.3s] SM_Roads_Asphalt_2_1 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_1.fbx'
+export finished in 0.0081 sec.
+[    5.4s] SM_Roads_Asphalt_2_2 flipped 17635 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_2.fbx'
+export finished in 0.0201 sec.
+[    5.5s] SM_Roads_Asphalt_2_3 flipped 10821 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_3.fbx'
+export finished in 0.0124 sec.
+[    5.5s] SM_Roads_Asphalt_2_4 flipped 8245 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_4.fbx'
+export finished in 0.0128 sec.
+[    5.5s] SM_Roads_Asphalt_2_5 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_5.fbx'
+export finished in 0.0065 sec.
+[    5.5s] SM_Roads_Asphalt_2_6 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_6.fbx'
+export finished in 0.0046 sec.
+[    5.6s] SM_Roads_Asphalt_2_7 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_7.fbx'
+export finished in 0.0057 sec.
+[    5.6s] SM_Roads_Asphalt_2_8 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_2_8.fbx'
+export finished in 0.0034 sec.
+[    5.6s] SM_Roads_Asphalt_3_0 flipped 64 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_0.fbx'
+export finished in 0.0034 sec.
+[    5.6s] SM_Roads_Asphalt_3_1 flipped 16566 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_1.fbx'
+export finished in 0.0213 sec.
+[    5.7s] SM_Roads_Asphalt_3_2 flipped 19904 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_2.fbx'
+export finished in 0.0254 sec.
+[    5.8s] SM_Roads_Asphalt_3_3 flipped 18844 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_3.fbx'
+export finished in 0.0262 sec.
+[    5.9s] SM_Roads_Asphalt_3_4 flipped 6945 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_4.fbx'
+export finished in 0.0091 sec.
+[    5.9s] SM_Roads_Asphalt_3_5 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_5.fbx'
+export finished in 0.0053 sec.
+[    5.9s] SM_Roads_Asphalt_3_6 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_6.fbx'
+export finished in 0.0069 sec.
+[    5.9s] SM_Roads_Asphalt_3_7 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_3_7.fbx'
+export finished in 0.0047 sec.
+[    5.9s] SM_Roads_Asphalt_4_2 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_4_2.fbx'
+export finished in 0.0040 sec.
+[    6.0s] SM_Roads_Asphalt_4_3 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_4_3.fbx'
+export finished in 0.0045 sec.
+[    6.0s] SM_Roads_Asphalt_4_4 flipped 6491 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_4_4.fbx'
+export finished in 0.0120 sec.
+[    6.0s] SM_Roads_Asphalt_4_5 flipped 15397 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_4_5.fbx'
+export finished in 0.0153 sec.
+[    6.1s] SM_Roads_Asphalt_4_6 flipped 13318 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_4_6.fbx'
+export finished in 0.0143 sec.
+[    6.2s] SM_Roads_Asphalt_4_7 flipped 18581 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_4_7.fbx'
+export finished in 0.0252 sec.
+[    6.2s] SM_Roads_Asphalt_4_8 flipped 150 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_4_8.fbx'
+export finished in 0.0040 sec.
+[    6.2s] SM_Roads_Asphalt_5_3 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_5_3.fbx'
+export finished in 0.0045 sec.
+[    6.3s] SM_Roads_Asphalt_5_4 flipped 7854 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_5_4.fbx'
+export finished in 0.0157 sec.
+[    6.3s] SM_Roads_Asphalt_5_5 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_5_5.fbx'
+export finished in 0.0091 sec.
+[    6.3s] SM_Roads_Asphalt_5_6 flipped 1182 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_5_6.fbx'
+export finished in 0.0080 sec.
+[    6.4s] SM_Roads_Asphalt_5_7 flipped 2467 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_5_7.fbx'
+export finished in 0.0170 sec.
+[    6.4s] SM_Roads_Asphalt_5_8 flipped 90 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_5_8.fbx'
+export finished in 0.0040 sec.
+[    6.4s] SM_Roads_Asphalt_6_2 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_6_2.fbx'
+export finished in 0.0041 sec.
+[    6.4s] SM_Roads_Asphalt_6_3 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_6_3.fbx'
+export finished in 0.0041 sec.
+[    6.5s] SM_Roads_Asphalt_6_4 flipped 3394 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_6_4.fbx'
+export finished in 0.0063 sec.
+[    6.5s] SM_Roads_Asphalt_6_5 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_6_5.fbx'
+export finished in 0.0039 sec.
+[    6.5s] SM_Roads_Asphalt_6_6 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_6_6.fbx'
+export finished in 0.0087 sec.
+[    6.5s] SM_Roads_Asphalt_6_7 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_6_7.fbx'
+export finished in 0.0143 sec.
+[    6.6s] SM_Roads_Asphalt_6_8 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_6_8.fbx'
+export finished in 0.0027 sec.
+[    6.6s] SM_Roads_Asphalt_7_2 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_7_2.fbx'
+export finished in 0.0043 sec.
+[    6.6s] SM_Roads_Asphalt_7_3 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_7_3.fbx'
+export finished in 0.0042 sec.
+[    6.6s] SM_Roads_Asphalt_7_4 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_7_4.fbx'
+export finished in 0.0045 sec.
+[    6.6s] SM_Roads_Asphalt_7_6 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_7_6.fbx'
+export finished in 0.0070 sec.
+[    6.6s] SM_Roads_Asphalt_7_7 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_7_7.fbx'
+export finished in 0.0115 sec.
+[    6.7s] SM_Roads_Asphalt_7_8 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_7_8.fbx'
+export finished in 0.0034 sec.
+[    6.7s] SM_Roads_Asphalt_8_7 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Asphalt_8_7.fbx'
+export finished in 0.0030 sec.
+[    6.7s] RD_Asphalt -> 57 tiles
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[    9.7s] baked swatch M_RD_mark_white horizontal
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+Info: Baking map saved to internal image, save it externally or pack it
+[   12.6s] baked swatch M_RD_mark_yellow horizontal
+[   12.6s] SM_Roads_Markings_0_2 flipped 6 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_0_2.fbx'
+export finished in 0.0031 sec.
+[   12.6s] SM_Roads_Markings_0_4 flipped 14 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_0_4.fbx'
+export finished in 0.0022 sec.
+[   12.6s] SM_Roads_Markings_1_1 flipped 576 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_1_1.fbx'
+export finished in 0.0034 sec.
+[   12.6s] SM_Roads_Markings_1_2 flipped 1273 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_1_2.fbx'
+export finished in 0.0058 sec.
+[   12.6s] SM_Roads_Markings_1_3 flipped 102 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_1_3.fbx'
+export finished in 0.0024 sec.
+[   12.6s] SM_Roads_Markings_1_4 flipped 1103 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_1_4.fbx'
+export finished in 0.0048 sec.
+[   12.6s] SM_Roads_Markings_2_2 flipped 1590 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_2_2.fbx'
+export finished in 0.0053 sec.
+[   12.7s] SM_Roads_Markings_2_3 flipped 1171 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_2_3.fbx'
+export finished in 0.0044 sec.
+[   12.7s] SM_Roads_Markings_2_4 flipped 622 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_2_4.fbx'
+export finished in 0.0042 sec.
+[   12.7s] SM_Roads_Markings_3_0 flipped 2 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_3_0.fbx'
+export finished in 0.0025 sec.
+[   12.7s] SM_Roads_Markings_3_1 flipped 1570 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_3_1.fbx'
+export finished in 0.0050 sec.
+[   12.7s] SM_Roads_Markings_3_2 flipped 1686 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_3_2.fbx'
+export finished in 0.0053 sec.
+[   12.7s] SM_Roads_Markings_3_3 flipped 1857 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_3_3.fbx'
+export finished in 0.0053 sec.
+[   12.7s] SM_Roads_Markings_3_4 flipped 797 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_3_4.fbx'
+export finished in 0.0041 sec.
+[   12.7s] SM_Roads_Markings_4_4 flipped 670 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_4_4.fbx'
+export finished in 0.0036 sec.
+[   12.8s] SM_Roads_Markings_4_5 flipped 1067 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_4_5.fbx'
+export finished in 0.0045 sec.
+[   12.8s] SM_Roads_Markings_4_6 flipped 1136 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_4_6.fbx'
+export finished in 0.0048 sec.
+[   12.8s] SM_Roads_Markings_4_7 flipped 1827 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_4_7.fbx'
+export finished in 0.0058 sec.
+[   12.8s] SM_Roads_Markings_4_8 flipped 18 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_4_8.fbx'
+export finished in 0.0021 sec.
+[   12.8s] SM_Roads_Markings_5_4 flipped 587 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_5_4.fbx'
+export finished in 0.0034 sec.
+[   12.8s] SM_Roads_Markings_5_6 flipped 136 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_5_6.fbx'
+export finished in 0.0024 sec.
+[   12.8s] SM_Roads_Markings_5_7 flipped 221 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_5_7.fbx'
+export finished in 0.0025 sec.
+[   12.8s] SM_Roads_Markings_5_8 flipped 3 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_5_8.fbx'
+export finished in 0.0020 sec.
+[   12.8s] SM_Roads_Markings_6_4 flipped 252 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Markings_6_4.fbx'
+export finished in 0.0025 sec.
+[   12.8s] RD_Markings -> 24 tiles
+[   12.9s] RD_Kerbs dropped 130 polygons with non-finite coordinates
+[   12.9s] swatch cached M_RD_kerb_black
+[   12.9s] SM_Roads_Kerbs_0_2 flipped 5 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_0_2.fbx'
+export finished in 0.0030 sec.
+[   12.9s] SM_Roads_Kerbs_0_4 flipped 6 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_0_4.fbx'
+export finished in 0.0027 sec.
+[   12.9s] SM_Roads_Kerbs_1_1 flipped 424 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_1_1.fbx'
+export finished in 0.0094 sec.
+[   13.0s] SM_Roads_Kerbs_1_2 flipped 1205 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_1_2.fbx'
+export finished in 0.0263 sec.
+[   13.0s] SM_Roads_Kerbs_1_3 flipped 104 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_1_3.fbx'
+export finished in 0.0059 sec.
+[   13.0s] SM_Roads_Kerbs_1_4 flipped 860 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_1_4.fbx'
+export finished in 0.0170 sec.
+[   13.1s] SM_Roads_Kerbs_2_2 flipped 1131 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_2_2.fbx'
+export finished in 0.0216 sec.
+[   13.1s] SM_Roads_Kerbs_2_3 flipped 901 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_2_3.fbx'
+export finished in 0.0181 sec.
+[   13.2s] SM_Roads_Kerbs_2_4 flipped 600 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_2_4.fbx'
+export finished in 0.0130 sec.
+[   13.2s] SM_Roads_Kerbs_3_0 flipped 1 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_3_0.fbx'
+export finished in 0.0025 sec.
+[   13.2s] SM_Roads_Kerbs_3_1 flipped 817 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_3_1.fbx'
+export finished in 0.0158 sec.
+[   13.3s] SM_Roads_Kerbs_3_2 flipped 1009 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_3_2.fbx'
+export finished in 0.0185 sec.
+[   13.3s] SM_Roads_Kerbs_3_3 flipped 949 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_3_3.fbx'
+export finished in 0.0181 sec.
+[   13.4s] SM_Roads_Kerbs_3_4 flipped 486 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_3_4.fbx'
+export finished in 0.0109 sec.
+[   13.4s] SM_Roads_Kerbs_4_4 flipped 383 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_4_4.fbx'
+export finished in 0.0088 sec.
+[   13.4s] SM_Roads_Kerbs_4_5 flipped 875 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_4_5.fbx'
+export finished in 0.0170 sec.
+[   13.5s] SM_Roads_Kerbs_4_6 flipped 978 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_4_6.fbx'
+export finished in 0.0188 sec.
+[   13.5s] SM_Roads_Kerbs_4_7 flipped 1620 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_4_7.fbx'
+export finished in 0.0291 sec.
+[   13.6s] SM_Roads_Kerbs_4_8 flipped 11 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_4_8.fbx'
+export finished in 0.0026 sec.
+[   13.6s] SM_Roads_Kerbs_5_4 flipped 418 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_5_4.fbx'
+export finished in 0.0097 sec.
+[   13.6s] SM_Roads_Kerbs_5_6 flipped 82 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_5_6.fbx'
+export finished in 0.0038 sec.
+[   13.6s] SM_Roads_Kerbs_5_7 flipped 158 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_5_7.fbx'
+export finished in 0.0051 sec.
+[   13.6s] SM_Roads_Kerbs_5_8 flipped 4 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_5_8.fbx'
+export finished in 0.0027 sec.
+[   13.6s] SM_Roads_Kerbs_6_4 flipped 223 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Kerbs_6_4.fbx'
+export finished in 0.0062 sec.
+[   13.6s] RD_Kerbs -> 24 tiles
+[   13.7s] swatch cached M_RD_fp_pavers
+[   13.7s] swatch cached M_RD_edging
+[   13.7s] swatch cached M_RD_fp_pavers_tactile
+[   13.7s] SM_Roads_Footpaths_0_2 flipped 11 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_0_2.fbx'
+export finished in 0.0042 sec.
+[   13.7s] SM_Roads_Footpaths_0_4 flipped 6 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_0_4.fbx'
+export finished in 0.0031 sec.
+[   13.7s] SM_Roads_Footpaths_1_1 flipped 10305 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_1_1.fbx'
+export finished in 0.0186 sec.
+[   13.8s] SM_Roads_Footpaths_1_2 flipped 18001 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_1_2.fbx'
+export finished in 0.0323 sec.
+[   13.9s] SM_Roads_Footpaths_1_3 flipped 2161 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_1_3.fbx'
+export finished in 0.0060 sec.
+[   13.9s] SM_Roads_Footpaths_1_4 flipped 10965 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_1_4.fbx'
+export finished in 0.0186 sec.
+[   14.0s] SM_Roads_Footpaths_2_1 flipped 142 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_2_1.fbx'
+export finished in 0.0036 sec.
+[   14.0s] SM_Roads_Footpaths_2_2 flipped 17122 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_2_2.fbx'
+export finished in 0.0285 sec.
+[   14.1s] SM_Roads_Footpaths_2_3 flipped 19064 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_2_3.fbx'
+export finished in 0.0329 sec.
+[   14.2s] SM_Roads_Footpaths_2_4 flipped 5621 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_2_4.fbx'
+export finished in 0.0102 sec.
+[   14.2s] swatch cached M_RD_fp_promenade
+[   14.2s] SM_Roads_Footpaths_3_0 flipped 1 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_3_0.fbx'
+export finished in 0.0030 sec.
+[   14.3s] SM_Roads_Footpaths_3_1 flipped 15647 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_3_1.fbx'
+export finished in 0.0231 sec.
+[   14.3s] SM_Roads_Footpaths_3_2 flipped 16537 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_3_2.fbx'
+export finished in 0.0264 sec.
+[   14.4s] SM_Roads_Footpaths_3_3 flipped 18246 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_3_3.fbx'
+export finished in 0.0281 sec.
+[   14.5s] SM_Roads_Footpaths_3_4 flipped 5784 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_3_4.fbx'
+export finished in 0.0111 sec.
+[   14.5s] SM_Roads_Footpaths_3_5 flipped 209 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_3_5.fbx'
+export finished in 0.0031 sec.
+[   14.5s] SM_Roads_Footpaths_4_4 flipped 8547 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_4_4.fbx'
+export finished in 0.0154 sec.
+[   14.6s] SM_Roads_Footpaths_4_5 flipped 10063 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_4_5.fbx'
+export finished in 0.0175 sec.
+[   14.7s] SM_Roads_Footpaths_4_6 flipped 11184 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_4_6.fbx'
+export finished in 0.0201 sec.
+[   14.8s] SM_Roads_Footpaths_4_7 flipped 25611 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_4_7.fbx'
+export finished in 0.0487 sec.
+[   14.8s] SM_Roads_Footpaths_4_8 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_4_8.fbx'
+export finished in 0.0033 sec.
+[   14.9s] SM_Roads_Footpaths_5_4 flipped 10010 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_5_4.fbx'
+export finished in 0.0170 sec.
+[   14.9s] SM_Roads_Footpaths_5_6 flipped 1638 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_5_6.fbx'
+export finished in 0.0053 sec.
+[   14.9s] SM_Roads_Footpaths_5_7 flipped 2021 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_5_7.fbx'
+export finished in 0.0056 sec.
+[   14.9s] SM_Roads_Footpaths_5_8 flipped 5 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_5_8.fbx'
+export finished in 0.0028 sec.
+[   15.0s] SM_Roads_Footpaths_6_4 flipped 4383 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Footpaths_6_4.fbx'
+export finished in 0.0089 sec.
+[   15.0s] RD_Footpaths -> 26 tiles
+[   15.0s] swatch cached M_RD_median
+[   15.0s] SM_Roads_Medians_0_2 flipped 2 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_0_2.fbx'
+export finished in 0.0023 sec.
+[   15.0s] SM_Roads_Medians_0_4 flipped 1 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_0_4.fbx'
+export finished in 0.0014 sec.
+[   15.0s] SM_Roads_Medians_1_2 flipped 3934 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_1_2.fbx'
+export finished in 0.0054 sec.
+[   15.0s] SM_Roads_Medians_1_4 flipped 1579 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_1_4.fbx'
+export finished in 0.0034 sec.
+[   15.0s] SM_Roads_Medians_2_2 flipped 7246 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_2_2.fbx'
+export finished in 0.0073 sec.
+[   15.1s] SM_Roads_Medians_2_4 flipped 1600 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_2_4.fbx'
+export finished in 0.0039 sec.
+[   15.1s] SM_Roads_Medians_3_1 flipped 2744 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_3_1.fbx'
+export finished in 0.0047 sec.
+[   15.1s] SM_Roads_Medians_3_2 flipped 5528 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_3_2.fbx'
+export finished in 0.0057 sec.
+[   15.1s] SM_Roads_Medians_3_3 flipped 3668 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_3_3.fbx'
+export finished in 0.0049 sec.
+[   15.1s] SM_Roads_Medians_3_4 flipped 1100 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_3_4.fbx'
+export finished in 0.0036 sec.
+[   15.1s] SM_Roads_Medians_4_4 flipped 106 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_4_4.fbx'
+export finished in 0.0023 sec.
+[   15.1s] SM_Roads_Medians_4_5 flipped 4943 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_4_5.fbx'
+export finished in 0.0056 sec.
+[   15.2s] SM_Roads_Medians_4_6 flipped 2163 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_4_6.fbx'
+export finished in 0.0078 sec.
+[   15.2s] SM_Roads_Medians_4_7 flipped 822 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_4_7.fbx'
+export finished in 0.0030 sec.
+[   15.2s] SM_Roads_Medians_4_8 flipped 1 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_4_8.fbx'
+export finished in 0.0014 sec.
+[   15.2s] SM_Roads_Medians_5_7 flipped 224 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_5_7.fbx'
+export finished in 0.0022 sec.
+[   15.2s] SM_Roads_Medians_5_8 flipped 1 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Medians_5_8.fbx'
+export finished in 0.0014 sec.
+[   15.2s] RD_Medians -> 17 tiles
+[   15.2s] SM_Roads_Drainage_1_1 flipped 24 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_1_1.fbx'
+export finished in 0.0031 sec.
+[   15.2s] SM_Roads_Drainage_1_2 flipped 64 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_1_2.fbx'
+export finished in 0.0031 sec.
+[   15.2s] SM_Roads_Drainage_1_3 flipped 4 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_1_3.fbx'
+export finished in 0.0023 sec.
+[   15.2s] SM_Roads_Drainage_1_4 flipped 46 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_1_4.fbx'
+export finished in 0.0028 sec.
+[   15.2s] SM_Roads_Drainage_2_2 flipped 76 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_2_2.fbx'
+export finished in 0.0034 sec.
+[   15.2s] SM_Roads_Drainage_2_3 flipped 62 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_2_3.fbx'
+export finished in 0.0032 sec.
+[   15.3s] SM_Roads_Drainage_2_4 flipped 31 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_2_4.fbx'
+export finished in 0.0028 sec.
+[   15.3s] SM_Roads_Drainage_3_1 flipped 47 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_3_1.fbx'
+export finished in 0.0029 sec.
+[   15.3s] SM_Roads_Drainage_3_2 flipped 57 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_3_2.fbx'
+export finished in 0.0031 sec.
+[   15.3s] SM_Roads_Drainage_3_3 flipped 62 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_3_3.fbx'
+export finished in 0.0031 sec.
+[   15.3s] SM_Roads_Drainage_3_4 flipped 25 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_3_4.fbx'
+export finished in 0.0027 sec.
+[   15.3s] SM_Roads_Drainage_3_5 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_3_5.fbx'
+export finished in 0.0023 sec.
+[   15.3s] SM_Roads_Drainage_4_4 flipped 28 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_4_4.fbx'
+export finished in 0.0027 sec.
+[   15.3s] SM_Roads_Drainage_4_5 flipped 49 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_4_5.fbx'
+export finished in 0.0030 sec.
+[   15.3s] SM_Roads_Drainage_4_6 flipped 46 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_4_6.fbx'
+export finished in 0.0030 sec.
+[   15.3s] SM_Roads_Drainage_4_7 flipped 89 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_4_7.fbx'
+export finished in 0.0038 sec.
+[   15.3s] SM_Roads_Drainage_5_4 flipped 37 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_5_4.fbx'
+export finished in 0.0029 sec.
+[   15.3s] SM_Roads_Drainage_5_6 flipped 6 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_5_6.fbx'
+export finished in 0.0026 sec.
+[   15.3s] SM_Roads_Drainage_5_7 flipped 10 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_5_7.fbx'
+export finished in 0.0025 sec.
+[   15.3s] SM_Roads_Drainage_6_4 flipped 14 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Roads_Drainage_6_4.fbx'
+export finished in 0.0026 sec.
+[   15.3s] RD_Drainage -> 20 tiles
+[   15.3s] swatch cached M_RD_parapet
+[   15.3s] SM_Structures_RoadBridges_1_1 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Structures_RoadBridges_1_1.fbx'
+export finished in 0.0029 sec.
+[   15.4s] SM_Structures_RoadBridges_1_2 flipped 25 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Structures_RoadBridges_1_2.fbx'
+export finished in 0.0027 sec.
+[   15.4s] SM_Structures_RoadBridges_2_1 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Structures_RoadBridges_2_1.fbx'
+export finished in 0.0024 sec.
+[   15.4s] SM_Structures_RoadBridges_2_2 flipped 33 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Structures_RoadBridges_2_2.fbx'
+export finished in 0.0031 sec.
+[   15.4s] SM_Structures_RoadBridges_2_3 flipped 0 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Structures_RoadBridges_2_3.fbx'
+export finished in 0.0029 sec.
+[   15.4s] SM_Structures_RoadBridges_2_4 flipped 34 down-facing faces
+
+FBX export starting... 'C:\\Users\\Ankit Linkesh\\projects\\Project A\\Game\\Art\\NapierMarina\\export/03_roads\\meshes/SM_Structures_RoadBridges_2_4.fbx'
+export finished in 0.0026 sec.
+[   15.4s] RD_Bridges -> 6 tiles
+[   15.4s] SELFCHECK props=0 instances=0 lights=0
+[   15.4s] SELFCHECK meshes=174 per_collection={'RD_Asphalt': 57, 'RD_Markings': 24, 'RD_Kerbs': 24, 'RD_Footpaths': 26, 'RD_Medians': 17, 'RD_Drainage': 20, 'RD_Bridges': 6} materials=10 bakes=6 tris=1760093 fallbacks=0 missing=[]
+EXPORT_OK
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+
+Blender quit

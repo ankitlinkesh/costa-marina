@@ -1,0 +1,59 @@
+{
+ "info": {
+  "type": 1,
+  "name": "Rusty Painted Metal",
+  "categories": [
+   "man made",
+   "metal"
+  ],
+  "authors": {
+   "Amal Kumar": "All"
+  },
+  "max_resolution": [
+   16384,
+   16384
+  ],
+  "dimensions": [
+   2200.000047683716,
+   2200.000047683716
+  ],
+  "date_published": 1742256000,
+  "staging": null,
+  "tags": [
+   "weathered",
+   "worn",
+   "discolored",
+   "rough",
+   "metal sheet",
+   "rusty",
+   "rust",
+   "rusted",
+   "steel sheeting",
+   "painted",
+   "corrosion",
+   "industrial",
+   "metal",
+   "corroded metal sheet",
+   "iron",
+   "cracking paint",
+   "corrugated iron"
+  ],
+  "files_hash": "565279d4180007b072dcdd769755ba77918b5d55",
+  "description": "Free 16K texture of rusty painted corrugated metal: weathered red paint with cracking, flaking and dark corrosion on rough, discolored steel sheets.",
+  "category_id": "c10ee76b-cb81-546f-bba9-095bf5a18a6d",
+  "category": "Metal/Sheet & Corrugated/Corrugated Iron",
+  "attributes": {
+   "condition": [
+    "weathered",
+    "rusted",
+    "painted",
+    "damaged"
+   ],
+   "origin": "man_made",
+   "setting": "outdoor"
+  },
+  "img_version": "f1b18fdd",
+  "download_count": 11215,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/rusty_painted_metal.png?width=256&height=256&format=webp&v=f1b18fdd"
+ }
+}

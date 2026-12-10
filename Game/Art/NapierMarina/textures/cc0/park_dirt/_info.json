@@ -1,0 +1,58 @@
+{
+ "source": "https://polyhaven.com/a/park_dirt",
+ "licence": "CC0",
+ "info": {
+  "date_published": 1672876800,
+  "name": "Park Dirt",
+  "categories": [
+   "outdoor",
+   "natural",
+   "terrain",
+   "sand"
+  ],
+  "type": 1,
+  "staging": null,
+  "authors": {
+   "Christopher Melani": "All"
+  },
+  "tags": [
+   "sand",
+   "park",
+   "dirt",
+   "leaves",
+   "twigs",
+   "debris",
+   "seaside",
+   "ground",
+   "damp",
+   "pathway",
+   "autumn",
+   "nature"
+  ],
+  "info": null,
+  "dimensions": [
+   3000,
+   3000
+  ],
+  "prepaid": true,
+  "max_resolution": [
+   8192,
+   8192
+  ],
+  "files_hash": "882b4500e2605dd83ba4edabb4aec9b83aa2a69c",
+  "description": "Free 8K texture of damp park dirt - compacted sandy soil with fine roughness, scattered autumn leaves, twigs, debris and moist shading.",
+  "category_id": "e0c05e0b-25f0-5141-ad7a-2aa12e149440",
+  "category": "Ground & Terrain/Soil & Mud/Compacted Soil",
+  "attributes": {
+   "surface_use": "ground",
+   "condition": [
+    "weathered"
+   ],
+   "origin": "natural",
+   "setting": "outdoor"
+  },
+  "img_version": "236fb33b",
+  "download_count": 13641,
+  "thumbnail_url": "https://cdn.polyhaven.com/asset_img/thumbs/park_dirt.png?width=256&height=256&format=webp&v=236fb33b"
+ }
+}

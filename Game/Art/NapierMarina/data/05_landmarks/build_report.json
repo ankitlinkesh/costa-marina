@@ -1,0 +1,24 @@
+{
+ "War Memorial": {
+  "platform_top_z": 5.174,
+  "lawn_z": 4.494,
+  "island_area": 5553.5,
+  "monument_tris": 14022,
+  "island_tris": 12022
+ },
+ "Senate House": {
+  "ground_z": 5.23,
+  "rot_deg": 79.44,
+  "building_tris": 95078
+ },
+ "Chepauk Palace": {
+  "tris": {
+   "kalas": 79147,
+   "annex_w": 30178,
+   "annex_e": 20836,
+   "humayun": 62249,
+   "annex_ne": 25104,
+   "gateway": 8274
+  }
+ }
+}

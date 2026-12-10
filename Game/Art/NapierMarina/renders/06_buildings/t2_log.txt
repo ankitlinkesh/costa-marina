@@ -1,0 +1,28 @@
+ℹ️  blendkit: Verbose is enabled [10:24:52.034, addon_updater.py:158]
+ℹ️  blendkit: Read in JSON settings from file [10:24:52.035, addon_updater.py:158]
+ℹ️  blendkit: Ports reordered so first port is now 62485 (previous index was 0) [10:24:52.036, client_lib.py:163]
+BlenderMCP addon registered
+Created history step 5b349ee3-778a-4e86-aa99-e220d280a82a
+ℹ️  blendkit: Created new search history step [10:24:52.043, search.py:2799]
+ℹ️  blendkit: No temporarily enabled addons to clean up [10:24:52.043, download.py:465]
+00:00.468  blend            | Read blend: "C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\06_buildings.blend"
+00:00.593  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\02_napier_bridge.blend', '//02_napier_bridge.blend', parent '<direct>'
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:33:43)
+00:00.609  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\03_roads.blend', '//03_roads.blend', parent '<direct>'
+00:00.703  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\04_beach_sea.blend', '//04_beach_sea.blend', parent '<direct>'
+00:00.734  reports          | Read library: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\blend\01_ground.blend', '//01_ground.blend', parent '<direct>'
+ℹ️  blendkit: No temporarily enabled addons to clean up [10:24:53.298, download.py:465]
+00:03.343  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+CYCLES DEVICE: OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU
+00:04.906  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+00:28.625  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\06_buildings\_tests\t2_CAM_b_wallajah_junction.png'
+2026-11-27 10:25 t2 CAM_b_wallajah_junction 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 25s
+00:30.000  cycles           | WARNING Maximum number of closures exceeded: 101 > 64
+00:54.437  render           | Saved: 'C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\renders\06_buildings\_tests\t2_CAM_f_facade_detail.png'
+2026-11-27 10:25 t2 CAM_f_facade_detail 960x540 samples=48 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 26s
+done
+ℹ️  blendkit: Unregistering Blendkit add-on [10:25:46.034, __init__.py:3089]
+ℹ️  blendkit: No temporarily enabled addons to clean up [10:25:46.035, download.py:465]
+BlenderMCP addon unregistered
+
+Blender quit

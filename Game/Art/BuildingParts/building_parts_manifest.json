@@ -1,0 +1,2536 @@
+{
+ "kit": "Project A Chennai building parts (designed, generic)",
+ "generator": "Tools/blender_scripts/build_building_parts.py",
+ "units": "metres in Blender/FBX (1 unit = 1 m, global_scale 1); Unreal imports as cm",
+ "storey_height_m": 3.2,
+ "bay_m": 3.0,
+ "convention": {
+  "origin": "on the wall face (y = 0) at the bottom-left of the piece",
+  "run_axis": "+X along the wall",
+  "depth": "toward -Y in Blender (the street). After FBX import into Unreal the street side is +Y (FBX Y mirror).",
+  "roof_parapets": "outer face on the wall line y = 0, body extends INTO the building (+Y), coping overhangs 30 mm both sides",
+  "roof_free_pieces": "footprint x in [0, W], y in [-D, 0]; front (door, dish face) toward -Y; z = 0 on the roof slab",
+  "z_placement": "z_world = reference level (attach.z_ref) + attach.z_offset_m",
+  "winding": "reversed in the FBX, as for the landmark and compound-wall pipelines"
+ },
+ "textures": {
+  "plaster": {
+   "size_m": [
+    2.56,
+    2.56
+   ],
+   "px": [
+    1024,
+    1024
+   ],
+   "bc": {
+    "cream": "T_BP_Plaster_Cream_BC.png",
+    "paleyellow": "T_BP_Plaster_Paleyellow_BC.png",
+    "lightgreen": "T_BP_Plaster_Lightgreen_BC.png",
+    "skyblue": "T_BP_Plaster_Skyblue_BC.png",
+    "terracotta": "T_BP_Plaster_Terracotta_BC.png",
+    "peach": "T_BP_Plaster_Peach_BC.png",
+    "lilac": "T_BP_Plaster_Lilac_BC.png",
+    "limewash": "T_BP_Plaster_Limewash_BC.png",
+    "white": "T_BP_Plaster_White_BC.png",
+    "cement": "T_BP_Plaster_Cement_BC.png"
+   },
+   "n": "T_BP_Plaster_N.png",
+   "orm": "T_BP_Plaster_ORM.png"
+  },
+  "metal": {
+   "size_m": [
+    1.0,
+    1.0
+   ],
+   "px": [
+    512,
+    512
+   ],
+   "bc": {
+    "black": "T_BP_Metal_Black_BC.png",
+    "green": "T_BP_Metal_Green_BC.png",
+    "maroon": "T_BP_Metal_Maroon_BC.png",
+    "slate": "T_BP_Metal_Slate_BC.png",
+    "aluminium": "T_BP_Metal_Aluminium_BC.png"
+   },
+   "n": "T_BP_Metal_N.png",
+   "orm": "T_BP_Metal_ORM.png"
+  },
+  "shutter": {
+   "size_m": [
+    1.0,
+    1.0
+   ],
+   "px": [
+    512,
+    512
+   ],
+   "bc": {
+    "galvanised": "T_BP_Shutter_Galvanised_BC.png",
+    "slate": "T_BP_Shutter_Slate_BC.png",
+    "green": "T_BP_Shutter_Green_BC.png",
+    "grey": "T_BP_Shutter_Grey_BC.png"
+   },
+   "n": "T_BP_Shutter_N.png",
+   "orm": "T_BP_Shutter_ORM.png"
+  },
+  "signs": {
+   "size_m": [
+    0,
+    0
+   ],
+   "px": [
+    2048,
+    2048
+   ],
+   "bc": {
+    "signs": "T_BP_Signs_BC.png"
+   },
+   "regions_px": {
+    "flex_a": [
+     0,
+     0,
+     1024,
+     320
+    ],
+    "flex_b": [
+     1024,
+     0,
+     1024,
+     320
+    ],
+    "flex_c": [
+     0,
+     320,
+     1024,
+     320
+    ],
+    "flex_d": [
+     1024,
+     320,
+     1024,
+     320
+    ],
+    "paint_a": [
+     0,
+     640,
+     1024,
+     320
+    ],
+    "paint_b": [
+     1024,
+     640,
+     1024,
+     320
+    ],
+    "paint_c": [
+     0,
+     960,
+     1024,
+     320
+    ],
+    "paint_d": [
+     1024,
+     960,
+     1024,
+     320
+    ]
+   },
+   "n": "T_BP_Signs_N.png",
+   "orm": "T_BP_Signs_ORM.png"
+  },
+  "props": {
+   "size_m": [
+    0,
+    0
+   ],
+   "px": [
+    2048,
+    2048
+   ],
+   "bc": {
+    "props": "T_BP_Props_BC.png"
+   },
+   "regions_px": {
+    "shelves": [
+     0,
+     0,
+     1024,
+     768
+    ],
+    "packets": [
+     1024,
+     0,
+     256,
+     768
+    ],
+    "door_wood": [
+     1280,
+     0,
+     256,
+     512
+    ],
+    "door_steel": [
+     1536,
+     0,
+     256,
+     512
+    ],
+    "glass": [
+     1792,
+     0,
+     256,
+     256
+    ],
+    "curtain": [
+     1792,
+     256,
+     256,
+     256
+    ],
+    "ac_front": [
+     0,
+     768,
+     512,
+     352
+    ],
+    "ac_side": [
+     512,
+     768,
+     192,
+     352
+    ],
+    "meter": [
+     704,
+     768,
+     320,
+     352
+    ],
+    "tank": [
+     1024,
+     768,
+     512,
+     512
+    ],
+    "cloth_saree": [
+     1536,
+     512,
+     256,
+     512
+    ],
+    "cloth_lungi": [
+     1792,
+     512,
+     256,
+     512
+    ],
+    "cloth_shirt": [
+     1536,
+     1024,
+     256,
+     256
+    ],
+    "cloth_towel": [
+     1792,
+     1024,
+     256,
+     256
+    ],
+    "dish": [
+     1024,
+     1280,
+     256,
+     256
+    ],
+    "dark_interior": [
+     0,
+     1120,
+     512,
+     256
+    ],
+    "jali": [
+     512,
+     1120,
+     256,
+     256
+    ]
+   },
+   "n": "T_BP_Props_N.png",
+   "orm": "T_BP_Props_ORM.png"
+  },
+  "palette": {
+   "size_m": [
+    1,
+    1
+   ],
+   "px": [
+    64,
+    64
+   ],
+   "bc": {
+    "palette": "T_BP_Palette_BC.png"
+   },
+   "orm": "T_BP_Palette_ORM.png"
+  }
+ },
+ "texture_notes": {
+  "uv": "Paint/Trim/Concrete/Metal/Shutter use metric box-projected UVs (U, V = metres / tile size), periodic in both directions",
+  "atlases": "Sign, Props and Glass use explicit UVs into the atlas regions listed under textures.*.regions_px (row 0 at the bottom)",
+  "normal": "OpenGL (+Y) tangent normals; set flip_green_channel in Unreal",
+  "orm": "R = ambient occlusion, G = roughness, B = metallic (linear)",
+  "light_slot": "M_BP_Light: palette colour as emissive (tube lights); switch on at night",
+  "plaster_variants": [
+   "cream",
+   "paleyellow",
+   "lightgreen",
+   "skyblue",
+   "terracotta",
+   "peach",
+   "lilac",
+   "limewash",
+   "white",
+   "cement"
+  ],
+  "metal_variants": [
+   "black",
+   "green",
+   "maroon",
+   "slate",
+   "aluminium"
+  ],
+  "shutter_variants": [
+   "galvanised",
+   "slate",
+   "green",
+   "grey"
+  ]
+ },
+ "pieces": [
+  {
+   "name": "SM_BP_Shop_Shutter_Closed",
+   "fbx": "SM_BP_Shop_Shutter_Closed.fbx",
+   "category": "shopfront",
+   "triangles": 252,
+   "triangle_budget": 5000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -1.151,
+     -0.102
+    ],
+    "max": [
+     3.0,
+     0.002,
+     3.099
+    ]
+   },
+   "size_m": [
+    3.002,
+    1.153,
+    3.201
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 0.0,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 1.15
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Shutter",
+     "material": "M_BP_Shutter",
+     "family": "shutter",
+     "default_variant": "galvanised"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "rolling shutter down and padlocked; 0.6 m deep front, sunshade to 1.15 m"
+  },
+  {
+   "name": "SM_BP_Shop_Shutter_Half",
+   "fbx": "SM_BP_Shop_Shutter_Half.fbx",
+   "category": "shopfront",
+   "triangles": 238,
+   "triangle_budget": 5000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -1.151,
+     -0.102
+    ],
+    "max": [
+     3.001,
+     0.002,
+     3.1
+    ]
+   },
+   "size_m": [
+    3.002,
+    1.153,
+    3.202
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 0.0,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 1.15
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "peach"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Shutter",
+     "material": "M_BP_Shutter",
+     "family": "shutter",
+     "default_variant": "slate"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    },
+    {
+     "slot": "Light",
+     "material": "M_BP_Light",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "shutter at 1.15 m, dim interior below"
+  },
+  {
+   "name": "SM_BP_Shop_Shutter_Open",
+   "fbx": "SM_BP_Shop_Shutter_Open.fbx",
+   "category": "shopfront",
+   "triangles": 996,
+   "triangle_budget": 5000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -1.15,
+     -0.101
+    ],
+    "max": [
+     3.001,
+     0.002,
+     3.101
+    ]
+   },
+   "size_m": [
+    3.002,
+    1.152,
+    3.203
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 0.0,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 1.15
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "lightgreen"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Shutter",
+     "material": "M_BP_Shutter",
+     "family": "shutter",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Glass",
+     "material": "M_BP_Glass",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    },
+    {
+     "slot": "Light",
+     "material": "M_BP_Light",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "open petty shop: glass counter, sweet jars, sachet strings, crates; the tube light uses the Light slot"
+  },
+  {
+   "name": "SM_BP_Sign_Flex_A",
+   "fbx": "SM_BP_Sign_Flex_A.fbx",
+   "category": "sign",
+   "triangles": 158,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.158,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.158,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.18
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "flex banner on an angle frame; text is invented"
+  },
+  {
+   "name": "SM_BP_Sign_Flex_B",
+   "fbx": "SM_BP_Sign_Flex_B.fbx",
+   "category": "sign",
+   "triangles": 158,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.158,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.158,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.18
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "flex banner on an angle frame; text is invented"
+  },
+  {
+   "name": "SM_BP_Sign_Flex_C",
+   "fbx": "SM_BP_Sign_Flex_C.fbx",
+   "category": "sign",
+   "triangles": 158,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.159,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.159,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.18
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "flex banner on an angle frame; text is invented"
+  },
+  {
+   "name": "SM_BP_Sign_Flex_D",
+   "fbx": "SM_BP_Sign_Flex_D.fbx",
+   "category": "sign",
+   "triangles": 158,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.159,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.159,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.18
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "flex banner on an angle frame; text is invented"
+  },
+  {
+   "name": "SM_BP_Sign_Paint_A",
+   "fbx": "SM_BP_Sign_Paint_A.fbx",
+   "category": "sign",
+   "triangles": 32,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.064,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.064,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.07
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "aluminium"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "hand-painted tin board on battens; text is invented"
+  },
+  {
+   "name": "SM_BP_Sign_Paint_B",
+   "fbx": "SM_BP_Sign_Paint_B.fbx",
+   "category": "sign",
+   "triangles": 32,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.064,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.064,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.07
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "aluminium"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "hand-painted tin board on battens; text is invented"
+  },
+  {
+   "name": "SM_BP_Sign_Paint_C",
+   "fbx": "SM_BP_Sign_Paint_C.fbx",
+   "category": "sign",
+   "triangles": 32,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.064,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.064,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.07
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "aluminium"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "hand-painted tin board on battens; text is invented"
+  },
+  {
+   "name": "SM_BP_Sign_Paint_D",
+   "fbx": "SM_BP_Sign_Paint_D.fbx",
+   "category": "sign",
+   "triangles": 32,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.064,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.0,
+     0.938
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.064,
+    0.938
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 3.1,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 0.07
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "aluminium"
+    },
+    {
+     "slot": "Sign",
+     "material": "M_BP_Sign",
+     "family": "signs",
+     "default_variant": "signs"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "hand-painted tin board on battens; text is invented"
+  },
+  {
+   "name": "SM_BP_TubeLight_Bracket",
+   "fbx": "SM_BP_TubeLight_Bracket.fbx",
+   "category": "sign",
+   "triangles": 142,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.53,
+     0.0
+    ],
+    "max": [
+     1.3,
+     0.002,
+     0.403
+    ]
+   },
+   "size_m": [
+    1.3,
+    0.532,
+    0.403
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 4.05,
+    "x_align": "bay",
+    "depth_m": 0.53
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    },
+    {
+     "slot": "Light",
+     "material": "M_BP_Light",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "1.2 m tube on two arms above a sign; Light slot = emissive"
+  },
+  {
+   "name": "SM_BP_Window_1p2_Bars",
+   "fbx": "SM_BP_Window_1p2_Bars.fbx",
+   "category": "window",
+   "triangles": 346,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.0,
+     -0.502,
+     -0.001
+    ],
+    "max": [
+     1.64,
+     0.002,
+     1.65
+    ]
+   },
+   "size_m": [
+    1.64,
+    0.504,
+    1.652
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 0.8,
+    "x_align": "bay",
+    "depth_m": 0.61
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Glass",
+     "material": "M_BP_Glass",
+     "family": "props",
+     "default_variant": "props"
+    }
+   ],
+   "note": "steel 3-casement window, plain bar grille, chajja"
+  },
+  {
+   "name": "SM_BP_Window_1p2_Diamond",
+   "fbx": "SM_BP_Window_1p2_Diamond.fbx",
+   "category": "window",
+   "triangles": 454,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.0,
+     -0.502,
+     -0.001
+    ],
+    "max": [
+     1.64,
+     0.002,
+     1.65
+    ]
+   },
+   "size_m": [
+    1.64,
+    0.504,
+    1.651
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 0.8,
+    "x_align": "bay",
+    "depth_m": 0.61
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "limewash"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "maroon"
+    },
+    {
+     "slot": "Glass",
+     "material": "M_BP_Glass",
+     "family": "props",
+     "default_variant": "props"
+    }
+   ],
+   "note": "flat-bar diamond lattice grille"
+  },
+  {
+   "name": "SM_BP_Window_1p5_Scroll",
+   "fbx": "SM_BP_Window_1p5_Scroll.fbx",
+   "category": "window",
+   "triangles": 1426,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -0.498,
+     0.0
+    ],
+    "max": [
+     1.941,
+     0.002,
+     1.65
+    ]
+   },
+   "size_m": [
+    1.943,
+    0.5,
+    1.65
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 0.8,
+    "x_align": "bay",
+    "depth_m": 0.61
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Glass",
+     "material": "M_BP_Glass",
+     "family": "props",
+     "default_variant": "props"
+    }
+   ],
+   "note": "bars with a ring band and fanned lower bars"
+  },
+  {
+   "name": "SM_BP_Window_1p5_Box",
+   "fbx": "SM_BP_Window_1p5_Box.fbx",
+   "category": "window",
+   "triangles": 640,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -0.622,
+     -0.001
+    ],
+    "max": [
+     1.94,
+     0.002,
+     1.65
+    ]
+   },
+   "size_m": [
+    1.941,
+    0.624,
+    1.651
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 0.8,
+    "x_align": "bay",
+    "depth_m": 0.73
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "aluminium"
+    },
+    {
+     "slot": "Glass",
+     "material": "M_BP_Glass",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "projecting box grille with potted plants"
+  },
+  {
+   "name": "SM_BP_Window_1p8_Bars",
+   "fbx": "SM_BP_Window_1p8_Bars.fbx",
+   "category": "window",
+   "triangles": 418,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -0.5,
+     -0.002
+    ],
+    "max": [
+     2.241,
+     0.002,
+     1.65
+    ]
+   },
+   "size_m": [
+    2.242,
+    0.502,
+    1.652
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 0.8,
+    "x_align": "bay",
+    "depth_m": 0.61
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "slate"
+    },
+    {
+     "slot": "Glass",
+     "material": "M_BP_Glass",
+     "family": "props",
+     "default_variant": "props"
+    }
+   ],
+   "note": "wide living-room window"
+  },
+  {
+   "name": "SM_BP_Window_0p6_Louvre",
+   "fbx": "SM_BP_Window_0p6_Louvre.fbx",
+   "category": "window",
+   "triangles": 284,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -0.351,
+     -0.002
+    ],
+    "max": [
+     1.121,
+     0.002,
+     1.011
+    ]
+   },
+   "size_m": [
+    1.122,
+    0.353,
+    1.013
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 1.55,
+    "x_align": "free",
+    "depth_m": 0.41
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "toilet window, glass louvres"
+  },
+  {
+   "name": "SM_BP_Ventilator_Jali",
+   "fbx": "SM_BP_Ventilator_Jali.fbx",
+   "category": "window",
+   "triangles": 166,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.25,
+     -0.001
+    ],
+    "max": [
+     0.801,
+     0.002,
+     0.662
+    ]
+   },
+   "size_m": [
+    0.801,
+    0.252,
+    0.663
+   ],
+   "attach": {
+    "surface": "facade_any",
+    "z_ref": "storey",
+    "z_offset_m": 2.15,
+    "x_align": "free",
+    "depth_m": 0.27
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    }
+   ],
+   "note": "0.6 x 0.45 m precast jali ventilator with hood"
+  },
+  {
+   "name": "SM_BP_Chajja_3m",
+   "fbx": "SM_BP_Chajja_3m.fbx",
+   "category": "window",
+   "triangles": 16,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.0,
+     -0.601,
+     0.0
+    ],
+    "max": [
+     3.0,
+     0.001,
+     0.152
+    ]
+   },
+   "size_m": [
+    3.0,
+    0.602,
+    0.152
+   ],
+   "attach": {
+    "surface": "facade_any",
+    "z_ref": "storey",
+    "z_offset_m": 2.25,
+    "x_align": "chain",
+    "depth_m": 0.6
+   },
+   "material_slots": [
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    }
+   ],
+   "note": "continuous sunshade; chain end to end"
+  },
+  {
+   "name": "SM_BP_Balcony_Grille_3m",
+   "fbx": "SM_BP_Balcony_Grille_3m.fbx",
+   "category": "balcony",
+   "triangles": 1767,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.011,
+     -1.021,
+     -0.042
+    ],
+    "max": [
+     3.009,
+     0.002,
+     2.306
+    ]
+   },
+   "size_m": [
+    3.02,
+    1.023,
+    2.348
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": -0.125,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 1.02
+   },
+   "material_slots": [
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "green"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "1.0 m slab, MS railing, door behind"
+  },
+  {
+   "name": "SM_BP_Balcony_Parapet_3m",
+   "fbx": "SM_BP_Balcony_Parapet_3m.fbx",
+   "category": "balcony",
+   "triangles": 299,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.02,
+     -1.032,
+     -0.041
+    ],
+    "max": [
+     3.021,
+     0.002,
+     2.306
+    ]
+   },
+   "size_m": [
+    3.042,
+    1.034,
+    2.347
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": -0.125,
+    "x_align": "bay_start",
+    "bay_m": 3.0,
+    "depth_m": 1.03
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "paleyellow"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "solid parapet with a row of slot cut-outs"
+  },
+  {
+   "name": "SM_BP_Roof_Parapet_3m",
+   "fbx": "SM_BP_Roof_Parapet_3m.fbx",
+   "category": "roof",
+   "triangles": 24,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.0,
+     -0.031,
+     -0.052
+    ],
+    "max": [
+     3.001,
+     0.148,
+     0.97
+    ]
+   },
+   "size_m": [
+    3.002,
+    0.179,
+    1.022
+   ],
+   "attach": {
+    "surface": "roof_edge",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "chain",
+    "depth_m": -0.145
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    }
+   ],
+   "note": "0.9 m parapet; body INSIDE the wall line (+Y)"
+  },
+  {
+   "name": "SM_BP_Roof_Parapet_Jali_3m",
+   "fbx": "SM_BP_Roof_Parapet_Jali_3m.fbx",
+   "category": "roof",
+   "triangles": 140,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -0.031,
+     -0.051
+    ],
+    "max": [
+     3.001,
+     0.145,
+     0.969
+    ]
+   },
+   "size_m": [
+    3.002,
+    0.175,
+    1.021
+   ],
+   "attach": {
+    "surface": "roof_edge",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "chain",
+    "depth_m": -0.145
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    }
+   ],
+   "note": "parapet with a band of square openings"
+  },
+  {
+   "name": "SM_BP_Roof_Parapet_1m",
+   "fbx": "SM_BP_Roof_Parapet_1m.fbx",
+   "category": "roof",
+   "triangles": 24,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.001,
+     -0.032,
+     -0.052
+    ],
+    "max": [
+     1.001,
+     0.148,
+     0.971
+    ]
+   },
+   "size_m": [
+    1.002,
+    0.179,
+    1.023
+   ],
+   "attach": {
+    "surface": "roof_edge",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "chain",
+    "depth_m": -0.145
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    }
+   ],
+   "note": "filler; scale X up to +-15 % to close a run"
+  },
+  {
+   "name": "SM_BP_Roof_Tank_1000L",
+   "fbx": "SM_BP_Roof_Tank_1000L.fbx",
+   "category": "roof",
+   "triangles": 1076,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.041,
+     -1.402,
+     -0.002
+    ],
+    "max": [
+     1.28,
+     -0.01,
+     1.63
+    ]
+   },
+   "size_m": [
+    1.239,
+    1.393,
+    1.632
+   ],
+   "attach": {
+    "surface": "roof_free",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "footprint_m": [
+     1.3,
+     1.3
+    ]
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "1000 L black HDPE tank on brick piers"
+  },
+  {
+   "name": "SM_BP_Roof_Tank_500L_Stand",
+   "fbx": "SM_BP_Roof_Tank_500L_Stand.fbx",
+   "category": "roof",
+   "triangles": 1268,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.04,
+     -1.215,
+     0.0
+    ],
+    "max": [
+     1.06,
+     -0.01,
+     2.28
+    ]
+   },
+   "size_m": [
+    1.02,
+    1.205,
+    2.28
+   ],
+   "attach": {
+    "surface": "roof_free",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "footprint_m": [
+     1.08,
+     1.08
+    ]
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "500 L tank on a 1.2 m MS stand"
+  },
+  {
+   "name": "SM_BP_Roof_Mumty",
+   "fbx": "SM_BP_Roof_Mumty.fbx",
+   "category": "roof",
+   "triangles": 196,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.121,
+     -3.752,
+     -0.052
+    ],
+    "max": [
+     2.72,
+     0.123,
+     2.62
+    ]
+   },
+   "size_m": [
+    2.841,
+    3.874,
+    2.672
+   ],
+   "attach": {
+    "surface": "roof_free",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "footprint_m": [
+     2.6,
+     3.2
+    ]
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "staircase headroom block, steel door toward -Y"
+  },
+  {
+   "name": "SM_BP_Roof_Mumty_Tank",
+   "fbx": "SM_BP_Roof_Mumty_Tank.fbx",
+   "category": "roof",
+   "triangles": 1456,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.12,
+     -3.75,
+     -0.051
+    ],
+    "max": [
+     2.72,
+     0.121,
+     4.25
+    ]
+   },
+   "size_m": [
+    2.839,
+    3.871,
+    4.301
+   ],
+   "attach": {
+    "surface": "roof_free",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "footprint_m": [
+     2.6,
+     3.2
+    ]
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "skyblue"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "mumty with a tank on top and an MS ladder"
+  },
+  {
+   "name": "SM_BP_Roof_DishCluster",
+   "fbx": "SM_BP_Roof_DishCluster.fbx",
+   "category": "roof",
+   "triangles": 632,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.213,
+     -1.893,
+     -0.001
+    ],
+    "max": [
+     1.653,
+     0.145,
+     3.0
+    ]
+   },
+   "size_m": [
+    1.866,
+    2.038,
+    3.001
+   ],
+   "attach": {
+    "surface": "roof_free",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "footprint_m": [
+     1.4,
+     2.0
+    ]
+   },
+   "material_slots": [
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "GI mast, two dishes, old Yagi, cables"
+  },
+  {
+   "name": "SM_BP_Roof_Clothesline",
+   "fbx": "SM_BP_Roof_Clothesline.fbx",
+   "category": "roof",
+   "triangles": 280,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.05,
+     -0.474,
+     0.0
+    ],
+    "max": [
+     3.55,
+     -0.028,
+     1.85
+    ]
+   },
+   "size_m": [
+    3.6,
+    0.446,
+    1.85
+   ],
+   "attach": {
+    "surface": "roof_free",
+    "z_ref": "roof",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "footprint_m": [
+     3.5,
+     0.5
+    ]
+   },
+   "material_slots": [
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "two posts, two lines, clothes drying"
+  },
+  {
+   "name": "SM_BP_Wall_AC_Outdoor",
+   "fbx": "SM_BP_Wall_AC_Outdoor.fbx",
+   "category": "wall",
+   "triangles": 216,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.05,
+     -0.44,
+     -0.002
+    ],
+    "max": [
+     1.0,
+     0.012,
+     1.238
+    ]
+   },
+   "size_m": [
+    0.95,
+    0.452,
+    1.24
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 0.05,
+    "x_align": "free",
+    "depth_m": 0.44
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "split-AC condenser on brackets, pipe run, drain hose"
+  },
+  {
+   "name": "SM_BP_Wall_AC_Caged",
+   "fbx": "SM_BP_Wall_AC_Caged.fbx",
+   "category": "wall",
+   "triangles": 588,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.01,
+     -0.44,
+     -0.002
+    ],
+    "max": [
+     1.0,
+     0.012,
+     1.238
+    ]
+   },
+   "size_m": [
+    0.99,
+    0.452,
+    1.24
+   ],
+   "attach": {
+    "surface": "facade_any",
+    "z_ref": "storey",
+    "z_offset_m": 0.05,
+    "x_align": "free",
+    "depth_m": 0.44
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "aluminium"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "same unit inside an anti-theft MS cage"
+  },
+  {
+   "name": "SM_BP_Wall_Drainpipe_3p2m",
+   "fbx": "SM_BP_Wall_Drainpipe_3p2m.fbx",
+   "category": "wall",
+   "triangles": 104,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.006,
+     -0.146,
+     0.0
+    ],
+    "max": [
+     0.14,
+     0.0,
+     3.2
+    ]
+   },
+   "size_m": [
+    0.134,
+    0.146,
+    3.2
+   ],
+   "attach": {
+    "surface": "facade_any",
+    "z_ref": "storey",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "depth_m": 0.15
+   },
+   "material_slots": [
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "one storey of 110 mm PVC; stack per storey"
+  },
+  {
+   "name": "SM_BP_Wall_Drainpipe_Top",
+   "fbx": "SM_BP_Wall_Drainpipe_Top.fbx",
+   "category": "wall",
+   "triangles": 168,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.008,
+     -0.237,
+     0.0
+    ],
+    "max": [
+     0.154,
+     0.025,
+     0.825
+    ]
+   },
+   "size_m": [
+    0.162,
+    0.262,
+    0.825
+   ],
+   "attach": {
+    "surface": "facade_any",
+    "z_ref": "roof",
+    "z_offset_m": -0.74,
+    "x_align": "free",
+    "depth_m": 0.25
+   },
+   "material_slots": [
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "roof outlet with 45 degree offset; top is at the roof slab"
+  },
+  {
+   "name": "SM_BP_Wall_Drainpipe_Shoe",
+   "fbx": "SM_BP_Wall_Drainpipe_Shoe.fbx",
+   "category": "wall",
+   "triangles": 64,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.177,
+     -0.55,
+     0.002
+    ],
+    "max": [
+     0.323,
+     0.0,
+     0.6
+    ]
+   },
+   "size_m": [
+    0.5,
+    0.55,
+    0.598
+   ],
+   "attach": {
+    "surface": "facade_any",
+    "z_ref": "ground",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "depth_m": 0.55
+   },
+   "material_slots": [
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "bottom bend and splash stain"
+  },
+  {
+   "name": "SM_BP_Wall_MeterCluster",
+   "fbx": "SM_BP_Wall_MeterCluster.fbx",
+   "category": "wall",
+   "triangles": 294,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     0.0,
+     -0.17,
+     -0.005
+    ],
+    "max": [
+     1.086,
+     0.0,
+     1.9
+    ]
+   },
+   "size_m": [
+    1.086,
+    0.17,
+    1.905
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 1.3,
+    "x_align": "free",
+    "depth_m": 0.17
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "slate"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "three meters, MCBs, main switch, cables up"
+  },
+  {
+   "name": "SM_BP_Wall_Dish",
+   "fbx": "SM_BP_Wall_Dish.fbx",
+   "category": "wall",
+   "triangles": 254,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.15,
+     -0.689,
+     -0.002
+    ],
+    "max": [
+     0.45,
+     0.0,
+     0.796
+    ]
+   },
+   "size_m": [
+    0.6,
+    0.689,
+    0.798
+   ],
+   "attach": {
+    "surface": "facade_upper",
+    "z_ref": "storey",
+    "z_offset_m": 1.6,
+    "x_align": "free",
+    "depth_m": 0.7
+   },
+   "material_slots": [
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "0.6 m DTH dish on a wall bracket"
+  },
+  {
+   "name": "SM_BP_Entrance_Canopy",
+   "fbx": "SM_BP_Entrance_Canopy.fbx",
+   "category": "entrance",
+   "triangles": 94,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.0,
+     -0.82,
+     -0.001
+    ],
+    "max": [
+     1.6,
+     0.002,
+     2.441
+    ]
+   },
+   "size_m": [
+    1.6,
+    0.822,
+    2.443
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 0.45,
+    "x_align": "free",
+    "depth_m": 0.8
+   },
+   "material_slots": [
+    {
+     "slot": "Paint",
+     "material": "M_BP_Paint",
+     "family": "plaster",
+     "default_variant": "cream"
+    },
+    {
+     "slot": "Trim",
+     "material": "M_BP_Trim",
+     "family": "plaster",
+     "default_variant": "white"
+    },
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Props",
+     "material": "M_BP_Props",
+     "family": "props",
+     "default_variant": "props"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "door + RCC canopy; threshold at the plinth top (0.45 m)"
+  },
+  {
+   "name": "SM_BP_Entrance_Steps_Ramp",
+   "fbx": "SM_BP_Entrance_Steps_Ramp.fbx",
+   "category": "entrance",
+   "triangles": 120,
+   "triangle_budget": 2000,
+   "bounds_m": {
+    "min": [
+     -0.05,
+     -1.802,
+     -0.102
+    ],
+    "max": [
+     2.401,
+     0.001,
+     1.389
+    ]
+   },
+   "size_m": [
+    2.451,
+    1.803,
+    1.49
+   ],
+   "attach": {
+    "surface": "facade_ground",
+    "z_ref": "ground",
+    "z_offset_m": 0.0,
+    "x_align": "free",
+    "depth_m": 1.8
+   },
+   "material_slots": [
+    {
+     "slot": "Concrete",
+     "material": "M_BP_Concrete",
+     "family": "plaster",
+     "default_variant": "cement"
+    },
+    {
+     "slot": "Metal",
+     "material": "M_BP_Metal",
+     "family": "metal",
+     "default_variant": "black"
+    },
+    {
+     "slot": "Palette",
+     "material": "M_BP_Palette",
+     "family": "palette",
+     "default_variant": "palette"
+    }
+   ],
+   "note": "3 steps to a 0.45 m landing, two-wheeler ramp, hand rail"
+  }
+ ]
+}

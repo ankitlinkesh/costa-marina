@@ -1,0 +1,21 @@
+K length 635.9
+R length 308.2
+J_SIVA [('K+', 16.3), ('K-', 11.59), ('SIVA', 22.83)] ['straight', 6.0, 9.0]
+J_WALL [('K+', 22.14), ('K-', 21.23), ('WALL', 25.0)] ['straight', 12.0, 12.0]
+J_VARUNA [('R-', 17.75), ('VARUNA', 25.32), ('R+', 18.16)] [12.0, 14.0, 'straight']
+J_WALLW [('VHR', 20.71), ('W+', 19.74), ('ADAMS', 23.56), ('W-', 11.94)] [7.0, 4.0, 7.0, 7.0]
+J_RES2 [('W+', 10.74), ('RES2', 16.05), ('W-', 7.46)] [6.0, 6.0, 'straight']
+J_ADAMS_SIVA [('ADAMS', 30.89), ('S+', 23.94), ('S-', 2.27)] [6.0, 'straight', 6.0]
+J_RES1_SIVA [('RES1', 13.42), ('S+', 7.21), ('S-', 8.86)] [5.0, 'straight', 5.0]
+J_ADAMS_RES1 [('A-', 6.88), ('RES1', 8.9), ('A+', 8.02)] [5.0, 5.0, 'straight']
+J_RSPLIT [('R', 0.3), ('RSB', 0.3), ('RNB', 0.3)] ['straight', 'straight', 'straight']
+J_SW [('N-', 30.57), ('SL', 27.6), ('N+', 4.69)] [6.0, 9.0, 'straight']
+J_SE [('SL', 30.44), ('B-', 33.16), ('B+', 1.0)] [6.0, 'straight', 9.0]
+J_E [('B-', 9.85), ('SVC', 10.52), ('B+', 9.61)] [7.0, 7.0, 'straight']
+J_NW [('RNB', 2.42), ('RNE', 28.06), ('MW', 29.84)] ['straight', 6.0, 14.0]
+J_N [('RNE', 13.99), ('L9', 11.69), ('RN1', 12.06), ('ME', 14.73)] [6.0, 6.0, 9.0, 10.0]
+J_NE [('RSB', 1.0), ('RSN', 21.93), ('L9', 16.89)] [8.0, 4.0, 'straight']
+J_MS [('MW', 0.3), ('ME', 0.3), ('MU', 0.3)] ['straight', 'straight', 'straight']
+J_RNS [('RN1', 0.3), ('RSN', 0.3), ('RNO', 0.3)] ['straight', 'straight', 'straight']
+segments 32 medians 9 runs 26 crossings 14 marks 1217
+wrote C:\Users\Ankit Linkesh\projects\Project A\Game\Art\NapierMarina\data\03_roads\layout.json

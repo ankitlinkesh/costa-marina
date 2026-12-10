@@ -1,0 +1,28 @@
+[    1.4s] collections {'BR_Deck': 104, 'BR_Structure': 132, 'BR_Arches': 24, 'BR_Railings': 563, 'BR_Lights': 206} objects with GN instances: 0
+[    1.4s] BR_Deck 104 parts 66804 polys
+[    1.5s] BR_Structure 132 parts 7296 polys
+[    1.5s] BR_Arches 24 parts 58560 polys
+[    1.7s] BR_Railings 250 parts 197744 polys
+[    1.8s] BR_Lights 206 parts 12568 polys
+[    2.5s] probe 615.68 778.21 {'BR_Deck': [{'z': 3.343, 'material': 'M_BR_Asphalt'}, {'z': 3.285, 'material': 'M_BR_Concrete'}, {'z': 1.615, 'material': 'M_BR_Concrete'}]}
+[    3.5s] devices [('NVIDIA GeForce RTX 5070 Laptop GPU', 'CUDA', True), ('Intel Core Ultra 9 290HX Plus', 'CPU', False), ('NVIDIA GeForce RTX 5070 Laptop GPU', 'OPTIX', True), ('Intel(R) Graphics', 'ONEAPI', True)]
+[    3.6s] swatch cached M_BR_PaintedConcrete
+[    3.6s] swatch cached M_BR_Concrete
+[    3.6s] swatch cached M_BR_KerbPaint
+[    3.6s] swatch cached M_BR_Footpath
+[    3.6s] swatch cached M_BR_MedianSoil
+[    3.6s] swatch cached M_BR_Asphalt
+[    3.6s] swatch cached M_BR_Marking
+[    3.6s] swatch cached M_BR_SteelJoint
+[    3.7s] swatch cached M_BR_CastIron
+[    3.7s] SM_Structures_Deck_3_4 flipped 4031 down-facing faces
+[    3.8s] SM_Structures_Deck_4_4 flipped 1536 down-facing faces
+[    3.9s] BR_Deck -> 2 tiles
+[    3.9s] BR_Structure -> 2 tiles
+[    4.1s] BR_Arches -> 2 tiles
+[    4.7s] BR_Railings -> 2 tiles
+[    4.7s] swatch cached M_BR_PolePaint
+[    4.8s] BR_Lights -> 2 tiles
+[    4.8s] lamp heads BR_lightpole_ 14
+[    4.8s] SELFCHECK props=0 instances=0 lights=14
+[    4.8s] SELFCHECK meshes=10 per_collection={'BR_Deck': 2, 'BR_Structure': 2, 'BR_Arches': 2, 'BR_Railings': 2, 'BR_Lights': 2} materials=15 bakes=0 tris=699120 fallbacks=0 missing=[]

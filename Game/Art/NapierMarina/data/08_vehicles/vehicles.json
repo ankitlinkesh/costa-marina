@@ -1,0 +1,759 @@
+[
+ {
+  "key": "nexon",
+  "collection": "VH_nexon",
+  "class": "compact SUV",
+  "size_m": [
+   3.994,
+   1.985,
+   1.628
+  ],
+  "tris": 2991654,
+  "objects": 11,
+  "texture_count": 2,
+  "texture_max_px": 4000,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "wheelbrake.Ft.R",
+   "wheelbrake.Ft.L",
+   "wheelbrake.Bk.R",
+   "wheelbrake.Bk.L",
+   "wheel.Ft.R",
+   "wheel.Ft.L",
+   "wheel.Bk.R",
+   "wheel.Bk.L"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.493,
+    0.114
+   ],
+   [
+    -1,
+    1,
+    0.349,
+    0.081
+   ]
+  ],
+  "brand_likeness": "Tata Nexon",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 1.0077,
+  "source_file": "blendkit\\models\\tata-nexon_9cb4ab76-c25c-44d1-be88-ad8f3cd56c20\\tata-nexon_541b57c8-606c-4e06-9891-bd372ad2f4ca.blend",
+  "player_car": "best player-car candidate: Indian compact SUV, clean topology, 4 wheels + 4 brake parts as separate objects",
+  "source": "BlendKit",
+  "name": "Tata Nexon",
+  "author": "Nicky Reigns",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/9cb4ab76-c25c-44d1-be88-ad8f3cd56c20/",
+  "asset_base_id": "266af5fb-dbd5-40e7-94c6-f780c6158231",
+  "asset_id": "9cb4ab76-c25c-44d1-be88-ad8f3cd56c20",
+  "placed": {
+   "traffic": 77,
+   "parked_2w": 0,
+   "parked": 24
+  }
+ },
+ {
+  "key": "veloster",
+  "collection": "VH_veloster",
+  "class": "hatchback",
+  "size_m": [
+   4.22,
+   1.975,
+   1.389
+  ],
+  "tris": 316268,
+  "objects": 47,
+  "texture_count": 12,
+  "texture_max_px": 2240,
+  "wheels_separate_objects": false,
+  "wheel_objects": [],
+  "plates": [
+   [
+    1,
+    1,
+    0.32,
+    0.074
+   ],
+   [
+    -1,
+    1,
+    0.32,
+    0.074
+   ]
+  ],
+  "brand_likeness": "Hyundai Veloster",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 1.0662,
+  "source_file": "blendkit\\models\\hyundai-veloster_1191ea28-f659-4766-aa80-0b454d8dc382\\hyundai-veloster-sport-car_8a855e08-f851-46d4-af05-3155e5cd4905.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Hyundai veloster sport car",
+  "author": "AmJViZ ",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/1191ea28-f659-4766-aa80-0b454d8dc382/",
+  "asset_base_id": "1dcca4af-6e33-4225-8103-aee2ddf21cb1",
+  "asset_id": "1191ea28-f659-4766-aa80-0b454d8dc382",
+  "placed": {
+   "traffic": 85,
+   "parked_2w": 0,
+   "parked": 13
+  }
+ },
+ {
+  "key": "camry",
+  "collection": "VH_camry",
+  "class": "sedan",
+  "size_m": [
+   4.853,
+   2.068,
+   1.503
+  ],
+  "tris": 1115786,
+  "objects": 59,
+  "texture_count": 5,
+  "texture_max_px": 1024,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "wheel_disc.003",
+   "wheel_disc.002",
+   "wheel_disc.001",
+   "wheel_disc",
+   "tire.003",
+   "tire.002",
+   "tire.001",
+   "tire"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.34,
+    0.17
+   ],
+   [
+    -1,
+    2,
+    0.34,
+    0.17
+   ]
+  ],
+  "brand_likeness": "Toyota Camry",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 0.9307,
+  "source_file": "blendkit\\models\\nypd-toyota-camr_ada83a4f-e0dd-4442-a35e-fc813c5a2feb\\nypd-toyota-camry_853fde56-41c2-41f5-82e4-f0fc27bcc72a.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "NYPD Toyota Camry",
+  "author": "Suzanne studio",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/ada83a4f-e0dd-4442-a35e-fc813c5a2feb/",
+  "asset_base_id": "113a1553-9cbc-4d8a-a90c-3555a5da0e73",
+  "asset_id": "ada83a4f-e0dd-4442-a35e-fc813c5a2feb",
+  "placed": {
+   "traffic": 40,
+   "parked_2w": 0,
+   "parked": 13
+  }
+ },
+ {
+  "key": "taxi_escape",
+  "collection": "VH_taxi_escape",
+  "class": "taxi (compact SUV cab)",
+  "size_m": [
+   4.443,
+   2.038,
+   1.671
+  ],
+  "tris": 290417,
+  "objects": 89,
+  "texture_count": 10,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "Circle.009",
+   "Circle.005",
+   "Circle.004",
+   "Circle.003",
+   "Circle.002",
+   "Circle.001"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.322,
+    0.161
+   ],
+   [
+    -1,
+    2,
+    0.322,
+    0.161
+   ]
+  ],
+  "brand_likeness": "Ford Escape",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 1.0095,
+  "source_file": "blendkit\\models\\taxi_df0873dc-915c-4558-b222-11ee02f3ae3a\\taxi_09d1627e-e4f2-474a-a159-504fbe1be56e.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Taxi",
+  "author": "Suzanne studio",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/df0873dc-915c-4558-b222-11ee02f3ae3a/",
+  "asset_base_id": "222f3511-34c3-4dee-bf5d-298cc0091434",
+  "asset_id": "df0873dc-915c-4558-b222-11ee02f3ae3a",
+  "placed": {
+   "traffic": 43,
+   "parked_2w": 0,
+   "parked": 12
+  }
+ },
+ {
+  "key": "landcruiser",
+  "collection": "VH_landcruiser",
+  "class": "SUV",
+  "size_m": [
+   4.95,
+   2.266,
+   1.864
+  ],
+  "tris": 1312614,
+  "objects": 148,
+  "texture_count": 20,
+  "texture_max_px": 2048,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "Circle.011",
+   "Circle.010",
+   "Circle.008",
+   "Circle.007",
+   "Circle.006",
+   "Circle.005",
+   "Circle.004",
+   "Circle.003"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ],
+   [
+    -1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ]
+  ],
+  "brand_likeness": "Toyota Land Cruiser 200",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 1.0042,
+  "source_file": "blendkit\\models\\toyota-land-crui_d0acb569-d94c-480e-bf53-e254fa786d2b\\toyota-land-cruiser-200_9694f176-7816-447b-8954-17ad599dd786.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Toyota Land Cruiser 200",
+  "author": "Kentik khudosovtsev",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/d0acb569-d94c-480e-bf53-e254fa786d2b/",
+  "asset_base_id": "d3613434-6921-4062-b469-441363eba17d",
+  "asset_id": "d0acb569-d94c-480e-bf53-e254fa786d2b",
+  "placed": {
+   "traffic": 36,
+   "parked_2w": 0,
+   "parked": 3
+  }
+ },
+ {
+  "key": "volvo_s90",
+  "collection": "VH_volvo_s90",
+  "class": "sedan",
+  "size_m": [
+   4.96,
+   1.995,
+   1.422
+  ],
+  "tris": 1541044,
+  "objects": 137,
+  "texture_count": 82,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "Wheelhub RR",
+   "Wheelhub RL",
+   "Wheelhub FR",
+   "Wheelhub FL",
+   "Tire RR",
+   "Tire RL",
+   "Tire FR",
+   "Tire FL"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ],
+   [
+    -1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ]
+  ],
+  "brand_likeness": "Volvo S90",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 0.992,
+  "source_file": "blendkit\\models\\volvo-s90_088b3f09-9fd8-46a6-8cb3-de0828248e9e\\volvo-s90_d21f4514-fe98-4413-9263-4ec338776469.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Volvo S90",
+  "author": "Adam Wiese",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/088b3f09-9fd8-46a6-8cb3-de0828248e9e/",
+  "asset_base_id": "b501e06a-f9fa-47b3-a164-de6300c64ac9",
+  "asset_id": "088b3f09-9fd8-46a6-8cb3-de0828248e9e",
+  "placed": {
+   "traffic": 26,
+   "parked_2w": 0,
+   "parked": 6
+  }
+ },
+ {
+  "key": "sedan_generic",
+  "collection": "VH_sedan_generic",
+  "class": "sedan",
+  "size_m": [
+   4.75,
+   2.057,
+   1.482
+  ],
+  "tris": 2835382,
+  "objects": 466,
+  "texture_count": 38,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "rim.008",
+   "rim.007",
+   "rim.006",
+   "rim.005",
+   "rim.004",
+   "rim.003",
+   "rim.002",
+   "rim.001"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.286,
+    0.143
+   ],
+   [
+    -1,
+    2,
+    0.313,
+    0.157
+   ]
+  ],
+  "brand_likeness": null,
+  "brand_review": null,
+  "scale_applied": 0.8965,
+  "source_file": "blendkit\\models\\generic-sport-se_174f4548-4b18-43b3-adf3-367cd146d913\\generic-sport-sedan-2022-pl_8ad41730-8f3d-4581-88ab-b2627d640663.blend",
+  "player_car": "second candidate: unbranded design (no trademark issue), wheels separate, very heavy (2.8M tris)",
+  "source": "BlendKit",
+  "name": "Generic Sport Sedan 2022 PL",
+  "author": "Pierre-Louis Baril",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/174f4548-4b18-43b3-adf3-367cd146d913/",
+  "asset_base_id": "d3d94329-838b-46c3-9cc1-1e07c4c7b705",
+  "asset_id": "174f4548-4b18-43b3-adf3-367cd146d913",
+  "placed": {
+   "traffic": 48,
+   "parked_2w": 0,
+   "parked": 21
+  }
+ },
+ {
+  "key": "q3",
+  "collection": "VH_q3",
+  "class": "SUV",
+  "size_m": [
+   4.5,
+   2.068,
+   1.567
+  ],
+  "tris": 511058,
+  "objects": 24,
+  "texture_count": 2,
+  "texture_max_px": 2048,
+  "wheels_separate_objects": false,
+  "wheel_objects": [
+   "Circle.010",
+   "Circle.007"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.52,
+    0.12
+   ],
+   [
+    -1,
+    1,
+    0.427,
+    0.099
+   ]
+  ],
+  "brand_likeness": "Audi Q3 Sportback",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 1.0132,
+  "source_file": "blendkit\\models\\2020-audi-q3-spo_84e85e41-a719-4830-93fc-00e5e8d0262d\\2020-audi-q3-sportback_80be00c4-dc0e-4d90-bab0-1dbaee3e143f.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "2020 Audi Q3 Sportback",
+  "author": "cgi Moon",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/84e85e41-a719-4830-93fc-00e5e8d0262d/",
+  "asset_base_id": "b6b859bd-dc4b-4700-990e-0a95115cffca",
+  "asset_id": "84e85e41-a719-4830-93fc-00e5e8d0262d",
+  "placed": {
+   "traffic": 34,
+   "parked_2w": 0,
+   "parked": 9
+  }
+ },
+ {
+  "key": "pickup",
+  "collection": "VH_pickup",
+  "class": "pickup / goods carrier",
+  "size_m": [
+   5.3,
+   2.232,
+   1.853
+  ],
+  "tris": 2684897,
+  "objects": 380,
+  "texture_count": 82,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "Tire.003",
+   "Tire.002",
+   "Tire.001",
+   "Tire",
+   "Circle.008",
+   "Circle.007",
+   "Circle.006",
+   "Circle.005"
+  ],
+  "plates": [
+   [
+    1,
+    2,
+    0.294,
+    0.147
+   ],
+   [
+    -1,
+    2,
+    0.294,
+    0.147
+   ]
+  ],
+  "brand_likeness": null,
+  "brand_review": null,
+  "scale_applied": 0.9789,
+  "source_file": "blendkit\\models\\jotun-midsize-pi_0d40b8ff-5c74-4b1f-9723-2d680b8d0341\\jotun-midsize-pickup-truck-pl_35f28a8a-f607-4c11-b53a-8f62df340126.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Jotun Midsize Pickup Truck PL",
+  "author": "Pierre-Louis Baril",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/0d40b8ff-5c74-4b1f-9723-2d680b8d0341/",
+  "asset_base_id": "29d62e78-8db8-4d19-bb24-074fae2879c7",
+  "asset_id": "0d40b8ff-5c74-4b1f-9723-2d680b8d0341",
+  "placed": {
+   "traffic": 38,
+   "parked_2w": 0,
+   "parked": 9
+  }
+ },
+ {
+  "key": "jeep",
+  "collection": "VH_jeep",
+  "class": "classic jeep",
+  "size_m": [
+   3.85,
+   1.947,
+   1.897
+  ],
+  "tris": 933543,
+  "objects": 203,
+  "texture_count": 42,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "wheel_center.005",
+   "wheel_center.004",
+   "wheel_center.003",
+   "wheel_center.002",
+   "wheel_center.001",
+   "tire_body.005",
+   "tire_body.004",
+   "tire_body.003"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ],
+   [
+    -1,
+    1,
+    0.5,
+    0.115,
+    "auto"
+   ]
+  ],
+  "brand_likeness": "Willys MB likeness",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 0.8757,
+  "source_file": "blendkit\\models\\military-jeep_ed105ef9-1225-4f24-bd71-9947197e2a8d\\military-jeep_793ebd32-111d-442d-ae4c-6dd44c2a193f.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Military Jeep",
+  "author": "Adeel afzal",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/ed105ef9-1225-4f24-bd71-9947197e2a8d/",
+  "asset_base_id": "64f4b558-8ee7-4084-88e8-daeef765774e",
+  "asset_id": "ed105ef9-1225-4f24-bd71-9947197e2a8d",
+  "placed": {
+   "traffic": 16,
+   "parked_2w": 0,
+   "parked": 0
+  }
+ },
+ {
+  "key": "hatch_old",
+  "collection": "VH_hatch_old",
+  "class": "old hatchback",
+  "size_m": [
+   3.52,
+   1.672,
+   1.728
+  ],
+  "tris": 1581609,
+  "objects": 237,
+  "texture_count": 2,
+  "texture_max_px": 2000,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "Circle.016",
+   "Circle.014",
+   "Circle.012",
+   "Circle.011",
+   "Circle.010",
+   "Circle.009",
+   "Circle.008",
+   "Circle.007"
+  ],
+  "plates": [
+   [
+    1,
+    1,
+    0.376,
+    0.087
+   ],
+   [
+    -1,
+    1,
+    0.339,
+    0.078
+   ]
+  ],
+  "brand_likeness": "Renault 5",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 0.8411,
+  "source_file": "blendkit\\models\\renault-5_47828c79-8a32-4a65-871a-d982e1c427fd\\renault-5_81938925-c2c9-4ca5-8abc-04e0751057cf.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Renault 5",
+  "author": "diaverx miky",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/47828c79-8a32-4a65-871a-d982e1c427fd/",
+  "asset_base_id": "c92c4d1a-02b6-49c2-85f2-00c43497e6fa",
+  "asset_id": "47828c79-8a32-4a65-871a-d982e1c427fd",
+  "placed": {
+   "traffic": 13,
+   "parked_2w": 0,
+   "parked": 2
+  }
+ },
+ {
+  "key": "covered_car",
+  "collection": "VH_covered_car",
+  "class": "parked car under cover",
+  "size_m": [
+   4.38,
+   1.789,
+   1.411
+  ],
+  "tris": 12592,
+  "objects": 5,
+  "texture_count": 4,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "covered_car_wheel_01",
+   "covered_car_wheel_02",
+   "covered_car_wheel_03",
+   "covered_car_wheel_04"
+  ],
+  "plates": [],
+  "brand_likeness": null,
+  "brand_review": null,
+  "scale_applied": 1.0,
+  "source_file": "assets\\polyhaven\\covered_car\\covered_car_4k.blend",
+  "player_car": null,
+  "source": "Poly Haven",
+  "name": "Covered Car",
+  "licence": "CC0",
+  "url": "https://polyhaven.com/a/covered_car",
+  "asset_id": "covered_car",
+  "placed": {
+   "traffic": 0,
+   "parked_2w": 0,
+   "parked": 6
+  }
+ },
+ {
+  "key": "moto_gd110",
+  "collection": "VH_moto_gd110",
+  "class": "motorcycle (commuter)",
+  "size_m": [
+   1.98,
+   0.709,
+   1.139
+  ],
+  "tris": 27080,
+  "objects": 1,
+  "texture_count": 4,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": false,
+  "wheel_objects": [],
+  "plates": [],
+  "brand_likeness": "Suzuki GD 110 (photoscan, tank lettering in the texture)",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 0.7771,
+  "source_file": "blendkit\\models\\suzuki-gd-110_6b631bd7-459d-466e-afc2-537607af2917\\suzuki-gd-110_3cbd9fbd-281c-4628-b4f6-e9aad94176a9.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Suzuki GD 110",
+  "author": "REAL SCANS",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/6b631bd7-459d-466e-afc2-537607af2917/",
+  "asset_base_id": "138473a4-c09a-437f-969f-2a0d471e5334",
+  "asset_id": "6b631bd7-459d-466e-afc2-537607af2917",
+  "placed": {
+   "traffic": 0,
+   "parked_2w": 61,
+   "parked": 0
+  }
+ },
+ {
+  "key": "moto_classic",
+  "collection": "VH_moto_classic",
+  "class": "motorcycle (classic commuter)",
+  "size_m": [
+   2.0,
+   0.846,
+   1.077
+  ],
+  "tris": 699204,
+  "objects": 103,
+  "texture_count": 19,
+  "texture_max_px": 4096,
+  "wheels_separate_objects": false,
+  "wheel_objects": [
+   "Circle.005",
+   "Circle.001",
+   "Circle"
+  ],
+  "plates": [],
+  "brand_likeness": null,
+  "brand_review": null,
+  "scale_applied": 0.8221,
+  "source_file": "blendkit\\models\\motor-bike_e1bddb9f-78d4-4c3e-b427-3c04ba47dcf2\\motor-bike_aa64ed73-6720-429b-b979-096b062edbc1.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Motor Bike",
+  "author": "Adeel afzal",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/e1bddb9f-78d4-4c3e-b427-3c04ba47dcf2/",
+  "asset_base_id": "b2ae0375-fa27-4a27-a87a-a41b068404e0",
+  "asset_id": "e1bddb9f-78d4-4c3e-b427-3c04ba47dcf2",
+  "placed": {
+   "traffic": 0,
+   "parked_2w": 57,
+   "parked": 0
+  }
+ },
+ {
+  "key": "scooter_vespa",
+  "collection": "VH_scooter_vespa",
+  "class": "scooter (classic)",
+  "size_m": [
+   1.77,
+   0.823,
+   1.068
+  ],
+  "tris": 934089,
+  "objects": 75,
+  "texture_count": 10,
+  "texture_max_px": 2048,
+  "wheels_separate_objects": true,
+  "wheel_objects": [
+   "wheel_front_disc.001",
+   "wheel_front_disc",
+   "wheel_front_cap.004",
+   "wheel_front_cap.002",
+   "tire.002",
+   "tire",
+   "front_wheel_caps.001",
+   "front_wheel_caps"
+  ],
+  "plates": [],
+  "brand_likeness": "Vespa 125 GTR",
+  "brand_review": "real-brand likeness: needs review before release",
+  "scale_applied": 1.014,
+  "source_file": "blendkit\\models\\piaggio-vespa-12_73ac8bf6-c4bf-4314-acd5-dc448b769c79\\piaggio-vespa-125-gtr-1974-scooter_cdc833c9-8125-48c0-8239-6e23b3099b1f.blend",
+  "player_car": null,
+  "source": "BlendKit",
+  "name": "Piaggio VESPA 125 GTR (1974) scooter",
+  "author": "Mesk911 ",
+  "licence": "BlendKit Royalty Free",
+  "url": "https://www.blendkit.com/asset-gallery-detail/73ac8bf6-c4bf-4314-acd5-dc448b769c79/",
+  "asset_base_id": "0281b953-76d9-4b75-a239-957492987f29",
+  "asset_id": "73ac8bf6-c4bf-4314-acd5-dc448b769c79",
+  "placed": {
+   "traffic": 0,
+   "parked_2w": 62,
+   "parked": 0
+  }
+ }
+]

@@ -1,0 +1,16 @@
+2026-12-06 11:00 r1 CAM_wm_a_overview 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 461s
+2026-12-06 11:02 r1 CAM_wm_b_road_approach 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 126s
+2026-12-06 11:04 r1 CAM_wm_c_front_eye 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 133s
+2026-12-06 11:07 r1 CAM_wm_d_pedestal 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 166s
+2026-12-06 11:09 r1 CAM_wm_e_capital 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 97s
+2026-12-06 11:11 r1 CAM_wm_f_wing_pier 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 163s
+2026-12-06 11:15 r1 CAM_wm_g_side_tamil 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 212s
+2026-12-06 11:47 r1 CAM_sh_a_overview 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 194s
+2026-12-06 11:51 r1 CAM_sh_b_road_eye 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 267s
+2026-12-06 11:55 r1 CAM_sh_c_south_end 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 236s
+2026-12-06 12:00 r1 CAM_sh_d_arcade 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 264s
+2026-12-06 12:02 r1 CAM_sh_e_tower_top 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 162s
+2026-12-06 12:05 r1 CAM_cp_a_overview 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 145s
+2026-12-06 12:08 r1 CAM_cp_b_kalas_street 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 157s
+2026-12-06 12:09 r1 CAM_cp_c_gateway 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 84s
+2026-12-06 12:10 r1 CAM_cp_d_verandah_close 1920x1080 samples=192 device=[OPTIX: NVIDIA GeForce RTX 5070 Laptop GPU] 91s
