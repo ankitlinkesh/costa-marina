@@ -5,6 +5,18 @@
 Costa Marina is an open-world driving game set in real Chennai, built in Unreal Engine 5.8 from OpenStreetMap data.
 The first playable area is the Napier Bridge to Marina Beach slice: real roads and landmarks, hand-designed look, day/night cycle, wind and grass.
 
+![Napier Bridge at 11:00](docs/media/napier_bridge_day.jpg)
+
+## Screenshots
+
+| | |
+|---|---|
+| ![Marina promenade](docs/media/marina_promenade.jpg) Marina promenade | ![Street by the War Memorial](docs/media/war_memorial_street.jpg) Street by the War Memorial |
+| ![Grass on the Sivananda Salai lawn](docs/media/sivananda_lawn_grass.jpg) Sivananda Salai lawn | ![Marina Beach](docs/media/marina_beach.jpg) Marina Beach |
+| ![Shops by day](docs/media/shops_day.jpg) Shops, 11:00 | ![Shops at night](docs/media/shops_night.jpg) Shops, 20:00 |
+| ![Napier Bridge at night](docs/media/napier_bridge_night.jpg) Napier Bridge, 20:00 | |
+
+All screenshots are in-engine captures from Unreal Engine 5.8 (Lumen, Nanite).
 > Internal code and the Unreal project still use the working name `ProjectA` (`Game/ProjectA.uproject`).
 
 ## What this repository contains
