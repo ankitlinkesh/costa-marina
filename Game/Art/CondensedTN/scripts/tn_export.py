@@ -65,8 +65,21 @@ def posts(centre, half, z0, z1):
 
 # ---------------------------------------------------------------- ground stays under every carriageway
 near = np.zeros((N // K, N // K), bool)
-for r in D["roads"]:
+for k, r in enumerate(D["roads"]):
     r["p"], r["bridge"] = np.array(r["p"]), np.array(r["bridge"], bool)
+    p = r["p"]
+    r["own"] = np.ones(len(p), bool)                 # False where an earlier road's carriageway carries this one: a second surface there is a step
+    along = np.r_[0, np.cumsum(np.hypot(*np.diff(p[:, :2], axis=0).T))]
+    for q in D["roads"][:k]:
+        near_q = [((q["p"][:, :2] - a) ** 2).sum(1) for a in p[:, :2]]
+        j = np.array([int(a.argmin()) for a in near_q])
+        d = np.sqrt([a.min() for a in near_q])
+        for run in np.split(np.arange(len(p)), np.flatnonzero(np.diff(d < 6)) + 1):
+            if d[run[0]] < 6:                        # a junction: level with the earlier road at its edge, own height again 30 m further
+                w = np.clip((q["half_width"] + 34 - d) / 30, 0, 1) * (abs(along - along[run[d[run].argmin()]]) < 90)
+                w = w * w * (3 - 2 * w)
+                p[:, 2] += (q["p"][j, 2] - p[:, 2]) * w
+                r["own"] &= ~((d < q["half_width"] - .3) & (w > 0))
     p, h = r["p"], r["half_width"]
     n = frame(p)
     for o in np.arange(-h - 20, h + 21, 4):
@@ -75,25 +88,25 @@ for r in D["roads"]:
     u = np.linspace(0, len(p) - 1, len(p) * 4)
     q, m = np.stack([np.interp(u, np.arange(len(p)), p[:, k]) for k in range(3)], 1), n[np.round(u).astype(int)]
     land = ~r["bridge"][np.round(u).astype(int)]
-    for o in np.linspace(-h - .8, h + .8, 14):
+    for o in np.linspace(-h - 2.2, h + 2.2, 18):
         j, i = np.round((q[land, :2] + m[land] * o) / STEP).astype(int).clip(0, N - 1).T
         np.minimum.at(Z, (i, j), q[land, 2] - 0.12)
 
 # ---------------------------------------------------------------- roads
 for r in D["roads"]:
-    p, h, kind, bridge = r["p"], r["half_width"], r["kind"], r["bridge"]
+    p, h, kind, bridge, own = r["p"], r["half_width"], r["kind"], r["bridge"], r["own"]
     n, s = frame(p), np.r_[0, np.cumsum(np.hypot(*np.diff(p[:, :2], axis=0).T))]
     trail = kind == "trail"
     body, colour = ("Trail", COL["dirt"]) if trail else ("Roads", COL["asphalt"])
-    add(body, *ribbon(p, n, -h, .10, h, .10), colour)
+    add(body, *ribbon(p, n, -h, .10, h, .10, own), colour)
     for e in (-1, 1):                                # shoulder down to the ground
-        a = ((h, .10), (h + 1.0, -.25)) if e > 0 else ((-h - 1.0, -.25), (-h, .10))
-        add(body, *ribbon(p, n, *a[0], *a[1], ~bridge), COL["dirt"])
+        a = ((h, .10), (h + 1.2, -.45)) if e > 0 else ((-h - 1.2, -.45), (-h, .10))
+        add(body, *ribbon(p, n, *a[0], *a[1], ~bridge & own), COL["dirt"])
     if trail:
         continue
     for e in (-1, 1):
-        add("Marks", *ribbon(p, n, e * (h - .35) - .06, .125, e * (h - .35) + .06, .125), COL["white"])
-    add("Marks", *ribbon(p, n, -.06, .125, .06, .125, (s % 9) < 5), COL["yellow" if kind in ("ghat", "hill") else "white"])
+        add("Marks", *ribbon(p, n, e * (h - .35) - .06, .125, e * (h - .35) + .06, .125, own), COL["white"])
+    add("Marks", *ribbon(p, n, -.06, .125, .06, .125, own & ((s % 9) < 5)), COL["yellow" if kind in ("ghat", "hill") else "white"])
     for e in (-1, 1):                                # crash barrier where the ground falls away, and along bridges
         o = (p[:, :2] + n * e * (h + 5)) / STEP
         g = Z[np.round(o[:, 1]).astype(int).clip(0, N - 1), np.round(o[:, 0]).astype(int).clip(0, N - 1)]
@@ -228,3 +241,12 @@ for m in man:
     s[0] += 1; s[1] += m["tris"]
 print("pieces {kind: [files, triangles]}", sums, "| fine cells %.0f%%" % (fine.mean() * 100))
 assert worst < 0, "ground pokes through a road"
+step = 0                                             # the edge a wheel meets when it crosses from an earlier road onto a joining one
+for k, r in enumerate(D["roads"]):
+    for i in np.flatnonzero(np.diff(r["own"].astype(int))):
+        d = min((((q["p"][:, :2] - r["p"][i, :2]) ** 2).sum(1).min(), q["name"], q) for q in D["roads"][:k])[2]["p"]
+        s = abs(r["p"][i, 2] - d[((d[:, :2] - r["p"][i, :2]) ** 2).sum(1).argmin(), 2])
+        if s > .03:
+            print("junction step %.3f m:" % s, r["name"], r["p"][i].round(1))
+        step = max(step, s / (3 if r["kind"] == "trail" else 1))       # a dirt trail may have a 9 cm lip
+assert step < .03, "step at a junction"

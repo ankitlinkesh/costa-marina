@@ -15,8 +15,12 @@ import numpy as np
 from mathutils import Vector
 
 HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import tn_farm  # noqa: E402
 ROOT = os.path.normpath(os.path.join(HERE, "..", "..", "..", ".."))
 GEN = os.path.join(ROOT, "Data", "Generated", "condensed_tn")
+if os.path.isdir(GEN + "_kolli"):                                     # stage 2, when tn_kolli.py has been run
+    GEN += "_kolli"
 NM = os.path.join(ROOT, "Game", "Art", "NapierMarina")
 argv = sys.argv[sys.argv.index("--") + 1:]
 opt = {"--res": "1280x720", "--samples": "40"}
@@ -30,11 +34,14 @@ TAG, WANT = argv[0], argv[1:]
 Z = np.load(os.path.join(GEN, "height.npy"))
 COV = np.load(os.path.join(GEN, "landcover.npy"))
 D = json.load(open(os.path.join(GEN, "roads.json")))
+PADDY = np.load(os.path.join(GEN, "paddy.npy")) if GEN.endswith("_kolli") else np.zeros_like(COV)
 STEP, SIZE, COVER = D["step_m"], D["size_m"], D["cover"]
 ID = {k: i for i, k in enumerate(COVER)}
 ROADS = {r["name"]: dict(r, p=np.array(r["p"]), bridge=np.array(r["bridge"], bool)) for r in D["roads"]}
 PAL = np.array([[.30, .27, .12], [.10, .20, .18], [.55, .45, .28], [.07, .075, .028], [.17, .15, .125], [.11, .14, .035], [.16, .24, .05],
                 [.42, .12, .045], [.05, .10, .04], [.26, .24, .22], [.10, .12, .09]])
+FARM = json.load(open(os.path.join(GEN, "farms.json"))) if GEN.endswith("_kolli") else dict(streams=[], paths=[], huts=[], palms=[], bananas=[])
+CROP = np.array([[0, 0, 0], [.085, .115, .03], [.07, .065, .04], [.20, .27, .05], [.10, .17, .03], [.42, .29, .07]])     # see tn_kolli.py
 rng = np.random.default_rng(7)
 
 
@@ -55,6 +62,9 @@ def near_road():
     n = SIZE // 4 + 1
     d = np.full((n, n), 99.0, np.float32)
     P = np.vstack([np.c_[r["p"][:, :2], np.full(len(r["p"]), r["half_width"])] for r in ROADS.values()])
+    for q, extra in [(q, 0.3) for q in FARM["paths"]] + [(q, 1.0) for q in FARM["streams"]]:       # plants keep off these too
+        P = np.vstack([P, np.c_[np.array(q["p"])[:, :2], np.ones(len(q["p"])) * q["half_width"] + extra]])
+    P = np.vstack([P] + [[[q["x"], q["y"], 6.5]] for q in FARM["huts"]])
     for di in range(-9, 10):
         for dj in range(-9, 10):
             i, j = (P[:, 1] / 4).round().astype(int) + di, (P[:, 0] / 4).round().astype(int) + dj
@@ -210,6 +220,8 @@ def grid(name, x0, x1, y0, y1, k, hole=None, drop=0.0):
     c = PAL[COV[np.ix_(i, j)]]
     for _ in range(2):                                               # soften the borders between covers
         c = (c + np.roll(c, 1, 0) + np.roll(c, -1, 0) + np.roll(c, 1, 1) + np.roll(c, -1, 1)) / 5
+    q = PADDY[np.ix_(i, j)]
+    c = np.where((q > 0)[..., None], CROP[q], c)
     n, m = len(i), len(j)
     a = (np.arange(n - 1)[:, None] * m + np.arange(m - 1)).ravel()
     f = np.c_[a, a + 1, a + m + 1, a + m]
@@ -294,6 +306,12 @@ def build_roads():
 
 
 build_roads()
+wet = [PADDY[a:PADDY.shape[0] - 1 + a, b:PADDY.shape[1] - 1 + b] == 2 for a in (0, 1) for b in (0, 1)]
+i, j = np.nonzero(wet[0] | wet[1] | wet[2] | wet[3])                 # water in the flooded fields; its edge runs into the bund
+if len(i):
+    lv = np.max([np.where(PADDY[i + a, j + b] == 2, Z[i + a, j + b], -99) for a in (0, 1) for b in (0, 1)], axis=0) + 0.08
+    v = np.stack([np.c_[(j + b) * STEP, (i + a) * STEP, lv] for a, b in ((0, 0), (0, 1), (1, 1), (1, 0))], 1).reshape(-1, 3)
+    mesh("paddy_water", v, np.arange(len(v)).reshape(-1, 4), plain("paddy_water", (.05, .06, .045), 0.03))
 rv = np.array(D["river"]["p"])
 hw = np.array(D["river"]["half_width"])[:, None] + 3
 rn = frame(rv)
@@ -303,6 +321,50 @@ v[0::2], v[1::2] = np.c_[rv + rn * hw, lv], np.c_[rv - rn * hw, lv]
 i = np.arange(len(rv) - 1)
 mesh("river", v, np.c_[i * 2, i * 2 + 1, i * 2 + 3, i * 2 + 2], M["water"], True)
 mesh("sea", [(-300000, -300000, 0), (300000, -300000, 0), (300000, 300000, 0), (-300000, 300000, 0)], [(0, 1, 2, 3)], M["sea"])
+
+
+# ------------------------------------------------------------------ hamlets
+def model(name, parts, mats):
+    """one object from a tn_farm model"""
+    obs = [mesh(name + "_" + k, v, f, mats[k], k in ("frond", "banana", "trunk", "stem", "nut")) for k, (v, f) in parts.items()]
+    with bpy.context.temp_override(active_object=obs[0], object=obs[0], selected_objects=obs, selected_editable_objects=obs):
+        bpy.ops.object.join()
+    obs[0].name = name
+    return obs[0]
+
+
+PALMS = BANANAS = []
+if FARM["huts"]:
+    base = dict(plinth=plain("plinth", (.23, .20, .17), .9, noise=.2), wood=plain("hwood", (.12, .065, .035), .7, noise=.25), tile=plain("tile", (.27, .055, .02), .85, noise=.3),
+                dark=plain("dark", (.012, .012, .014), .3), clay=plain("clay", (.40, .16, .07), .7), trunk=plain("trunk", (.22, .19, .15), .9, noise=.3),
+                stalk=plain("stalk", (.22, .25, .06), .6), frond=plain("frond", (.045, .085, .014), .5, noise=.2), nut=plain("nut", (.16, .20, .04), .5),
+                stem=plain("stem", (.20, .24, .08), .6, noise=.25), banana=plain("banana", (.085, .17, .025), .45, noise=.2))
+    houses = []
+    for i, (wall, band, paint) in enumerate(tn_farm.STYLES):
+        houses.append(model(f"house{i}", tn_farm.house(i), dict(base, wall=plain(f"wall{i}", wall, .9, noise=.07), band=plain(f"band{i}", band, .8, noise=.1), paint=plain(f"paint{i}", paint, .5))))
+    for q in FARM["huts"]:
+        o = bpy.data.objects.new("hut", houses[q["style"]].data)
+        o.location, o.rotation_euler = (q["x"], q["y"], q["z"]), (0, 0, math.radians(q["face_deg"]))
+        sc.collection.objects.link(o)
+    PALMS, BANANAS = [model(f"palm{i}", tn_farm.palm(i), base) for i in range(3)], [model(f"banana{i}", tn_farm.banana(i), base) for i in range(3)]
+    for o in houses + PALMS + BANANAS:
+        sc.collection.objects.unlink(o)                              # kept only to be copied
+    parts = []
+    for q in FARM["paths"]:
+        p = np.array(q["p"])
+        n, h = frame(p), q["half_width"] * (1 + .18 * np.sin(np.arange(len(p)) / 3.1) + .1 * np.sin(np.arange(len(p)) / 1.3))
+        e = np.linspace(-1, 1, 5)
+        xy = p[:, None] + n[:, None] * (h[:, None] * e)[..., None]
+        z = at(xy[..., 0], xy[..., 1]) + np.array([-.06, .05, .03, .05, -.06])
+        a = (np.arange(len(p) - 1)[:, None] * 5 + np.arange(4)).ravel()
+        parts.append((np.concatenate([xy, z[..., None]], -1).reshape(-1, 3), np.c_[a, a + 1, a + 6, a + 5][:, ::-1]))
+    mesh("farm_paths", *join(parts), plain("path", (.2, .1, .05), .95, noise=.2, image=tex("park_dirt"), scale=2.5), True)
+    parts = []
+    for q in FARM["streams"]:
+        p = np.array(q["p"])
+        h = np.array(q["half_width"])[:, None] + .5
+        parts.append(strip(np.c_[p[:, :2], p[:, 2]], frame(p) * h, -1, 1, 0))
+    mesh("streams", *join(parts), M["water"], True)
 
 
 # ------------------------------------------------------------------ plants
@@ -345,6 +407,8 @@ TREES = plant("jacaranda_tree", "2k", lod1) + plant("tree_small_02", "2k", lod1)
 HEIGHT = [13, 11, 10]
 big = lambda obs, n: sorted((o for o in obs if len(o.data.polygons) < 60000), key=lambda o: -o.dimensions.z)[:n]
 UNDER = [o for k in ("shrub_02",) for o in big(plant(k, "2k", lambda n: "LOD1" in n), 1)] + big(plant("fern_02", "1k", lambda n: True), 2)
+ROCKS = big(plant("rock_moss_set_01", "1k", lambda n: True), 6) if FARM["huts"] else []
+print("rocks", [(o.name, len(o.data.polygons), [round(v, 2) for v in o.dimensions]) for o in ROCKS], flush=True)
 GRASS = big(plant("grass_medium_01", "1k", lambda n: "LOD1" in n and "geonodes" not in n), 5)
 print("plants", [(o.name, len(o.data.polygons), [round(x, 1) for x in o.dimensions]) for o in TREES + UNDER + GRASS], flush=True)
 
@@ -435,10 +499,31 @@ def plants(eye, tgt, lens, open_m):
     x, y = x[k], y[k]
     which = rng.integers(0, len(UNDER), len(x))
     scatter("under", UNDER, np.c_[x, y, at(x, y) - .05], which, rng.uniform(.6, 1.3, len(x)), GREEN[rng.integers(0, 5, len(x))] * rng.uniform(.8, 1.4, (len(x), 1)))
+    x, y = jitter_grid(eye[0] - 140, eye[0] + 140, eye[1] - 140, eye[1] + 140, .34)      # rice plants
+    q = PADDY[np.clip((y / STEP).round().astype(int), 0, PADDY.shape[0] - 1), np.clip((x / STEP).round().astype(int), 0, PADDY.shape[1] - 1)]
+    k = (q > 1) & seen(x, y, 4) & (rng.random(len(x)) < np.array([0, 0, .35, 1, 1, 1])[q])
+    x, y, q = x[k], y[k], q[k]
+    scatter("rice", GRASS[:2], np.c_[x, y, at(x, y) - .02], rng.integers(0, 2, len(x)), np.array([0, 0, 1.0, 1.7, 2.6, 2.6])[q] * rng.uniform(.8, 1.2, len(x)),
+            np.array([[0] * 3, [0] * 3, [.22, .34, .06], [.26, .38, .06], [.15, .27, .04], [.55, .40, .10]])[q] * rng.uniform(.85, 1.15, (len(x), 1)))
+    for key, kinds in (("palms", PALMS), ("bananas", BANANAS)):
+        q = np.array(FARM[key])
+        if len(q):
+            scatter(key, kinds, q, rng.integers(0, 3, len(q)), rng.uniform(.85, 1.15, len(q)), np.ones((len(q), 3)))
+    if ROCKS:                                                         # stones in and beside the streams
+        for q in FARM["streams"]:
+            p = np.array(q["p"])
+            p = p[np.hypot(p[:, 0] - eye[0], p[:, 1] - eye[1]) < 400]
+            if len(p):
+                i = rng.integers(0, len(p), len(p) * 5)
+                o = p[i, :2] + rng.normal(0, 1.7, (len(i), 2))
+                big_ = np.array([max(k.dimensions) / k.scale.x for k in ROCKS])
+                which = rng.integers(0, len(ROCKS), len(i))
+                scatter("stones", ROCKS, np.c_[o, at(o[:, 0], o[:, 1]) - .05], which, rng.lognormal(-.35, .5, len(i)).clip(.3, 2.2) / big_[which], np.ones((len(i), 3)))
     ng = 0
     if GRASS:
         x, y = jitter_grid(eye[0] - 60, eye[0] + 60, eye[1] - 60, eye[1] + 60, .24)
-        k = seen(x, y, 4) & (clear_of_road(x, y) > .9) & np.isin(cover_at(x, y), [ID["forest"], ID["tea"], ID["plain"]])
+        bank = PADDY[np.clip((y / STEP).round().astype(int), 0, PADDY.shape[0] - 1), np.clip((x / STEP).round().astype(int), 0, PADDY.shape[1] - 1)] == 1
+        k = seen(x, y, 4) & (clear_of_road(x, y) > .9) & (np.isin(cover_at(x, y), [ID["forest"], ID["tea"], ID["plain"]]) | bank & (rng.random(len(x)) < .7))
         x, y = x[k], y[k]
         dry = (np.sin(x / 9) + np.sin(y / 7 + 1) + rng.normal(0, .5, len(x)) > .6)[:, None]
         scatter("grass", GRASS, np.c_[x, y, at(x, y) - .02], rng.integers(0, len(GRASS), len(x)), rng.uniform(1.2, 2.8, len(x)),
@@ -465,6 +550,14 @@ CAMS = {
     "world": ((12600, -2600, 3300), (5000, 6300, 100), 30, (200, 32), 0),
     "pamban": ((9720, 2560, 24), (10500, 2660, 2), 26, (215, 18), 0),
     "tea": (*road_eye("Hill crest road", .97, 2.2, -30), 26, (240, 22), 0),
+    "paddy_above": (g(760, 4660, 62), g(430, 4890, 0), 26, (235, 24), 0),
+    "paddy_road": (g(672, 4905, 3.2), g(420, 4850, -2), 24, (330, 22), 60),
+    "paddy_field": (g(330, 4720, 2.0), g(480, 4900, 3), 24, (290, 14), 0),
+    "hamlet": (g(671, 5165, 1.8), g(681, 5186, 1.7), 24, (205, 34), 0),
+    "yard": (g(676, 5204, 1.8), g(694, 5213, 1.6), 22, (195, 32), 0),
+    "hamlet_above": (g(610, 5090, 34), g(672, 5225, 0), 28, (225, 28), 0),
+    "farm_path": (g(598, 5092, 2.2), g(672, 5190, 3), 26, (240, 24), 0),
+    "stream": (g(394, 4462, 1.6), g(352, 4506, -.5), 24, (200, 40), 30),
     "forest_trail": (*road_eye("Northern ridge trail", .30, 2.0, 12, 1.2, 0.3), 24, (230, 34), 0),
     "dunes": (*road_eye("Dune trail", .42, 2.6, 18, 1.5), 24, (250, 18), 0),
 }
