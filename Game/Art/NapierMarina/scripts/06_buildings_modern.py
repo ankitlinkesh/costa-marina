@@ -25,9 +25,9 @@ MAIN = ("WALL", "ADAMS", "SIVA", "MW")               # shopping streets wide eno
 
 
 class Modern:
-    def __init__(self, L, MAT, module, module_coll, doors, tanks, wall_with_openings):
+    def __init__(self, L, MAT, module_coll, doors, wall_with_openings):
         self.L, self.MAT, self.walls = L, MAT, wall_with_openings
-        self.doors, self.tanks = doors, tanks
+        self.doors = doors
         self.count = {}
         self.far = False                             # background lot: no plants
         self.shops = 0
@@ -386,7 +386,9 @@ class Modern:
         m.box(sx, sx + sw, sy, sy + sd, roof, roof + 2.5, side)
         m.box(sx - 0.15, sx + sw + 0.15, sy - 0.15, sy + sd + 0.15, roof + 2.5, roof + 2.6, "m_trim")
         insts.append((self.doors["wood"], Matrix.Translation((sx + sw / 2, sy, roof))))
-        insts.append((self.tanks["faded"], Matrix.Translation((sx + sw / 2, sy + sd / 2, roof + 2.6))))
+        tx, ty = sx + sw / 2, sy + sd / 2
+        m.cyl(tx, ty, roof + 2.6, roof + 3.6, 0.5, "m_white", 20, caps=(False, False))
+        m.cyl(tx, ty, roof + 3.6, roof + 3.8, 0.5, "m_white", 20, caps=(False, True), r1=0.2)
         for z in np.arange(roof + 2.7, roof + 3.9, 0.14):
             m.box(sx, sx + sw, sy - 0.02, sy + 0.02, z, z + 0.07, "m_acp")
         ox = sx + sw + 0.5 if sx < W / 2 else 0.5

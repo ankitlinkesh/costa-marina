@@ -475,15 +475,22 @@ def openings_for_floor(rng, bays, kind, floor, h_floor, style):
 
 def wall_with_openings(m, x0, x1, z0, z1, ops, t0, t1, mat):
     """front wall band z0..z1 between y = t0 and t1, x0..x1, with rectangular holes ops (absolute z)"""
-    cuts = sorted([(o[0], o[1], o[2], o[3]) for o in ops if o[1] > x0 and o[0] < x1])
-    x = x0
-    for (a, b, za, zb) in cuts:
+    cuts = sorted(tuple(o[:4]) for o in ops if o[1] > x0 and o[0] < x1)
+    edges = sorted({x0, x1, *(min(max(e, x0), x1) for c in cuts for e in c[:2])})
+    x = x0                                      # solid wall gathered so far, not yet built
+    for a, b in zip(edges[:-1], edges[1:]):     # vertical strips: openings of several floors can share one
+        holes = sorted((za, zb) for (oa, ob, za, zb) in cuts if oa <= a and ob >= b)
+        if not holes:
+            continue
         if a > x:
             m.box(x, a, t0, t1, z0, z1, mat)
-        if za > z0:
-            m.box(a, b, t0, t1, z0, za, mat)
-        if zb < z1:
-            m.box(a, b, t0, t1, zb, z1, mat)
+        z = z0
+        for za, zb in holes:
+            if za > z:
+                m.box(a, b, t0, t1, z, za, mat)
+            z = max(z, zb)
+        if z < z1:
+            m.box(a, b, t0, t1, z, z1, mat)
         x = b
     if x < x1:
         m.box(x, x1, t0, t1, z0, z1, mat)
@@ -972,7 +979,7 @@ if MODERN:
     spec = importlib.util.spec_from_file_location("e6modern", os.path.join(HERE, "06_buildings_modern.py"))
     mm_ = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mm_)
-    MOD = mm_.Modern(L, MAT, module, C_MOD, DMOD, TMOD, wall_with_openings)
+    MOD = mm_.Modern(L, MAT, C_MOD, DMOD, wall_with_openings)
     if MODERN == ["all"]:                    # restored colonial / heritage blocks and campus walls: the clean materials
         MAT.update({"wall": MAT["m_wall"], "trim": MAT["m_trim"], "brick": MAT["m_brick"], "floor": MAT["m_paver"], "roof": MAT["m_paver"],
                     "granite": MAT["m_granite"]})

@@ -7,7 +7,7 @@
   "colonial": 5
  },
  "tris": {
-  "building_shells": 12114165,
+  "building_shells": 12167029,
   "ground_paving": 535106,
   "campus_wall": 67822
  },
@@ -44,5 +44,5 @@
   "AC_exterior_aircon_unit_rusted": 5453,
   "AC_exterior_aircon_unit": 5453
  },
- "instances": 21652
+ "instances": 19356
 }
