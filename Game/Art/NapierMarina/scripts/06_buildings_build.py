@@ -37,6 +37,11 @@ PLAN = json.load(open(os.path.join(D6, "plan.json")))
 ONLY = None                                  # debug: restrict to lots within a box (x0, y0, x1, y1)
 if "--only" in sys.argv:
     ONLY = [float(v) for v in sys.argv[sys.argv.index("--only") + 1].split(",")]
+MODERN = []                                  # --modern WALL,... or all: lots on these roads get the redesigned styles (06_buildings_modern.py)
+if "--modern" in sys.argv:
+    MODERN = sys.argv[sys.argv.index("--modern") + 1].split(",")
+if "--out" in sys.argv:                    # save to another file (look tests) instead of blend/06_buildings.blend
+    BLEND6 = os.path.join(ART, "blend", sys.argv[sys.argv.index("--out") + 1])
 REPORT = {"styles": {}, "tris": {}, "modules": {}}
 
 
@@ -962,6 +967,15 @@ def side_has_neighbour(i, p_a, p_b):
     return False
 
 
+MOD = None
+if MODERN:
+    spec = importlib.util.spec_from_file_location("e6modern", os.path.join(HERE, "06_buildings_modern.py"))
+    mm_ = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mm_)
+    MOD = mm_.Modern(L, MAT, module, C_MOD, DMOD, TMOD, wall_with_openings)
+    if MODERN == ["all"]:                    # restored colonial / heritage blocks and campus walls: the clean materials
+        MAT.update({"wall": MAT["m_wall"], "trim": MAT["m_trim"], "brick": MAT["m_brick"], "floor": MAT["m_paver"], "roof": MAT["m_paver"],
+                    "granite": MAT["m_granite"]})
 rng_g = random.Random(6060)
 tris_total = 0
 n_inst = 0
@@ -990,7 +1004,9 @@ for i, lot in enumerate(lots):
     lot["_base"] = min(min(gz), ref) - zb - 0.5
     mw = Matrix(((t[0], nv[0], 0, p0[0]), (t[1], nv[1], 0, p0[1]), (0, 0, 1, zb), (0, 0, 0, 1)))
     style = lot["style"]
-    if style in ("colonial", "heritage"):
+    if style not in ("colonial", "heritage") and (lot["road"] in MODERN or MODERN == ["all"]):
+        mb, insts, F, roof = MOD.build(lot, rng, W, D)
+    elif style in ("colonial", "heritage"):
         mb, insts, F, roof = build_colonial(lot, rng, mw, STYLE_C[style])
     else:
         mb, insts, F, roof = build_vernacular(lot, rng, mw, STYLE_C[style])
@@ -1019,6 +1035,9 @@ for i, lot in enumerate(lots):
     ob["paint"] = L.srgb(jit)
     tr = rng.choice(TRIMS) if rng.random() < 0.6 else [v * 0.85 for v in jit]
     ob["trim"] = L.srgb(tr)
+    if "_paint" in lot:
+        ob["paint"], ob["trim"] = L.srgb(lot["_paint"]), L.srgb(lot["_trim"])
+        ob.color = L.srgb(lot["_paint"]) + (1.0,)
     ob["hroof"] = float(roof + 1.0)
     ob["floors"] = F
     ob["lot"] = lot["id"]
@@ -1032,7 +1051,7 @@ for i, lot in enumerate(lots):
         log("buildings", i, "/", len(lots), "tris", tris_total, "instances", n_inst)
 REPORT["tris"]["building_shells"] = tris_total
 REPORT["instances"] = n_inst
-log("buildings done", len(lots), tris_total, n_inst)
+log("buildings done", len(lots), tris_total, n_inst, MOD.count if MOD else "")
 
 # ============================================================================ paved ground around the buildings
 # 1 m cells (plan: within 4 m of a building, off every road surface and water): cement paving and beaten earth, laid
@@ -1236,6 +1255,6 @@ scene.view_settings.view_transform = "AgX"
 scene.view_settings.look = "AgX - Base Contrast"
 scene.view_settings.exposure = -0.8
 
-json.dump(REPORT, open(os.path.join(D6, "build_report.json"), "w"), indent=1)
+json.dump(REPORT, open(os.path.join(D6, "build_report_modern.json" if MODERN else "build_report.json"), "w"), indent=1)
 bpy.ops.wm.save_as_mainfile(filepath=BLEND6, relative_remap=True)
 log("saved", BLEND6)

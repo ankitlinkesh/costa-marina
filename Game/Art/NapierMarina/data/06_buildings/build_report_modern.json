@@ -1,0 +1,48 @@
+{
+ "styles": {
+  "res": 1732,
+  "inst": 227,
+  "shop": 337,
+  "heritage": 4,
+  "colonial": 5
+ },
+ "tris": {
+  "building_shells": 12114165,
+  "ground_paving": 535106,
+  "campus_wall": 67822
+ },
+ "modules": {
+  "W_box_90x120": 145,
+  "W_vert_90x120": 103,
+  "W_alu_90x120": 31,
+  "W_boxout_90x120": 188,
+  "W_box_120x135": 157,
+  "W_vert_120x135": 115,
+  "W_alu_120x135": 31,
+  "W_boxout_120x135": 206,
+  "W_box_150x135": 181,
+  "W_vert_150x135": 139,
+  "W_alu_150x135": 31,
+  "W_boxout_150x135": 224,
+  "W_box_180x135": 199,
+  "W_vert_180x135": 157,
+  "W_alu_180x135": 31,
+  "W_boxout_180x135": 242,
+  "W_louvre_120x240": 343,
+  "W_vert_90x90": 103,
+  "W_vert_60x60": 85,
+  "D_wood": 42,
+  "D_glass": 73,
+  "D_gate": 120,
+  "T_black": 382,
+  "T_faded": 382,
+  "T_rcc": 36,
+  "S_shop_interior_0": 1062,
+  "S_shop_interior_1": 1080,
+  "S_shop_interior_2": 1032,
+  "S_shop_interior_3": 1050,
+  "AC_exterior_aircon_unit_rusted": 5453,
+  "AC_exterior_aircon_unit": 5453
+ },
+ "instances": 21652
+}
